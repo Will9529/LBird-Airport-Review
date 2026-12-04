@@ -1,5 +1,14 @@
 [
   {
+    "id": "n-d2787736ed",
+    "category": "客户端更新",
+    "title": "v2rayN 8.0.3",
+    "summary": "本次更新 新增 WebUI 功能，添加无头 WebAPI 支持 - #10300 v2rayN WebAPI / WebUI 配置指南 https://github.com/2dust/v2rayN/discussions/10438 支持原生 Aot，release中下载带有…",
+    "date": "2026/12/04",
+    "url": "https://github.com/2dust/v2rayN/releases/tag/8.0.3",
+    "content": "本次更新\n新增 WebUI 功能，添加无头 WebAPI 支持 -\n#10300\nv2rayN WebAPI / WebUI 配置指南\nhttps://github.com/2dust/v2rayN/discussions/10438\n支持原生 Aot，release中下载带有 aot -\n#10295\n升级 ReactiveUI  ，desktop 版本升级 ProDataGrid ，支持列的动态调整\n添加 MASQUE warp 支持 -\n#10498\n订阅中新增配配置域名预解析功能，可以按设置解析域名为 IP -\n#10220\n添加 Xray XDRIVE transport-\n#10546\n扩展 CustomOutbound 以支持多个出站 -\n#10578\n将 v2rayN WPF 项目重命名为 v2rayN.Windows\n优化自动更新，通过 GitInfoRefs  -\n#10668\nWebAPI : 补齐预解析、MASQUE/WARP 与 XDRIVE 配置项\nDesktop 版支持所有表格拖放排序 -\n#10741\n添加阿拉伯语 (ar) -\n#10759\n发布文件介绍，不知道下载哪个文件的请看\n\n官方发布页：https://github.com/2dust/v2rayN/releases/tag/8.0.3"
+  },
+  {
     "id": "n-ee50418f4f",
     "category": "内核动态",
     "title": "sing-box 1.14.7",
@@ -196,15 +205,6 @@
     "date": "2026/09/20",
     "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.4",
     "content": "Release 2.5.4\n\n官方发布页：https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.4"
-  },
-  {
-    "id": "n-4e1372cbee",
-    "category": "客户端更新",
-    "title": "v2rayN 7.25.2",
-    "summary": "关于 跳过证书验证 allowInsecure 参数被移除的说明 本次更新 支持 sing-box v1.14，更新的用户注意内核版本 #9736 锁定最大 sing-box 版本 v1.14 #10091 添加通过代理更新检查更新的选项 - #10090 在核心设置界面中添加…",
-    "date": "2026/09/20",
-    "url": "https://github.com/2dust/v2rayN/releases/tag/7.25.2",
-    "content": "关于 跳过证书验证 allowInsecure 参数被移除的说明\n本次更新\n支持 sing-box v1.14，更新的用户注意内核版本\n#9736\n锁定最大 sing-box 版本 v1.14\n#10091\n添加通过代理更新检查更新的选项 -\n#10090\n在核心设置界面中添加 Mux 设置 -\n#10055\n日志和临时文件自动清理时间默认为 7 天\n调整 Clash API -\n#10088\nxray core 配置文件格式改为最新版本\n#10132\n为订阅更新添加自定义 HTTP 标头 -\n#10118\n添加阿塞拜疆语 (az) UI 本地化 -\n#10141\nhttps://github.com/XTLS/Xray-core/releases/tag/v26.9.9\n发布文件介绍，不知道下载哪个文件的请看\n\n官方发布页：https://github.com/2dust/v2rayN/releases/tag/7.25.2"
   },
   {
     "id": "n-87774d58c2",
