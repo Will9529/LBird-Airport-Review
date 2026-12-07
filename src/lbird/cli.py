@@ -3,19 +3,24 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
-import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from lbird.collectors.catalog_collector import load_catalog, load_yaml_file, make_slug
+from lbird.collectors.catalog_collector import (
+    CatalogMerger,
+    extract_alias_keys,
+    load_catalog,
+    load_yaml_file,
+    make_slug,
+    normalize_brand_key,
+)
 from lbird.collectors.github_discovery_collector import discover_github_directories
 from lbird.collectors.news_collector import collect_news
 from lbird.collectors.official_resolver import resolve_missing_official_urls
 from lbird.collectors.risk_feed_collector import collect_risk_feeds
 from lbird.collectors.sub_probe_collector import load_secret_subscriptions, probe_subscription
-from lbird.collectors.telegram_collector import fetch_telegram_channel
 from lbird.collectors.web_health_collector import probe_website
 from lbird.exporter import export_all, load_json_or, update_readme_dashboard, validate_data_dir
 from lbird.http_client import PoliteHttpClient
@@ -25,6 +30,7 @@ from lbird.scoring import build_monthly_report, evaluate_target
 
 async def run_pipeline(config_dir: Path, data_dir: Path, readme_path: Path | None, offline: bool = False) -> dict[str, Any]:
     sources_cfg = load_yaml_file(config_dir / "sources.yaml")
+    deny_doc = load_yaml_file(config_dir / "denylist.yaml")
     http_cfg = sources_cfg.get("http") or {}
     probe_cfg = sources_cfg.get("probe") or {}
     discovery_cfg = sources_cfg.get("github_discovery") or {}
@@ -61,22 +67,28 @@ async def run_pipeline(config_dir: Path, data_dir: Path, readme_path: Path | Non
             ),
         )
 
-        # Merge discovered and risk_entries cleanly with deduplication
-        seen_slugs = {e["slug"] for e in catalog}
-        seen_names = {re.sub(r"[\s_\-]+", "", str(e.get("name") or "").lower()) for e in catalog}
-        for extra in discovered + risk_entries:
-            if len(catalog) >= max_targets:
-                break
-            slug = make_slug(str(extra.get("name") or ""), str(extra.get("slug") or ""))
-            norm_name = re.sub(r"[\s_\-]+", "", str(extra.get("name") or "").lower())
-            if not slug or slug in seen_slugs or (norm_name and norm_name in seen_names):
-                continue
-            seen_slugs.add(slug)
-            if norm_name:
-                seen_names.add(norm_name)
-            extra_copy = dict(extra)
-            extra_copy["slug"] = slug
-            catalog.append(extra_copy)
+        # Merge catalog + discovered + risk_entries using unified multi-alias & host deduplication
+        deny_slugs = {make_slug(str(s), str(s)) for s in (deny_doc.get("slugs") or []) if s}
+        deny_domains = {str(d).strip().lower() for d in (deny_doc.get("domains") or []) if d}
+        deny_names: set[str] = set()
+        for n in deny_doc.get("names") or []:
+            if n:
+                deny_names |= extract_alias_keys(str(n))
+                nk = normalize_brand_key(str(n))
+                if nk:
+                    deny_names.add(nk)
+
+        merger = CatalogMerger(deny_slugs=deny_slugs, deny_domains=deny_domains, deny_names=deny_names)
+        for base_item in catalog:
+            merger.add_or_merge(base_item, validate_name=not bool(base_item.get("public_subscription_url")))
+        for extra in discovered:
+            merger.add_or_merge(extra, max_targets=max_targets, validate_name=True, strict=True)
+        for r_item in risk_entries:
+            # Always merge risk entries into matching existing records (even if at max_targets), or append up to cap
+            merger.add_or_merge(r_item, max_targets=max_targets, validate_name=True, strict=False)
+        catalog = merger.entries
+        for entry in catalog:
+            entry.pop("priceExplicit", None)
 
         await resolve_missing_official_urls(
             catalog,
@@ -121,8 +133,12 @@ async def run_pipeline(config_dir: Path, data_dir: Path, readme_path: Path | Non
                     )
                     web_res, tg_res, sub_res = await asyncio.gather(web_task, tg_task, sub_task)
 
-            norm_name = re.sub(r"[\s_\-]+", "", str(entry.get("name") or "").lower())
-            risk_reason = str(entry.get("risk_reason") or risk_map.get(slug) or risk_map.get(norm_name) or "")
+            risk_reason = str(entry.get("risk_reason") or risk_map.get(slug) or "")
+            if not risk_reason:
+                for alias_k in extract_alias_keys(str(entry.get("name") or "")):
+                    if alias_k in risk_map:
+                        risk_reason = risk_map[alias_k]
+                        break
             prev_target_state = state["targets"].get(slug, {})
             airport_rec, next_target_state = evaluate_target(entry, web_res, tg_res, sub_res, risk_reason, prev_target_state, now)
             return airport_rec, next_target_state, tg_res.deals

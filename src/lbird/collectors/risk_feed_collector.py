@@ -4,7 +4,13 @@ import json
 import re
 from typing import Any
 
-from lbird.collectors.catalog_collector import make_slug
+from lbird.collectors.catalog_collector import (
+    clean_airport_name,
+    extract_alias_keys,
+    is_valid_airport_name,
+    make_slug,
+    normalize_brand_key,
+)
 from lbird.http_client import PoliteHttpClient
 
 
@@ -12,7 +18,8 @@ def parse_jichangx_markdown(raw_text: str) -> tuple[dict[str, str], list[dict[st
     """Parse jichangx/airport-status README table into (risk_map, risk_entries)."""
     risk_map: dict[str, str] = {}
     risk_entries: list[dict[str, Any]] = []
-    seen: set[str] = set()
+    seen_slugs: set[str] = set()
+    seen_aliases: set[str] = set()
 
     for line in raw_text.splitlines():
         s = line.strip()
@@ -21,24 +28,33 @@ def parse_jichangx_markdown(raw_text: str) -> tuple[dict[str, str], list[dict[st
         cols = [c.strip() for c in s.strip("|").split("|")]
         if len(cols) < 4:
             continue
-        raw_name = re.sub(r"[~*`]", "", cols[0]).strip()
+        raw_name = clean_airport_name(cols[0])
         if not raw_name or raw_name == "名字":
             continue
-        # Strip parenthetical notes for key normalization while keeping display name
-        primary_name = raw_name.split("（")[0].split("(")[0].strip() or raw_name
+        # Strip parenthetical notes for key normalization while keeping clean display name
+        primary_name = clean_airport_name(raw_name.split("（")[0].split("(")[0].strip() or raw_name)
+        if not primary_name or not is_valid_airport_name(primary_name):
+            continue
         level = re.sub(r"[~*`]", "", cols[2]).strip() or "跑路预警"
         year = re.sub(r"[^0-9]", "", cols[3])[:4] or "2025"
 
         slug = make_slug(primary_name)
-        if not slug or slug in seen:
-            continue
-        seen.add(slug)
+        aliases = extract_alias_keys(raw_name) | extract_alias_keys(primary_name)
+        norm_key = normalize_brand_key(primary_name)
+        if norm_key:
+            aliases.add(norm_key)
 
         reason = f"社区公开风险清单记录：{level}（{year}）。"
-        norm_key = re.sub(r"[\s_\-]+", "", primary_name.lower())
-        risk_map[slug] = reason
-        if norm_key:
-            risk_map[norm_key] = reason
+        if slug:
+            risk_map[slug] = reason
+        for k in aliases:
+            if k:
+                risk_map[k] = reason
+
+        if not slug or slug in seen_slugs or (aliases and (aliases & seen_aliases)):
+            continue
+        seen_slugs.add(slug)
+        seen_aliases |= aliases
 
         risk_entries.append(
             {
