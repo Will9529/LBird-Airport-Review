@@ -129,18 +129,30 @@ def evaluate_target(
         summary = risk_reason or str(entry.get("summary") or "公开目录收录观测中。")
         probe_mode = "directory_bench" if has_bench else "directory_index"
     else:
-        # Determine probe reachability for consecutive failure streak (CF WAF counts as alive)
+        # Determine probe reachability for consecutive failure streak (CF WAF / 403 / 429 anti-bot counts as alive)
         website_str = str(entry.get("website") or "#")
-        waf_alive = bool(web.dns_ok and web.waf_protected and (web.tls_ok or not website_str.startswith("https://")))
+        waf_alive = bool(
+            web.dns_ok
+            and (web.waf_protected or web.blocked)
+            and (web.tls_ok or not website_str.startswith("https://"))
+        )
         probe_ok = web.ok or waf_alive or (sub.probed and (sub.uptime_pct or 0) >= 30.0)
         prev_failures = int(prev_state.get("consecutive_failures") or 0)
         consecutive_failures = 0 if probe_ok else prev_failures + 1
 
-        # Snapshot metrics
+        # Snapshot metrics: avoid one-strike instant risk on a single transient cloud-runner miss
         if sub.probed and sub.uptime_pct is not None:
             uptime_pct = sub.uptime_pct
+        elif web.ok:
+            uptime_pct = 99.0
+        elif waf_alive:
+            uptime_pct = 96.0
+        elif consecutive_failures == 1:
+            uptime_pct = 75.0
+        elif consecutive_failures == 2:
+            uptime_pct = 58.0
         else:
-            uptime_pct = 99.0 if web.ok else (96.0 if waf_alive else (70.0 if web.blocked else 15.0))
+            uptime_pct = 20.0
 
         latency_ms = sub.latency_ms if (sub.probed and sub.latency_ms is not None) else (web.ttfb_ms or 280.0)
         loss_pct = sub.loss_pct if (sub.probed and sub.loss_pct is not None) else (0.5 if (web.ok or waf_alive) else 35.0)
@@ -185,26 +197,40 @@ def evaluate_target(
         score_c = int(round(clamp(c_raw, 45.0, 98.0)))
 
         # R: Risk (10%)
-        r_raw = 88.0
-        if not web.dns_ok:
-            r_raw -= 30.0
-        if not web.tls_ok and str(entry.get("website", "")).startswith("https://"):
-            r_raw -= 15.0
-        if web.tls_days_left is not None and web.tls_days_left < 7:
-            r_raw -= 10.0
-        if not web.ok and not web.blocked and not waf_alive:
-            r_raw -= 18.0
-        r_raw -= consecutive_failures * 18.0
+        if probe_ok:
+            r_raw = 88.0
+            if web.tls_days_left is not None and web.tls_days_left < 7:
+                r_raw -= 10.0
+            if observed_days >= 30:
+                r_raw += 6.0
+        elif not sub.probed:
+            # Progressive degradation for passive web checks so 1-2 transient cloud-runner misses stay in "watch"
+            if consecutive_failures <= 1:
+                r_raw = 60.0
+            elif consecutive_failures == 2:
+                r_raw = 46.0
+            else:
+                r_raw = max(12.0, 38.0 - (consecutive_failures - 3) * 8.0)
+        else:
+            r_raw = 88.0
+            if not web.dns_ok:
+                r_raw -= 30.0
+            if not web.tls_ok and website_str.startswith("https://"):
+                r_raw -= 15.0
+            if web.tls_days_left is not None and web.tls_days_left < 7:
+                r_raw -= 10.0
+            if not web.ok and not web.blocked and not waf_alive:
+                r_raw -= 18.0
+            r_raw -= consecutive_failures * 18.0
         if risk_reason:
             r_raw -= 45.0
-        if observed_days >= 30 and consecutive_failures == 0:
-            r_raw += 6.0
         score_r = int(round(clamp(r_raw)))
 
         scores = {"S": score_s, "P": score_p, "N": score_n, "C": score_c, "R": score_r}
         total_score = compute_weighted_score(scores)
 
-        if risk_reason or consecutive_failures >= 3 or score_r < 40 or uptime_pct < 50:
+        sub_dead = bool(sub.probed and (sub.uptime_pct or 0) < 50)
+        if risk_reason or consecutive_failures >= 3 or score_r < 40 or sub_dead:
             status = "risk"
         elif consecutive_failures >= 1 or score_r < 65 or uptime_pct < 80:
             status = "watch"
@@ -244,7 +270,7 @@ def evaluate_target(
         data_tier = "web_monitored"
         if web.ok:
             health_status = "ok"
-        elif web.dns_ok and web.waf_protected:
+        elif web.dns_ok and (web.waf_protected or web.blocked):
             health_status = "waf_protected"
         else:
             health_status = "down"

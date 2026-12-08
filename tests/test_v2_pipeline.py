@@ -44,6 +44,58 @@ def test_waf_protected_does_not_trigger_risk_and_records_slots():
     assert [s["slot"] for s in rec2["slotHistory"]] == ["normal", "peak"]
 
 
+def test_http_429_and_non_cf_403_stay_normal_and_transient_miss_stays_watch():
+    entry = {"slug": "kuromis-test", "name": "KuromisTest", "website": "https://kuromis.example.org", "priceMonthly": 25.0}
+    web_429 = WebHealthResult(
+        url="https://kuromis.example.org",
+        ok=False,
+        http_status=429,
+        ttfb_ms=48.0,
+        blocked=True,
+        waf_protected=True,
+        dns_ok=True,
+        tls_ok=True,
+    )
+    t0 = datetime(2026, 12, 8, 6, 0, tzinfo=timezone.utc)
+    rec429, st429 = evaluate_target(entry, web_429, TelegramResult(), SubProbeResult(), "", {}, now=t0)
+    assert rec429["status"] == "normal"
+    assert rec429["probeMeta"]["healthStatus"] == "waf_protected"
+    assert st429["consecutive_failures"] == 0
+
+    # Non-CF 403 (blocked=True even if waf_protected=False) also counts as alive
+    web_403 = WebHealthResult(
+        url="https://kuromis.example.org",
+        ok=False,
+        http_status=403,
+        ttfb_ms=220.0,
+        blocked=True,
+        waf_protected=False,
+        dns_ok=True,
+        tls_ok=True,
+    )
+    rec403, st403 = evaluate_target(entry, web_403, TelegramResult(), SubProbeResult(), "", st429, now=datetime(2026, 12, 8, 13, 0, tzinfo=timezone.utc))
+    assert rec403["status"] == "normal"
+    assert st403["consecutive_failures"] == 0
+
+    # 1st & 2nd transient DNS failure must land in "watch", only 3rd triggers "risk"
+    web_down = WebHealthResult(url="https://kuromis.example.org", ok=False, dns_ok=False, tls_ok=False, error="dns_failed")
+    r1, s1 = evaluate_target(entry, web_down, TelegramResult(), SubProbeResult(), "", st403, now=datetime(2026, 12, 9, 6, 0, tzinfo=timezone.utc))
+    assert r1["status"] == "watch"
+    assert s1["consecutive_failures"] == 1
+    r2, s2 = evaluate_target(entry, web_down, TelegramResult(), SubProbeResult(), "", s1, now=datetime(2026, 12, 9, 13, 0, tzinfo=timezone.utc))
+    assert r2["status"] == "watch"
+    assert s2["consecutive_failures"] == 2
+    r3, s3 = evaluate_target(entry, web_down, TelegramResult(), SubProbeResult(), "", s2, now=datetime(2026, 12, 10, 6, 0, tzinfo=timezone.utc))
+    assert r3["status"] == "risk"
+    assert s3["consecutive_failures"] == 3
+
+    # Recovery on next 200 immediately restores "normal"
+    web_ok = WebHealthResult(url="https://kuromis.example.org", ok=True, http_status=200, ttfb_ms=110.0, dns_ok=True, tls_ok=True)
+    r4, s4 = evaluate_target(entry, web_ok, TelegramResult(), SubProbeResult(), "", s3, now=datetime(2026, 12, 10, 13, 0, tzinfo=timezone.utc))
+    assert r4["status"] == "normal"
+    assert s4["consecutive_failures"] == 0
+
+
 def test_qweqwe_csv_parser():
     csv_txt = "brand,brand_slug,tested_at_cst,tool,tool_version,nodes_declared,nodes_in_table,sort_order,protocol_observed,review_url,data_note\n飞猫云,feimaoyun,2026-08-05 17:24,喵酷 MiaoKo,4.7.0,50,50,HTTP 延迟降序,VLESS,https://example.org,note1\n"
     parsed = parse_qweqwe_csv(csv_txt)

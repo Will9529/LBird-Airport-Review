@@ -16,33 +16,40 @@ ROUTE_HINTS = ["IEPL", "IPLC", "CN2", "BGP", "中转"]
 PAYMENT_HINTS = ["支付宝", "微信", "USDT"]
 
 
-def _inspect_tls_sync(host: str, port: int = 443, timeout: float = 5.0) -> tuple[bool, int | None]:
+def _inspect_tls_sync(host: str, port: int = 443, timeout: float = 7.0) -> tuple[bool, int | None]:
     ctx = ssl.create_default_context()
-    try:
-        with ctx.wrap_socket(
-            __import__("socket").create_connection((host, port), timeout=timeout),
-            server_hostname=host,
-        ) as sock:
-            cert = sock.getpeercert()
-            if not cert:
-                return True, None
-            not_after = cert.get("notAfter")
-            if not not_after:
-                return True, None
-            dt = datetime.strptime(not_after, "%b %d %H:%M:%S %Y %Z").replace(tzinfo=timezone.utc)
-            days_left = (dt - datetime.now(timezone.utc)).days
-            return days_left >= 0, days_left
-    except Exception:
-        return False, None
+    for attempt in range(2):
+        try:
+            with ctx.wrap_socket(
+                __import__("socket").create_connection((host, port), timeout=timeout),
+                server_hostname=host,
+            ) as sock:
+                cert = sock.getpeercert()
+                if not cert:
+                    return True, None
+                not_after = cert.get("notAfter")
+                if not not_after:
+                    return True, None
+                dt = datetime.strptime(not_after, "%b %d %H:%M:%S %Y %Z").replace(tzinfo=timezone.utc)
+                days_left = (dt - datetime.now(timezone.utc)).days
+                return days_left >= 0, days_left
+        except Exception:
+            if attempt == 0:
+                continue
+    return False, None
 
 
 async def _check_dns(host: str) -> bool:
     loop = asyncio.get_running_loop()
-    try:
-        infos = await asyncio.wait_for(loop.getaddrinfo(host, None), timeout=4.0)
-        return bool(infos)
-    except Exception:
-        return False
+    for attempt in range(2):
+        try:
+            infos = await asyncio.wait_for(loop.getaddrinfo(host, None), timeout=5.0)
+            if infos:
+                return True
+        except Exception:
+            if attempt == 0:
+                await asyncio.sleep(0.4)
+    return False
 
 
 def _extract_html_hints(html: str, res: WebHealthResult) -> None:
@@ -87,7 +94,7 @@ async def probe_website(url: str, http_client: PoliteHttpClient) -> WebHealthRes
         res.tls_ok = tls_ok
         res.tls_days_left = days_left
 
-    resp = await http_client.get(url, check_robots=True)
+    resp = await http_client.get(url, check_robots=True, max_retries=2)
     res.http_status = resp.status_code
     res.ttfb_ms = resp.ttfb_ms
     res.blocked = resp.blocked
@@ -95,6 +102,8 @@ async def probe_website(url: str, http_client: PoliteHttpClient) -> WebHealthRes
     res.final_url = resp.final_url or url
     res.ok = resp.ok
     res.error = resp.error
+    if parsed.scheme == "https" and not res.tls_ok and (resp.ok or resp.waf_protected or (resp.status_code is not None and resp.status_code < 500)):
+        res.tls_ok = True
     if resp.text:
         _extract_html_hints(resp.text, res)
 

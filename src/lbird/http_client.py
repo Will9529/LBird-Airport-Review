@@ -152,7 +152,13 @@ class PoliteHttpClient:
         host = (parsed.hostname or "").lower()
 
         if check_robots and not await self._check_robots(url):
-            return HttpResponseData(ok=False, status_code=None, error="disallowed_by_robots_txt")
+            return HttpResponseData(
+                ok=False,
+                status_code=403,
+                blocked=True,
+                waf_protected=True,
+                error="disallowed_by_robots_txt",
+            )
 
         last_err = ""
         for attempt in range(max_retries + 1):
@@ -169,18 +175,23 @@ class PoliteHttpClient:
                 hdrs = {k.lower(): v for k, v in resp.headers.items()}
                 is_cf_waf = bool(
                     hdrs.get("cf-mitigated")
-                    or (hdrs.get("cf-ray") and (resp.status_code in (403, 503) or blocked))
-                    or ("cloudflare" in hdrs.get("server", "").lower() and resp.status_code in (403, 503) and blocked)
+                    or (hdrs.get("cf-ray") and (resp.status_code in (403, 429, 503) or blocked))
+                    or ("cloudflare" in hdrs.get("server", "").lower() and resp.status_code in (403, 429, 503) and blocked)
                 )
-                if resp.status_code in (401, 403, 404, 429):
+                is_anti_bot_alive = bool(
+                    is_cf_waf
+                    or blocked
+                    or resp.status_code in (401, 403, 405, 429)
+                )
+                if resp.status_code in (401, 403, 404, 405, 429):
                     return HttpResponseData(
                         ok=False,
                         status_code=resp.status_code,
                         text=body,
                         final_url=str(resp.url),
                         ttfb_ms=elapsed_ms,
-                        blocked=blocked or resp.status_code in (403, 429),
-                        waf_protected=is_cf_waf,
+                        blocked=blocked or resp.status_code in (401, 403, 405, 429),
+                        waf_protected=is_anti_bot_alive,
                         error=f"http_{resp.status_code}",
                     )
                 if resp.status_code >= 500 and attempt < max_retries:
