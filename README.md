@@ -21,7 +21,7 @@
 ## 实时自动化探测看板 (Live Snapshot)
 
 <!-- AUTO_DASHBOARD_START -->
-> 最近一次自动探测时间：`2026-12-08 10:40 UTC+8`（共收录 `148` 个观测目标：🟢 正常 `101` · 🟡 观察 `1` · 🔴 风险 `46`；纯技术学习用途，不构成任何建议）
+> 最近一次自动探测时间：`2026-12-09 01:17 UTC+8`（共收录 `149` 个观测目标：🟢 正常 `104` · 🟡 观察 `2` · 🔴 风险 `43`；纯技术学习用途，不构成任何建议）
 
 ### 观测榜单节选（Top 30，完整全量见 [`data/airports.json`](./data/airports.json)）
 
@@ -29,54 +29,54 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | 速界 | 🟢 normal | **92.70** | 52 | 37.0 | 100.0% | `directory_bench` |
 | 光速云 | 🟢 normal | **92.40** | 50 | 36.5 | 100.0% | `directory_bench` |
-| [智连](https://www.zhilianzl.cc/) | 🟢 normal | **88.70** | 0 | 117.41 | 99.0% | `web_health` |
-| [BoostNet](https://999.boostnet1.com/) | 🟢 normal | **88.20** | 0 | 92.47 | 99.0% | `web_health` |
-| [榴莲云](https://everettvip01.liulianyunaff.com/) | 🟢 normal | **88.15** | 0 | 123.96 | 99.0% | `web_health` |
-| [边缘节点](https://evervip01.edgenovaaff.com/) | 🟢 normal | **87.85** | 42 | 101.78 | 99.0% | `web_health` |
-| [Happy Vless](https://www.cheerw.com/) | 🟢 normal | **87.80** | 0 | 134.51 | 99.0% | `web_health` |
-| [顺畅网络](https://scwljsq.scl168.club/) | 🟢 normal | **87.55** | 0 | 121.91 | 99.0% | `web_health` |
-| [二猫云](https://vpsknow.ermaoaff.com/) | 🟢 normal | **87.30** | 40 | 99.68 | 99.0% | `web_health` |
-| [唯兔云](https://vfdgd5.fedttt.my/) | 🟢 normal | **87.20** | 50 | 145.63 | 99.0% | `web_health` |
-| [灵猫网络](https://lm.civetxx.cfd/) | 🟢 normal | **87.00** | 50 | 153.37 | 99.0% | `web_health` |
-| [AmyTelecom](https://www.amytele.co/) | 🟢 normal | **86.85** | 0 | 40.7 | 96.0% | `web_health` |
-| [YToo](https://y-too.com/) | 🟢 normal | **86.45** | 0 | 95.88 | 96.0% | `web_health` |
-| [环球梯](https://everett7623.huanqiutiaff.com/) | 🟢 normal | **86.15** | 60 | 128.28 | 99.0% | `web_health` |
-| [神行加速](https://everett01.shenxingaff.com/) | 🟢 normal | **85.55** | 0 | 130.24 | 99.0% | `web_health` |
-| [瞬云](http://ddd.jichang.best/) | 🟢 normal | **85.05** | 0 | 159.28 | 99.0% | `web_health` |
-| [九云](https://216.236.63.122/) | 🟢 normal | **85.05** | 0 | 175.52 | 99.0% | `web_health` |
-| [可信云](https://everett7623.kosingaff.com/) | 🟢 normal | **85.00** | 50 | 166.35 | 99.0% | `web_health` |
-| [Pawdroid 开源样本](https://github.com/Pawdroid/Free-servers) | 🟢 normal | **84.40** | 11 | 212.91 | 100.0% | `tcp_passive` |
-| [飞鸟云](https://feiniaoyun.xyz/) | 🟢 normal | **84.30** | 0 | 216.87 | 99.0% | `web_health` |
-| [M78 星云](https://www.m78.at/) | 🟢 normal | **83.75** | 0 | 220.63 | 99.0% | `web_health` |
-| [Firefly](https://umi.fireflychat.net/) | 🟢 normal | **83.50** | 0 | 165.76 | 99.0% | `web_health` |
-| [龙猫云](https://inv06.lmaff01.cc/) | 🟢 normal | **82.80** | 0 | 215.31 | 99.0% | `web_health` |
-| [NoMoreWalls 开源样本](https://github.com/peasoft/NoMoreWalls) | 🟢 normal | **81.85** | 98 | 175.47 | 87.5% | `tcp_passive` |
-| [Nexitally](https://nxonearth.com/) | 🟢 normal | **81.85** | 0 | 24.89 | 96.0% | `web_health` |
+| [BoostNet](https://999.boostnet1.com/) | 🟢 normal | **90.20** | 0 | 44.83 | 99.0% | `web_health` |
+| [榴莲云](https://everettvip01.liulianyunaff.com/) | 🟢 normal | **87.05** | 0 | 148.16 | 99.0% | `web_health` |
+| [Pawdroid 开源样本](https://github.com/Pawdroid/Free-servers) | 🟢 normal | **87.00** | 10 | 165.17 | 100.0% | `tcp_passive` |
+| [狗狗加速VPN](https://www.dginv.click/) | 🟢 normal | **86.95** | 0 | 123.36 | 99.0% | `web_health` |
+| [边缘节点](https://evervip01.edgenovaaff.com/) | 🟢 normal | **86.75** | 42 | 129.01 | 99.0% | `web_health` |
+| [顺畅网络](https://scwljsq.scl168.club/) | 🟢 normal | **86.70** | 0 | 142.61 | 99.0% | `web_health` |
+| [Au1rxx 开源聚合样本](https://github.com/Au1rxx/free-vpn-subscriptions) | 🟢 normal | **86.05** | 378 | 125.89 | 93.75% | `tcp_passive` |
+| [唯兔云](https://vfdgd5.fedttt.my/) | 🟢 normal | **85.90** | 50 | 178.57 | 99.0% | `web_health` |
+| [灵猫网络](https://lm.civetxx.cfd/) | 🟢 normal | **85.90** | 50 | 179.92 | 99.0% | `web_health` |
+| [YToo](https://y-too.com/) | 🟢 normal | **85.80** | 0 | 112.27 | 96.0% | `web_health` |
+| [环球梯](https://everett7623.huanqiutiaff.com/) | 🟢 normal | **85.25** | 60 | 146.39 | 99.0% | `web_health` |
+| [Kuromis](https://www.kuromis.com/) | 🟢 normal | **84.60** | 0 | 45.96 | 96.0% | `web_health` |
+| [神行加速](https://everett01.shenxingaff.com/) | 🟢 normal | **84.45** | 0 | 150.7 | 99.0% | `web_health` |
+| [瞬云](http://ddd.jichang.best/) | 🟢 normal | **83.95** | 0 | 186.88 | 99.0% | `web_health` |
+| [闪跃](https://flashleap.homes/) | 🟢 normal | **83.80** | 0 | 185.53 | 99.0% | `web_health` |
+| [可信云](https://everett7623.kosingaff.com/) | 🟢 normal | **83.65** | 50 | 194.84 | 99.0% | `web_health` |
+| [NoMoreWalls 开源样本](https://github.com/peasoft/NoMoreWalls) | 🟢 normal | **83.60** | 89 | 139.05 | 87.5% | `tcp_passive` |
+| [Happy Vless](https://www.cheerw.com/) | 🟢 normal | **83.40** | 0 | 233.55 | 99.0% | `web_health` |
+| [九云](https://216.236.63.122/) | 🟢 normal | **83.05** | 0 | 220.03 | 99.0% | `web_health` |
+| [Firefly](https://umi.fireflychat.net/) | 🟢 normal | **81.95** | 0 | 199.72 | 99.0% | `web_health` |
+| [Nexitally](https://nxonearth.com/) | 🟢 normal | **81.85** | 0 | 32.31 | 96.0% | `web_health` |
 | 动力港 | 🟢 normal | **81.80** | 70 | 85.0 | 92.0% | `directory_index` |
-| [TNTCloud](http://web01.tntyun.cc/) | 🟢 normal | **81.15** | 0 | 230.89 | 99.0% | `web_health` |
-| [FlowerCloud](https://api-flowercloud.com/) | 🟢 normal | **81.00** | 0 | 115.77 | 96.0% | `web_health` |
-| [星岛梦](https://wwwshare.xingdaoaqatt.homes/) | 🟢 normal | **80.40** | 88 | 235.73 | 99.0% | `web_health` |
-| [Forest](https://cdn2.forest-gw.com/) | 🟢 normal | **80.10** | 0 | 222.98 | 99.0% | `web_health` |
+| [龙猫云](https://inv06.lmaff01.cc/) | 🟢 normal | **81.70** | 0 | 241.91 | 99.0% | `web_health` |
+| [FlowerCloud](https://api-flowercloud.com/) | 🟢 normal | **81.00** | 0 | 115.7 | 96.0% | `web_health` |
+| [Bitz Net](https://bas.webitz.net/) | 🟢 normal | **80.95** | 0 | 116.24 | 99.0% | `web_health` |
+| [TNTCloud](http://web01.tntyun.cc/) | 🟢 normal | **80.05** | 0 | 255.35 | 99.0% | `web_health` |
+| 跨界云 | 🟢 normal | **79.90** | 0 | 85.0 | 92.0% | `directory_index` |
+| [AmyTelecom](https://www.amytele.co/) | 🟢 normal | **77.60** | 0 | 242.45 | 96.0% | `web_health` |
 
-### 风险与跑路预警节选（共 `46` 条，完整见 [`data/risk.json`](./data/risk.json)）
+### 风险与跑路预警节选（共 `43` 条，完整见 [`data/risk.json`](./data/risk.json)）
 
 | 目标 | 状态 | 综合分 | 说明 |
 | :--- | :---: | :---: | :--- |
-| Kuromis | 🔴 risk | **59.95** | 自动化探测连续 26 次异常（可用率 70.0%），已触发风险观察。 |
-| 影子 | 🔴 risk | **49.50** | 自动化探测连续 13 次异常（可用率 70.0%），已触发风险观察。 |
-| V2RayAggregator 开源样本 | 🔴 risk | **47.70** | 自动化探测连续 0 次异常（可用率 6.2%），已触发风险观察。 |
-| 渔云 | 🔴 risk | **47.50** | 自动化探测连续 1 次异常（可用率 15.0%），已触发风险观察。 |
-| 寰宇云 | 🔴 risk | **37.05** | 自动化探测连续 1 次异常（可用率 15.0%），已触发风险观察。 |
-| 飞猫云 | 🔴 risk | **34.55** | 自动化探测连续 3 次异常（可用率 15.0%），已触发风险观察。 |
-| 宇宙云 | 🔴 risk | **33.90** | 自动化探测连续 3 次异常（可用率 15.0%），已触发风险观察。 |
-| 极连云 | 🔴 risk | **33.50** | 自动化探测连续 3 次异常（可用率 15.0%），已触发风险观察。 |
-| 光年梯 | 🔴 risk | **32.90** | 自动化探测连续 3 次异常（可用率 15.0%），已触发风险观察。 |
-| U1S1 | 🔴 risk | **32.85** | 自动化探测连续 3 次异常（可用率 15.0%），已触发风险观察。 |
-| 无忧链接 | 🔴 risk | **32.75** | 自动化探测连续 15 次异常（可用率 15.0%），已触发风险观察。 |
-| 灵动云 | 🔴 risk | **32.70** | 自动化探测连续 3 次异常（可用率 15.0%），已触发风险观察。 |
-| 隐形人 | 🔴 risk | **32.10** | 自动化探测连续 3 次异常（可用率 15.0%），已触发风险观察。 |
-| 梯子云 | 🔴 risk | **31.85** | 自动化探测连续 3 次异常（可用率 15.0%），已触发风险观察。 |
-| 快狸 | 🔴 risk | **31.30** | 自动化探测连续 3 次异常（可用率 15.0%），已触发风险观察。 |
+| V2RayAggregator 开源样本 | 🔴 risk | **48.35** | 自动化探测连续 0 次异常（可用率 6.2%），已触发风险观察。 |
+| 快狸 | 🔴 risk | **40.10** | 自动化探测连续 4 次异常（可用率 20.0%），已触发风险观察。 |
+| 飞猫云 | 🔴 risk | **38.95** | 自动化探测连续 4 次异常（可用率 20.0%），已触发风险观察。 |
+| 宇宙云 | 🔴 risk | **38.20** | 自动化探测连续 4 次异常（可用率 20.0%），已触发风险观察。 |
+| 极连云 | 🔴 risk | **37.90** | 自动化探测连续 4 次异常（可用率 20.0%），已触发风险观察。 |
+| 光年梯 | 🔴 risk | **37.30** | 自动化探测连续 4 次异常（可用率 20.0%），已触发风险观察。 |
+| U1S1 | 🔴 risk | **37.15** | 自动化探测连续 4 次异常（可用率 20.0%），已触发风险观察。 |
+| 灵动云 | 🔴 risk | **37.00** | 自动化探测连续 4 次异常（可用率 20.0%），已触发风险观察。 |
+| 隐形人 | 🔴 risk | **36.40** | 自动化探测连续 4 次异常（可用率 20.0%），已触发风险观察。 |
+| 梯子云 | 🔴 risk | **36.25** | 自动化探测连续 4 次异常（可用率 20.0%），已触发风险观察。 |
+| 无忧链接 | 🔴 risk | **35.35** | 自动化探测连续 16 次异常（可用率 20.0%），已触发风险观察。 |
+| 二猫云 | 🔴 risk | **30.80** | 公开目录与实测数据汇总：参考月付 ¥20.0，节点 40 个，实测速率 746.6 Mbps，延迟 36 ms，公开参考评分 4.1/5。 |
+| SKYLUMO | 🔴 risk | **30.80** | 公开目录记录已下架/停止收录（2026-11-18），仅供参考避坑。 |
+| Sogo云 | 🔴 risk | **30.80** | 公开目录与实测数据汇总：参考月付 ¥25.0，节点 45 个，实测速率 822.6 Mbps，延迟 37 ms，公开参考评分 4.1/5。 |
+| OneStep | 🔴 risk | **30.80** | 公开目录记录已下架/停止收录（2026-05-06），仅供参考避坑。 |
 <!-- AUTO_DASHBOARD_END -->
 
 ---
