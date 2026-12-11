@@ -9,6 +9,15 @@
     "content": "📝 Release Notes\niOS/tvOS: Reject\ntun.loopback_address\nin App Store builds\nFixes and improvements\n\n官方发布页：https://github.com/SagerNet/sing-box/releases/tag/v1.14.9"
   },
   {
+    "id": "n-eab5163abc",
+    "category": "客户端更新",
+    "title": "v2rayN 8.0.4",
+    "summary": "本次更新 新增 WebUI 功能，添加无头 WebAPI 支持 - #10300 v2rayN WebAPI / WebUI 配置指南 https://github.com/2dust/v2rayN/discussions/10438 支持原生 Aot，release中下载带有…",
+    "date": "2026/12/11",
+    "url": "https://github.com/2dust/v2rayN/releases/tag/8.0.4",
+    "content": "本次更新\n新增 WebUI 功能，添加无头 WebAPI 支持 -\n#10300\nv2rayN WebAPI / WebUI 配置指南\nhttps://github.com/2dust/v2rayN/discussions/10438\n支持原生 Aot，release中下载带有 aot -\n#10295\n升级 ReactiveUI  ，desktop 版本升级 ProDataGrid ，支持列的动态调整\n添加 MASQUE warp 支持 -\n#10498\n订阅中新增配配置域名预解析功能，可以按设置解析域名为 IP -\n#10220\n添加 Xray XDRIVE transport-\n#10546\n扩展 CustomOutbound 以支持多个出站 -\n#10578\n将 v2rayN WPF 项目重命名为 v2rayN.Windows\n优化自动更新，通过 GitInfoRefs  -\n#10668\nWebAPI : 补齐预解析、MASQUE/WARP 与 XDRIVE 配置项\nDesktop 版支持所有表格拖放排序 -\n#10741\n添加阿拉伯语 (ar) -\n#10759\n将所有路由规则替换为最终的出站路由规则 -\n#10776\n订阅分组中增加类型： Group / Subscription\n订阅菜单中添加\n订阅更新工作流\n，实现基础的订阅后测试等自动化\n配置右键菜单中添加\n移除不安全的配置\n，删除逻辑是依据 xray 的安全要求；同时测延迟时会自动应用\n日志每个文件大小限制 20M\n发布文件介绍，不知道下载哪个文件的请看\n\n官方发布页：https://github.com/2dust/v2rayN/releases/tag/8.0.4"
+  },
+  {
     "id": "n-5d1ef8c208",
     "category": "内核动态",
     "title": "sing-box 1.14.8",
@@ -196,15 +205,6 @@
     "date": "2026/09/30",
     "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.32",
     "content": "What's Changed\n3025efa\nfeat: add load-balance hash-key to pin a session on the inbound user (\n#3133\n) by @简直蠢丶\nBUG & Fix\n409ee57\nfix: populate HWCap from auxv on linux by\n@artbred\n41b8a05\nfix: account for TCP options in effective MSS by\n@wwqgtxx\n5019cc0\nfix: potential race condition in c.idleSession.Len() in idleCleanupExpTime() for anytls (\n#3225\n) by\n@chenx\nDust\n60f70ce\nfix: align unconnected UDP and raw IP ICMP errors with Linux for mipstack by\n@wwqgtxx\n88dcbf7\nfix: default listener tun to mips stack (\n#3264\n) by\n@jiawen\nGeng\n8d57a8c\nfix: exclude opcode from P_DATA_V1 AEAD additional data for OpenVPN (\n#3237\n) by\n@FlyingSB\n8fa048d\nfix: half-close in sing-mux by\n@proxi\nac65297\nfix: nil pconn deref when ctx is canceled during h2 ClientConn setup by\n@BestRui\nafe94da\nfix: set udp InUser metadata for mieru inbound (\n#3236\n) by\n@ryoma\nDev\nfbb6742\nfix: restart EasyTier outbound after silent overlay failure (\n#3215\n) by\n@MiaM1ku\nMaintenance\n1341769\nchore: support RX checksum offload for mipstack by\n@wwqgtxx\n3c947c7\nchore: convert support xhttp\nextra.headers\n(\n#3230\n) by\n@peter\nSolomon\n63bd52e\nchore: change default IP stack mode to mips and support\ncongestion-controller\noption for tun b…\n\n官方发布页：https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.32"
-  },
-  {
-    "id": "n-a49e9e9a8d",
-    "category": "客户端更新",
-    "title": "v2rayN 7.25.3",
-    "summary": "关于 跳过证书验证 allowInsecure 参数被移除的说明 本次更新 支持 sing-box v1.14，更新的用户注意内核版本 #9736 锁定最大 sing-box 版本 v1.14 #10091 添加通过代理更新检查更新的选项 - #10090 在核心设置界面中添加…",
-    "date": "2026/09/30",
-    "url": "https://github.com/2dust/v2rayN/releases/tag/7.25.3",
-    "content": "关于 跳过证书验证 allowInsecure 参数被移除的说明\n本次更新\n支持 sing-box v1.14，更新的用户注意内核版本\n#9736\n锁定最大 sing-box 版本 v1.14\n#10091\n添加通过代理更新检查更新的选项 -\n#10090\n在核心设置界面中添加 Mux 设置 -\n#10055\n日志和临时文件自动清理时间默认为 7 天\n调整 Clash API -\n#10088\nxray core 配置文件格式改为最新版本\n#10132\n为订阅更新添加自定义 HTTP 标头 -\n#10118\n添加阿塞拜疆语 (az) UI 本地化 -\n#10141\nhttps://github.com/XTLS/Xray-core/releases/tag/v26.9.9\n发布文件介绍，不知道下载哪个文件的请看\n\n官方发布页：https://github.com/2dust/v2rayN/releases/tag/7.25.3"
   },
   {
     "id": "n-eadd196296",
