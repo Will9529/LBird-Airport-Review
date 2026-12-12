@@ -1,5 +1,14 @@
 [
   {
+    "id": "n-653bb9bced",
+    "category": "内核动态",
+    "title": "Mihomo v1.19.35",
+    "summary": "What's Changed 0241521 feat: allow disable redir-host mapping in fake-ip mode ( #3496 ) by @i40e 7221485 feat: allow configuring XHTTP HTTP…",
+    "date": "2026/12/12",
+    "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35",
+    "content": "What's Changed\n0241521\nfeat: allow disable redir-host mapping in fake-ip mode (\n#3496\n) by\n@i40e\n7221485\nfeat: allow configuring XHTTP HTTP/2 stream receive window (\n#3331\n) by @塵\nc7af25c\nfeat: add WebSocket support to GOST relay (\n#3507\n) by\n@ztywyj\nd569d9e\nfeat: support optional userkey for Snell v6 outbound (\n#3460\n) by\n@CatMsg\nBUG & Fix\n0976eb6\nfix: PROCESS-NAME/PROCESS-PATH rules miss when any process exits during the /proc search on Linux by\n@SoulOriginal\n100ff73\nfix: correct msftncsi hostname typo in default fake-ip-filter (\n#3481\n) by\n@livy\nYao\n12b81d4\nfix: use correct format verb for subscription-userinfo parse errors (\n#3455\n) by\n@AaronChen0\n184857c\nfix: ss none packet write by\n@wwqgtxx\n2be2f08\nfix: skip expired entries when picking reusable connections for xhttp (\n#3479\n) by\n@esko\nMobius\n4b229ff\nfix: converter keep IPv6 Hysteria2 links with port hopping (\n#3610\n) by\n@AresWei\n4ffa6ee\nfix: validate websocket upgrade and Hijacker before writing 101 (\n#3538\n) by\n@iaroslav\n53f61d4\nfix: avoid xhttp init panic when the system clock is wrong (\n#3521\n) by @Bukely_\n5807ee0\nfix: forget in-flight dns lookups on ResetConnection (\n#3533\n) by\n@abhijeet\nChugh\n7e73a94\nfix: ShadowTLS v2…\n\n官方发布页：https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35"
+  },
+  {
     "id": "n-cf71d1f402",
     "category": "内核动态",
     "title": "sing-box 1.14.9",
@@ -52,15 +61,6 @@
     "date": "2026/11/28",
     "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.6",
     "content": "📝 Release Notes\nFixes and improvements\n\n官方发布页：https://github.com/SagerNet/sing-box/releases/tag/v1.14.6"
-  },
-  {
-    "id": "n-949638f3a8",
-    "category": "内核动态",
-    "title": "sing-box 1.14.5",
-    "summary": "📝 Release Notes Update NaiveProxy to 154.0.8037.49-2 Fix Linux desktop client package conflicting with the CLI package 1 Fixes and improvem…",
-    "date": "2026/11/27",
-    "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.5",
-    "content": "📝 Release Notes\nUpdate NaiveProxy to 154.0.8037.49-2\nFix Linux desktop client package conflicting with the CLI package\n1\nFixes and improvements\n1\n:\nThe Linux\ndesktop client\n(\nSFL\n) package has been renamed from\nsing-box\nto\nsfl\nand no longer installs\n/usr/bin/sing-box\n. Existing SFL users must remove the old\nsing-box\npackage once before installing the new package (daemon data in\n/var/lib/sing-box-daemon\nis preserved).\n\n官方发布页：https://github.com/SagerNet/sing-box/releases/tag/v1.14.5"
   },
   {
     "id": "n-63441e58af",
@@ -189,15 +189,6 @@
     "content": "v2.5.5\n🐞 修复问题\n修复不同来源的订阅或规则集共用缓存路径时，服务模式无法启动内核的问题\n优化文件错误日志，显示具体文件路径和失败原因\n修复 DNS 覆写：空内容报错、初始值覆盖已有设置、已填写字段残留原配置、空字段在高级编辑器中缺失\n修复 DNS 覆写中已填写的字段被 Merge 或 Script 覆盖的问题，空字段继续使用扩展配置\n修复 Merge 覆写 DNS 策略、过滤条件和 hosts 时，旧条目仍被保留的问题\n修复首次以管理员身份启动后，系统服务因数据目录所有权不符而拒绝启动内核的问题\n修复重新安装服务后内核缺失、无法继续使用 Sidecar 的问题\n修复内核未运行时，首页仍显示服务模式的问题\n修复服务重装重复请求管理员授权、卸载后误报失败的问题\n🖥️ Windows\n修复 Windows 服务因路径或目录权限问题无法启动时，缺少重新安装服务的提示\n修复 Windows 服务回退检查失败后状态未更新、无法重新尝试 Sidecar 的问题\n🐧 Linux\nLinux 修复安装或修复服务后仍无法启动内核、开启 TUN 模式的问题\n🚀 优化改进\n优化扩展覆写配置和脚本编辑窗口，提示作用范围、执行顺序及应用设置优先级，并高亮当前步骤\n优化 DNS 覆写开关：按订阅独立记忆，自动关闭仅影响当前订阅，并提示作用范围\n优化系统服务兼容性检查：升级后服务版本或协议不兼容时，提示重新安装\n优化预构建资源，补充 ASN 数据库文件\n扩展配置或脚本写入由应用设置接管的字段时，弹出提示并在扩展日志中记录该值已被丢弃\n下载地址\nWindows (不再支持Win7)\n正常版本(推荐)\n64位(常用)\n|\nARM64(不常用)\n内置Webview2版(体积较大，仅在企业版系统或无法安装webview2时使用)\n64位\n|\nARM64\nmacOS\nApple M芯片\n|\nIntel芯片\nLinux\nDEB包(Debian系) 使用 apt ./路径 安装\n64位\n|\nARM64\n|\nARMv7\nRPM包(Redhat系) 使用 dnf ./路径 安装\n64位\n|\nARM64\n|\nARMv7\nFAQ\n常见问题\n稳定机场VPN推荐\n狗狗加速\nCreated at Tue Sep 22 21:38:47 CST 2026.\n\n官方发布页：https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.5"
   },
   {
-    "id": "n-576c466dc5",
-    "category": "客户端更新",
-    "title": "Clash Verge Rev v2.5.2",
-    "summary": "v2.5.2 🐞 修复问题 修复 macOS 托盘速率显示样式异常 修复订阅 TLS 1.0/1.1 等过旧协议时显示更明确错误原因 修复 gzip 压缩订阅响应被当作无效 YAML 导致导入失败的问题 修复订阅 URL 使用空密码 Basic Auth 时未发送认证信息的问题…",
-    "date": "2026/10/01",
-    "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.2",
-    "content": "v2.5.2\n🐞 修复问题\n修复 macOS 托盘速率显示样式异常\n修复订阅 TLS 1.0/1.1 等过旧协议时显示更明确错误原因\n修复 gzip 压缩订阅响应被当作无效 YAML 导致导入失败的问题\n修复订阅 URL 使用空密码 Basic Auth 时未发送认证信息的问题\n修复 Linux 托盘可能与其他 Tauri 程序冲突导致的图标异常\n修复前端连接页面导致的内存泄漏\n修复 macOS 12（Monterey）首页 IP 卡片兼容性问题\n修复首页代理卡片可能错误显示通信异常的问题\n修复 Fake-IP 模式开启 IPv6 后未生成 fake-ip-range6 的问题\n修复 DNS 覆写的高级模式无法正常编辑\n修复部分非标准 WebDAV 服务器在备份目录已存在时的问题\n修复 Linux 应用内更新问题\n修复 JS 脚本验证因 console 方法调用导致的执行失败问题\n修复 macOS 内存压力下 WebView 渲染进程被系统终止引发的白屏与主进程内存泄漏\n修复全局热键开关设置可能被意外覆盖的问题\n修复编辑节点时 Base64 解码未能正确处理非 ASCII 字符的问题\n修复订阅规则编辑器自定义规则偶发显示为空的问题\n修复开启“允许局域网连接”后，其他局域网设备仍可能无法连接代理的问题\n修复“允许局域网连接”页面可能无法显示网络接口的问题\n修复导入包含无效 v2ray-plugin 参数的 ss:// 链接时可能崩溃的问题\n修复 macOS 托盘图标可能闪烁的问题\n修复 macOS 应用启动及从菜单栏重新打开时，窗口可能无法正确激活的问题\n修复 macOS App Translocation 状态下服务安装或启动异常的问题\n修复异常窗口尺寸被保存后，应用窗口可能无法正常显示的问题\n修复首页上传和下载总流量统计不准确的问题\n修复首页当前代理状态偶尔不同步的问题\n修复 URLTest 代理组未出现在部分代理组选择列表中的问题\n修复切换代理模式失败时未正确显示错误的问题\n修复重新加载 Clash 配置后规则页面数据未及时刷新的问题\n修复全局快捷键隐藏主窗口行为异常的问题\n修复外部控制器 CORS 编辑时输入框可能丢失焦点的问题\n修复日志刷新时页面可能被强制滚动到底部的问题\n修复全局扩展脚本中的通配符配置可能生成无效 YAML 的问题\n修复代理组筛选后定位及滚动位置恢复异常的问题\n修复编辑订阅配置时清空 HTTP 请求超时会报错的问题\n修复纯 IP 连接的主机地址显示错误，并保留目标 IP 为空时的地址回退\n修复 Windows 管理员模式下启动 TUN 时因等待不可用 Service 导致延迟 30 秒的问题\n修复内核启动慢导致首页上下跳动的问题\n修复 VLESS xhttp 链接解析及 IPv6 地址格式问题\n修复通过普通导入或深链导入订阅后，自…\n\n官方发布页：https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.2"
-  },
-  {
     "id": "n-a6f4017626",
     "category": "内核动态",
     "title": "Mihomo v1.19.32",
@@ -250,14 +241,5 @@
     "date": "2026/07/08",
     "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.28",
     "content": "What's Changed\nea19cda\nfeat: add\nrematch\noutbound type and\nREMATCH-NAME\nrule type (\n#2862\n) by\n@peter\nSolomon\nd20e850\nfeat: support custom peer-info for openvpn outbound (\n#2926\n) by\n@Easy-Ez\n1686d56\nfeat: convert support\nsession-table\nand\nsession-length\nfor\nxhttp-opts\nfields (\n#2889\n) by\n@legiz-ru\n01111ff\nfeat: add\nhandshake-timeout\nfor masque by\n@wwqgtxx\n1c4f7c4\nfeat: support shadow-tls for snell by\n@wwqgtxx\n1f80d91\nfeat: support\nsession-table\nand\nsession-length\nfor xhttp client by\n@wwqgtxx\n2f510e8\nfeat: support tlsmirror for vmess by\n@wwqgtxx\n7870f8f\nfeat: add\nhandshake-timeout\nfor OpenVPN by\n@wwqgtxx\n8c40e36\nfeat: support\nfallback-lazy-query\nfor dns section by\n@wwqgtxx\n8e2aba4\nfeat: support\nnetwork: h3-l4proxy\nfor masque outbound by\n@wwqgtxx\na198581\nfeat: support mkcp for vmess by\n@wwqgtxx\na1c09ad\nfeat: support restls for shadowsocks listener by\n@wwqgtxx\nad730ae\nfeat: support\nlisten-routing-mark\nfor dns section by\n@wwqgtxx\nbe9164e\nfeat: add\ndefault-selected\nfor select group by\n@wwqgtxx\nd67572b\nfeat: support\nrouting-mark\nfor listeners except tun/redir/tproxy and top-level\nexternal-controller-routing-mark\nby\n@wwqgtxx\ne10a1a7\nfeat: support mekya for vmess by\n@wwqgtxx\n85c1798\nbrea…\n\n官方发布页：https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.28"
-  },
-  {
-    "id": "n-3ae770243a",
-    "category": "内核动态",
-    "title": "Mihomo v1.19.27",
-    "summary": "What's Changed 90b1066 feat: add ping keepalive support for OpenVPN ( #2859 ) by @puppywang fd2112e feat: add built-in proxy PASS-RULE ( #2…",
-    "date": "2026/06/06",
-    "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.27",
-    "content": "What's Changed\n90b1066\nfeat: add ping keepalive support for OpenVPN (\n#2859\n) by\n@puppywang\nfd2112e\nfeat: add built-in proxy PASS-RULE (\n#2873\n) by\n@echsfxy\n1e62d55\nfeat: add\nempty-fallback\nto group options allows for customization instead of hardcoding\nCOMPATIBLE\nby\n@wwqgtxx\n317bfc2\nfeat: add\nallow-insecure\nconfig to anytls/trojan/vless listeners for nginx/caddy front users by\n@wwqgtxx\n358fa5e\nfeat: add\nage-secret-key\nfor proxy-provider and\n-age-secret-key\nfor cmdline to support age armor format config decryption by\n@wwqgtxx\nbd72c65\nfeat: remove\nglobal-client-fingerprint\n, please set\nclient-fingerprint\ndirectly on the proxy instead by\n@wwqgtxx\ne928ef5\nfeat: add\npath-in-bundle\nto rule-providers to support extract from BundleMRS.7z when the local file does not exist by\n@wwqgtxx\nBUG & Fix\n1184850\nfix: quic sniffer out-of-bounds read causes process crash via single UDP packet by\n@guanni\nQu\n1abd126\nfix: validation error handling for age-secret-key by\n@wwqgtxx\n5184081\nfix: socks4 readUntilNull unbounded memory allocation by\n@guanni\nQu\n5bdb1cc\nfix: trojan protocol WaitReadFrom panic via oversized UDP relay length field by\n@guanni\nQu\n9761bcd\nfix: exchangeQUIC not fully respecting context…\n\n官方发布页：https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.27"
   }
 ]
