@@ -21,7 +21,7 @@
 ## 实时自动化探测看板 (Live Snapshot)
 
 <!-- AUTO_DASHBOARD_START -->
-> 最近一次自动探测时间：`2026-12-13 12:57 UTC+8`（共收录 `151` 个观测目标：🟢 正常 `108` · 🟡 观察 `0` · 🔴 风险 `43`；纯技术学习用途，不构成任何建议）
+> 最近一次自动探测时间：`2026-12-14 04:28 UTC+8`（共收录 `145` 个观测目标：🟢 正常 `103` · 🟡 观察 `0` · 🔴 风险 `42`；纯技术学习用途，不构成任何建议）
 
 ### 观测榜单节选（Top 30，完整全量见 [`data/airports.json`](./data/airports.json)）
 
@@ -29,54 +29,54 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | 速界 | 🟢 normal | **92.70** | 52 | 37.0 | 100.0% | `directory_bench` |
 | 光速云 | 🟢 normal | **92.40** | 50 | 36.5 | 100.0% | `directory_bench` |
-| [BoostNet](https://999.boostnet1.com/) | 🟢 normal | **90.65** | 0 | 29.87 | 99.0% | `web_health` |
-| [智连](https://www.zhilianzl.cc/) | 🟢 normal | **90.25** | 0 | 85.08 | 99.0% | `web_health` |
-| [88云加速](https://www.8891888.xyz/) | 🟢 normal | **89.60** | 0 | 66.37 | 99.0% | `web_health` |
-| [狗狗加速器](https://www.dginv.click/) | 🟢 normal | **89.15** | 0 | 75.29 | 99.0% | `web_health` |
-| [拼好连](https://runwayhz.com/) | 🟢 normal | **88.75** | 0 | 103.52 | 99.0% | `web_health` |
-| [YToo](https://y-too.net/) | 🟢 normal | **87.55** | 0 | 74.44 | 96.0% | `web_health` |
-| [星辰vpn](http://c.kilxs.cn/?path=register) | 🟢 normal | **86.75** | 0 | 125.62 | 99.0% | `web_health` |
-| [Kuromis](https://www.kuromis.com/) | 🟢 normal | **85.55** | 0 | 11.51 | 96.0% | `web_health` |
-| [NoMoreWalls 开源样本](https://github.com/peasoft/NoMoreWalls) | 🟢 normal | **85.35** | 129 | 94.61 | 87.5% | `tcp_passive` |
-| [榴莲云](https://everettvip01.liulianyunaff.com/) | 🟢 normal | **85.30** | 0 | 183.85 | 99.0% | `web_health` |
-| [边缘节点](https://evervip01.edgenovaaff.com/) | 🟢 normal | **85.20** | 42 | 162.84 | 99.0% | `web_health` |
-| [灵猫网络](https://lm.civetxx.cfd/) | 🟢 normal | **84.15** | 50 | 216.0 | 99.0% | `web_health` |
-| [Pawdroid 开源样本](https://github.com/Pawdroid/Free-servers) | 🟢 normal | **84.10** | 11 | 129.51 | 90.91% | `tcp_passive` |
-| [Au1rxx 开源聚合样本](https://github.com/Au1rxx/free-vpn-subscriptions) | 🟢 normal | **83.85** | 593 | 175.0 | 93.75% | `tcp_passive` |
-| [顺畅网络](https://scwljsq.scl168.club/) | 🟢 normal | **83.85** | 0 | 205.29 | 99.0% | `web_health` |
-| [环球梯](https://everett7623.huanqiutiaff.com/) | 🟢 normal | **83.50** | 60 | 184.13 | 99.0% | `web_health` |
-| [FlowerCloud](https://api-flowercloud.com/) | 🟢 normal | **83.20** | 0 | 64.31 | 96.0% | `web_health` |
-| [瞬云](http://ddd.jichang.best/) | 🟢 normal | **83.10** | 0 | 205.05 | 99.0% | `web_health` |
-| [神行加速](https://everett01.shenxingaff.com/) | 🟢 normal | **82.70** | 0 | 192.45 | 99.0% | `web_health` |
-| [可信云](https://everett7623.kosingaff.com/) | 🟢 normal | **82.35** | 50 | 225.61 | 99.0% | `web_health` |
-| [九云](https://216.236.63.122/) | 🟢 normal | **82.20** | 0 | 237.09 | 99.0% | `web_health` |
-| [唯兔云](https://vfdgd5.fedttt.my/) | 🟢 normal | **81.95** | 50 | 263.45 | 99.0% | `web_health` |
+| [智连](https://www.zhilianzl.cc/) | 🟢 normal | **91.55** | 0 | 60.27 | 99.0% | `web_health` |
+| [拼好连](https://runwayhz.com/) | 🟢 normal | **89.20** | 0 | 96.01 | 99.0% | `web_health` |
+| [Pawdroid 开源样本](https://github.com/Pawdroid/Free-servers) | 🟢 normal | **87.05** | 11 | 157.54 | 100.0% | `tcp_passive` |
+| [YToo](https://y-too.net/) | 🟢 normal | **86.45** | 0 | 98.06 | 96.0% | `web_health` |
+| [榴莲云](https://everettvip01.liulianyunaff.com/) | 🟢 normal | **86.40** | 0 | 158.05 | 99.0% | `web_health` |
+| [边缘节点](https://evervip01.edgenovaaff.com/) | 🟢 normal | **86.30** | 42 | 140.2 | 99.0% | `web_health` |
+| [Kuromis](https://www.kuromis.com/) | 🟢 normal | **85.30** | 0 | 33.11 | 96.0% | `web_health` |
+| [灵猫网络](https://lm.civetxx.cfd/) | 🟢 normal | **85.25** | 50 | 192.34 | 99.0% | `web_health` |
+| [环球梯](https://everett7623.huanqiutiaff.com/) | 🟢 normal | **84.60** | 60 | 158.18 | 99.0% | `web_health` |
+| [顺畅网络](https://scwljsq.scl168.club/) | 🟢 normal | **84.05** | 0 | 198.12 | 99.0% | `web_health` |
+| [神行加速](https://everett01.shenxingaff.com/) | 🟢 normal | **84.00** | 0 | 158.87 | 99.0% | `web_health` |
+| [FlowerCloud](https://api-flowercloud.com/) | 🟢 normal | **83.65** | 0 | 55.53 | 96.0% | `web_health` |
+| [瞬云](http://ddd.jichang.best/) | 🟢 normal | **83.50** | 0 | 194.07 | 99.0% | `web_health` |
+| [九云](https://216.236.63.122/) | 🟢 normal | **83.50** | 0 | 212.3 | 99.0% | `web_health` |
+| [可信云](https://everett7623.kosingaff.com/) | 🟢 normal | **83.45** | 50 | 200.94 | 99.0% | `web_health` |
+| [唯兔云](https://vfdgd5.fedttt.my/) | 🟢 normal | **83.05** | 50 | 241.52 | 99.0% | `web_health` |
+| [Firefly](https://umi.fireflychat.net/) | 🟢 normal | **81.95** | 0 | 201.03 | 99.0% | `web_health` |
 | 动力港 | 🟢 normal | **81.80** | 70 | 85.0 | 92.0% | `directory_index` |
-| [Bitz Net](https://bas.webitz.net/) | 🟢 normal | **81.60** | 0 | 100.62 | 99.0% | `web_health` |
-| [Firefly](https://umi.fireflychat.net/) | 🟢 normal | **80.40** | 0 | 232.61 | 99.0% | `web_health` |
-| [Nexitally](https://nxonearth.com/) | 🟢 normal | **80.05** | 0 | 74.0 | 96.0% | `web_health` |
-| [TNTCloud](http://web01.tntyun.cc/) | 🟢 normal | **80.05** | 0 | 258.23 | 99.0% | `web_health` |
+| [龙猫云](https://inv06.lmaff01.cc/) | 🟢 normal | **80.60** | 0 | 263.67 | 99.0% | `web_health` |
+| [Bitz Net](https://bas.webitz.net/) | 🟢 normal | **80.30** | 0 | 125.95 | 99.0% | `web_health` |
+| [Happy Vless](https://www.cheerw.com/) | 🟢 normal | **80.10** | 0 | 302.74 | 99.0% | `web_health` |
 | 跨界云 | 🟢 normal | **79.90** | 0 | 85.0 | 92.0% | `directory_index` |
+| [TNTCloud](http://web01.tntyun.cc/) | 🟢 normal | **79.40** | 0 | 270.47 | 99.0% | `web_health` |
+| [AmyTelecom](https://www.amytele.co/) | 🟢 normal | **79.15** | 0 | 208.21 | 96.0% | `web_health` |
+| [Forest](https://cdn2.forest-gw.com/) | 🟢 normal | **78.55** | 0 | 258.42 | 99.0% | `web_health` |
+| [KuLi云](https://haiwanlink.com/10?site=13hao) | 🟢 normal | **78.55** | 0 | 280.0 | 96.0% | `web_health` |
+| [NoMoreWalls 开源样本](https://github.com/peasoft/NoMoreWalls) | 🟢 normal | **77.95** | 128 | 191.43 | 81.25% | `tcp_passive` |
+| [闪跃](https://flashleap.homes/) | 🟢 normal | **77.65** | 0 | 321.8 | 99.0% | `web_health` |
 
-### 风险与跑路预警节选（共 `43` 条，完整见 [`data/risk.json`](./data/risk.json)）
+### 风险与跑路预警节选（共 `42` 条，完整见 [`data/risk.json`](./data/risk.json)）
 
 | 目标 | 状态 | 综合分 | 说明 |
 | :--- | :---: | :---: | :--- |
-| V2RayAggregator 开源样本 | 🔴 risk | **64.20** | 自动化探测连续 0 次异常（可用率 37.5%），已触发风险观察。 |
-| Barry-V2ray 开源样本 | 🔴 risk | **63.75** | 自动化探测连续 0 次异常（可用率 43.8%），已触发风险观察。 |
-| 飞猫云 | 🔴 risk | **37.15** | 自动化探测连续 13 次异常（可用率 20.0%），已触发风险观察。 |
-| 宇宙云 | 🔴 risk | **36.40** | 自动化探测连续 13 次异常（可用率 20.0%），已触发风险观察。 |
-| 快狸 | 🔴 risk | **36.15** | 自动化探测连续 13 次异常（可用率 20.0%），已触发风险观察。 |
-| 极连云 | 🔴 risk | **36.10** | 自动化探测连续 13 次异常（可用率 20.0%），已触发风险观察。 |
-| 光年梯 | 🔴 risk | **35.50** | 自动化探测连续 13 次异常（可用率 20.0%），已触发风险观察。 |
-| U1S1 | 🔴 risk | **35.35** | 自动化探测连续 13 次异常（可用率 20.0%），已触发风险观察。 |
-| 灵动云 | 🔴 risk | **35.20** | 自动化探测连续 13 次异常（可用率 20.0%），已触发风险观察。 |
-| 隐形人 | 🔴 risk | **34.60** | 自动化探测连续 13 次异常（可用率 20.0%），已触发风险观察。 |
-| 梯子云 | 🔴 risk | **34.45** | 自动化探测连续 13 次异常（可用率 20.0%），已触发风险观察。 |
+| V2RayAggregator 开源样本 | 🔴 risk | **63.95** | 自动化探测连续 0 次异常（可用率 37.5%），已触发风险观察。 |
+| Barry-V2ray 开源样本 | 🔴 risk | **55.80** | 自动化探测连续 0 次异常（可用率 31.2%），已触发风险观察。 |
+| 飞猫云 | 🔴 risk | **37.15** | 自动化探测连续 14 次异常（可用率 20.0%），已触发风险观察。 |
+| 快狸 | 🔴 risk | **37.00** | 自动化探测连续 14 次异常（可用率 20.0%），已触发风险观察。 |
+| 宇宙云 | 🔴 risk | **36.40** | 自动化探测连续 14 次异常（可用率 20.0%），已触发风险观察。 |
+| 极连云 | 🔴 risk | **36.10** | 自动化探测连续 14 次异常（可用率 20.0%），已触发风险观察。 |
+| 光年梯 | 🔴 risk | **35.50** | 自动化探测连续 14 次异常（可用率 20.0%），已触发风险观察。 |
+| 灵动云 | 🔴 risk | **35.20** | 自动化探测连续 14 次异常（可用率 20.0%），已触发风险观察。 |
+| 隐形人 | 🔴 risk | **34.60** | 自动化探测连续 14 次异常（可用率 20.0%），已触发风险观察。 |
+| 梯子云 | 🔴 risk | **34.45** | 自动化探测连续 14 次异常（可用率 20.0%），已触发风险观察。 |
 | 二猫云 | 🔴 risk | **30.80** | 公开目录与实测数据汇总：参考月付 ¥20.0，节点 40 个，实测速率 746.6 Mbps，延迟 36 ms，公开参考评分 4.1/5。 |
 | SKYLUMO | 🔴 risk | **30.80** | 公开目录记录已下架/停止收录（2026-11-18），仅供参考避坑。 |
 | Sogo云 | 🔴 risk | **30.80** | 公开目录与实测数据汇总：参考月付 ¥25.0，节点 45 个，实测速率 822.6 Mbps，延迟 37 ms，公开参考评分 4.1/5。 |
 | OneStep | 🔴 risk | **30.80** | 公开目录记录已下架/停止收录（2026-05-06），仅供参考避坑。 |
+| 快帆云 | 🔴 risk | **30.80** | 社区公开风险清单记录：跑路（2025）。 |
 <!-- AUTO_DASHBOARD_END -->
 
 ---
