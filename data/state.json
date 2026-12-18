@@ -2,9 +2,9 @@
   "targets": {
     "au1rxx-free-vpn": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 864,
+      "total_probes": 880,
       "daily": {
         "2026-11-23": {
           "score": 74.25,
@@ -179,6 +179,13 @@
           "uptime": 93.75,
           "speed": 180.8,
           "latency": 193.57,
+          "loss": 6.25
+        },
+        "2026-12-18": {
+          "score": 89.15,
+          "uptime": 93.75,
+          "speed": 238.5,
+          "latency": 56.94,
           "loss": 6.25
         }
       },
@@ -497,14 +504,23 @@
           "latency": 193.57,
           "score": 83.0,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 93.75,
+          "ttfbMs": 740.04,
+          "latency": 56.94,
+          "score": 89.15,
+          "health": "ok"
         }
       }
     },
     "nomorewalls-oss": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 864,
+      "total_probes": 880,
       "daily": {
         "2026-11-23": {
           "score": 78.85,
@@ -679,6 +695,13 @@
           "uptime": 93.75,
           "speed": 201.3,
           "latency": 145.07,
+          "loss": 6.25
+        },
+        "2026-12-18": {
+          "score": 62.55,
+          "uptime": 93.75,
+          "speed": 11.2,
+          "latency": 1399.3,
           "loss": 6.25
         }
       },
@@ -997,14 +1020,23 @@
           "latency": 145.07,
           "score": 86.4,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 93.75,
+          "ttfbMs": 408.02,
+          "latency": 1399.3,
+          "score": 62.55,
+          "health": "ok"
         }
       }
     },
     "v2ray-aggregator-oss": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 864,
+      "total_probes": 880,
       "daily": {
         "2026-11-23": {
           "score": 49.25,
@@ -1179,6 +1211,13 @@
           "uptime": 31.25,
           "speed": 81.2,
           "latency": 15.83,
+          "loss": 68.75
+        },
+        "2026-12-18": {
+          "score": 60.7,
+          "uptime": 31.25,
+          "speed": 81.2,
+          "latency": 29.63,
           "loss": 68.75
         }
       },
@@ -1497,14 +1536,23 @@
           "latency": 15.83,
           "score": 60.95,
           "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 31.25,
+          "ttfbMs": 504.26,
+          "latency": 29.63,
+          "score": 60.7,
+          "health": "down"
         }
       }
     },
     "barry-v2ray-oss": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 864,
+      "total_probes": 880,
       "daily": {
         "2026-11-23": {
           "score": 51.65,
@@ -1680,6 +1728,13 @@
           "speed": 78.1,
           "latency": 225.36,
           "loss": 56.25
+        },
+        "2026-12-18": {
+          "score": 59.45,
+          "uptime": 37.5,
+          "speed": 82.0,
+          "latency": 136.16,
+          "loss": 62.5
         }
       },
       "slots": {
@@ -1997,14 +2052,23 @@
           "latency": 225.36,
           "score": 59.4,
           "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 37.5,
+          "ttfbMs": 1933.19,
+          "latency": 136.16,
+          "score": 59.45,
+          "health": "down"
         }
       }
     },
     "pawdroid-free-oss": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 503,
+      "total_probes": 519,
       "daily": {
         "2026-11-23": {
           "score": 85.5,
@@ -2180,6 +2244,13 @@
           "speed": 248.3,
           "latency": 70.47,
           "loss": 0.0
+        },
+        "2026-12-18": {
+          "score": 85.2,
+          "uptime": 93.75,
+          "speed": 205.5,
+          "latency": 135.06,
+          "loss": 6.25
         }
       },
       "slots": {
@@ -2497,14 +2568,23 @@
           "latency": 70.47,
           "score": 91.4,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 93.75,
+          "ttfbMs": 1908.9,
+          "latency": 135.06,
+          "score": 85.2,
+          "health": "ok"
         }
       }
     },
     "amytelecom": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 73.5,
@@ -2679,6 +2759,13 @@
           "uptime": 96.0,
           "speed": 189.7,
           "latency": 183.08,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 86.65,
+          "uptime": 96.0,
+          "speed": 249.3,
+          "latency": 45.1,
           "loss": 0.5
         }
       },
@@ -2997,14 +3084,23 @@
           "latency": 183.08,
           "score": 80.25,
           "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 45.1,
+          "latency": 45.1,
+          "score": 86.65,
+          "health": "waf_protected"
         }
       }
     },
     "kuromis": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 72.6,
@@ -3179,6 +3275,13 @@
           "uptime": 96.0,
           "speed": 249.6,
           "latency": 5.12,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 67.45,
+          "uptime": 96.0,
+          "speed": 84.0,
+          "latency": 427.72,
           "loss": 0.5
         }
       },
@@ -3497,14 +3600,23 @@
           "latency": 5.12,
           "score": 85.8,
           "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 427.72,
+          "latency": 427.72,
+          "score": 67.45,
+          "health": "waf_protected"
         }
       }
     },
     "wgetcloud": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 76.6,
@@ -3675,6 +3787,13 @@
           "loss": 0.5
         },
         "2026-12-17": {
+          "score": 70.6,
+          "uptime": 96.0,
+          "speed": 147.8,
+          "latency": 280.0,
+          "loss": 0.5
+        },
+        "2026-12-18": {
           "score": 70.6,
           "uptime": 96.0,
           "speed": 147.8,
@@ -3997,14 +4116,23 @@
           "latency": 280.0,
           "score": 70.6,
           "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 70.6,
+          "health": "waf_protected"
         }
       }
     },
     "forest": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 73.35,
@@ -4179,6 +4307,13 @@
           "uptime": 99.0,
           "speed": 166.4,
           "latency": 248.69,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 79.65,
+          "uptime": 99.0,
+          "speed": 172.1,
+          "latency": 235.88,
           "loss": 0.5
         }
       },
@@ -4497,14 +4632,23 @@
           "latency": 248.69,
           "score": 79.0,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 235.88,
+          "latency": 235.88,
+          "score": 79.65,
+          "health": "ok"
         }
       }
     },
     "bitz-net": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 69.15,
@@ -4679,6 +4823,13 @@
           "uptime": 99.0,
           "speed": 192.8,
           "latency": 189.45,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 80.3,
+          "uptime": 99.0,
+          "speed": 218.2,
+          "latency": 132.4,
           "loss": 0.5
         }
       },
@@ -4997,14 +5148,23 @@
           "latency": 189.45,
           "score": 77.45,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 132.4,
+          "latency": 132.4,
+          "score": 80.3,
+          "health": "ok"
         }
       }
     },
     "ap-36a9d023": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 76.95,
@@ -5175,6 +5335,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 75.0,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 75.0,
           "uptime": 92.0,
           "speed": 120.0,
@@ -5497,14 +5664,23 @@
           "latency": 85.0,
           "score": 75.0,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 75.0,
+          "health": "skipped"
         }
       }
     },
     "ap-b16d7c96": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 91.35,
@@ -5679,6 +5855,13 @@
           "uptime": 99.0,
           "speed": 183.0,
           "latency": 211.43,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 83.7,
+          "uptime": 99.0,
+          "speed": 178.5,
+          "latency": 221.47,
           "loss": 0.5
         }
       },
@@ -5997,14 +6180,23 @@
           "latency": 211.43,
           "score": 84.35,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 221.47,
+          "latency": 221.47,
+          "score": 83.7,
+          "health": "ok"
         }
       }
     },
     "ap-72ee0825": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 93.0,
@@ -6179,6 +6371,13 @@
           "uptime": 99.0,
           "speed": 11.9,
           "latency": 703.53,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 62.1,
+          "uptime": 99.0,
+          "speed": 11.9,
+          "latency": 706.33,
           "loss": 0.5
         }
       },
@@ -6497,14 +6696,23 @@
           "latency": 703.53,
           "score": 62.1,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 706.33,
+          "latency": 706.33,
+          "score": 62.1,
+          "health": "ok"
         }
       }
     },
     "ap-3766603f": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 23,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 24,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 92.05,
@@ -6675,6 +6883,13 @@
           "loss": 35.0
         },
         "2026-12-17": {
+          "score": 35.5,
+          "uptime": 20.0,
+          "speed": 30.8,
+          "latency": 280.0,
+          "loss": 35.0
+        },
+        "2026-12-18": {
           "score": 35.5,
           "uptime": 20.0,
           "speed": 30.8,
@@ -6997,14 +7212,23 @@
           "latency": 280.0,
           "score": 35.5,
           "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 20.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 35.5,
+          "health": "down"
         }
       }
     },
     "ap-320de560": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 23,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 24,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 93.7,
@@ -7179,6 +7403,13 @@
           "uptime": 20.0,
           "speed": 33.0,
           "latency": 255.29,
+          "loss": 35.0
+        },
+        "2026-12-18": {
+          "score": 38.95,
+          "uptime": 20.0,
+          "speed": 37.9,
+          "latency": 200.58,
           "loss": 35.0
         }
       },
@@ -7497,14 +7728,23 @@
           "latency": 255.29,
           "score": 37.0,
           "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 20.0,
+          "ttfbMs": 200.58,
+          "latency": 200.58,
+          "score": 38.95,
+          "health": "down"
         }
       }
     },
     "ap-23d38921": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 23,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 24,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 92.8,
@@ -7675,6 +7915,13 @@
           "loss": 35.0
         },
         "2026-12-17": {
+          "score": 36.4,
+          "uptime": 20.0,
+          "speed": 30.8,
+          "latency": 280.0,
+          "loss": 35.0
+        },
+        "2026-12-18": {
           "score": 36.4,
           "uptime": 20.0,
           "speed": 30.8,
@@ -7997,14 +8244,23 @@
           "latency": 280.0,
           "score": 36.4,
           "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 20.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 36.4,
+          "health": "down"
         }
       }
     },
     "ap-75c3e19a": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 77.1,
@@ -8179,6 +8435,13 @@
           "uptime": 99.0,
           "speed": 209.3,
           "latency": 152.43,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 85.05,
+          "uptime": 99.0,
+          "speed": 205.6,
+          "latency": 160.74,
           "loss": 0.5
         }
       },
@@ -8497,14 +8760,23 @@
           "latency": 152.43,
           "score": 85.5,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 160.74,
+          "latency": 160.74,
+          "score": 85.05,
+          "health": "ok"
         }
       }
     },
     "ap-667105f9": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 77.1,
@@ -8679,6 +8951,13 @@
           "uptime": 99.0,
           "speed": 228.6,
           "latency": 109.13,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 87.4,
+          "uptime": 99.0,
+          "speed": 226.1,
+          "latency": 114.62,
           "loss": 0.5
         }
       },
@@ -8997,14 +9276,23 @@
           "latency": 109.13,
           "score": 87.65,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 114.62,
+          "latency": 114.62,
+          "score": 87.4,
+          "health": "ok"
         }
       }
     },
     "ap-0955fbc8": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 22,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 23,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 93.2,
@@ -9175,6 +9463,13 @@
           "loss": 100.0
         },
         "2026-12-17": {
+          "score": 30.8,
+          "uptime": 0.0,
+          "speed": 5.0,
+          "latency": 420.0,
+          "loss": 100.0
+        },
+        "2026-12-18": {
           "score": 30.8,
           "uptime": 0.0,
           "speed": 5.0,
@@ -9497,14 +9792,23 @@
           "latency": 420.0,
           "score": 30.8,
           "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 0.0,
+          "ttfbMs": null,
+          "latency": 420.0,
+          "score": 30.8,
+          "health": "down"
         }
       }
     },
     "u1s1": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 91.4,
@@ -9675,6 +9979,13 @@
           "loss": 35.0
         },
         "2026-12-17": {
+          "score": 76.45,
+          "uptime": 96.0,
+          "speed": 147.8,
+          "latency": 280.0,
+          "loss": 0.5
+        },
+        "2026-12-18": {
           "score": 76.45,
           "uptime": 96.0,
           "speed": 147.8,
@@ -9997,14 +10308,23 @@
           "latency": 280.0,
           "score": 76.45,
           "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 76.45,
+          "health": "waf_protected"
         }
       }
     },
     "happy-vless": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 77.1,
@@ -10179,6 +10499,13 @@
           "uptime": 99.0,
           "speed": 237.0,
           "latency": 90.21,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 90.45,
+          "uptime": 99.0,
+          "speed": 240.5,
+          "latency": 82.49,
           "loss": 0.5
         }
       },
@@ -10497,14 +10824,23 @@
           "latency": 90.21,
           "score": 90.0,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 82.49,
+          "latency": 82.49,
+          "score": 90.45,
+          "health": "ok"
         }
       }
     },
     "ap-2628ff0d": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 76.2,
@@ -10679,6 +11015,13 @@
           "uptime": 99.0,
           "speed": 246.3,
           "latency": 69.41,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 91.55,
+          "uptime": 99.0,
+          "speed": 257.4,
+          "latency": 33.58,
           "loss": 0.5
         }
       },
@@ -10997,14 +11340,23 @@
           "latency": 69.41,
           "score": 90.0,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 33.58,
+          "latency": 33.58,
+          "score": 91.55,
+          "health": "ok"
         }
       }
     },
     "nexitally": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 69.15,
@@ -11175,6 +11527,13 @@
           "loss": 0.5
         },
         "2026-12-17": {
+          "score": 70.6,
+          "uptime": 96.0,
+          "speed": 147.8,
+          "latency": 280.0,
+          "loss": 0.5
+        },
+        "2026-12-18": {
           "score": 70.6,
           "uptime": 96.0,
           "speed": 147.8,
@@ -11497,14 +11856,23 @@
           "latency": 280.0,
           "score": 70.6,
           "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 70.6,
+          "health": "waf_protected"
         }
       }
     },
     "ap-1beab829": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 74.7,
@@ -11679,6 +12047,13 @@
           "uptime": 99.0,
           "speed": 103.2,
           "latency": 390.54,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 73.1,
+          "uptime": 99.0,
+          "speed": 86.4,
+          "latency": 428.3,
           "loss": 0.5
         }
       },
@@ -11997,14 +12372,23 @@
           "latency": 390.54,
           "score": 74.65,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 428.3,
+          "latency": 428.3,
+          "score": 73.1,
+          "health": "ok"
         }
       }
     },
     "ytoo": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 76.65,
@@ -12179,6 +12563,13 @@
           "uptime": 96.0,
           "speed": 199.8,
           "latency": 159.63,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 86.9,
+          "uptime": 96.0,
+          "speed": 230.6,
+          "latency": 88.45,
           "loss": 0.5
         }
       },
@@ -12497,14 +12888,23 @@
           "latency": 159.63,
           "score": 83.6,
           "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 88.45,
+          "latency": 88.45,
+          "score": 86.9,
+          "health": "waf_protected"
         }
       }
     },
     "ap-ccfd5bab": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 88.65,
@@ -12679,6 +13079,13 @@
           "uptime": 99.0,
           "speed": 11.9,
           "latency": 885.44,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 60.7,
+          "uptime": 99.0,
+          "speed": 11.9,
+          "latency": 803.02,
           "loss": 0.5
         }
       },
@@ -12997,14 +13404,23 @@
           "latency": 885.44,
           "score": 60.7,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 803.02,
+          "latency": 803.02,
+          "score": 60.7,
+          "health": "ok"
         }
       }
     },
     "ap-ef8b9e4d": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 79.95,
@@ -13179,6 +13595,13 @@
           "uptime": 99.0,
           "speed": 205.7,
           "latency": 160.55,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 86.1,
+          "uptime": 99.0,
+          "speed": 201.6,
+          "latency": 169.74,
           "loss": 0.5
         }
       },
@@ -13497,14 +13920,23 @@
           "latency": 160.55,
           "score": 86.55,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 169.74,
+          "latency": 169.74,
+          "score": 86.1,
+          "health": "ok"
         }
       }
     },
     "ap-bf29f4d4": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 75.3,
@@ -13675,6 +14107,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 72.9,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 72.9,
           "uptime": 92.0,
           "speed": 120.0,
@@ -13997,14 +14436,23 @@
           "latency": 85.0,
           "score": 72.9,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 72.9,
+          "health": "skipped"
         }
       }
     },
     "ap-443c627c": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 76.2,
@@ -14179,6 +14627,13 @@
           "uptime": 99.0,
           "speed": 218.5,
           "latency": 131.85,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 87.5,
+          "uptime": 99.0,
+          "speed": 217.7,
+          "latency": 133.53,
           "loss": 0.5
         }
       },
@@ -14497,14 +14952,23 @@
           "latency": 131.85,
           "score": 87.95,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 133.53,
+          "latency": 133.53,
+          "score": 87.5,
+          "health": "ok"
         }
       }
     },
     "ap-75f277cd": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 76.2,
@@ -14679,6 +15143,13 @@
           "uptime": 99.0,
           "speed": 200.5,
           "latency": 172.19,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 69.0,
+          "uptime": 99.0,
+          "speed": 43.4,
+          "latency": 524.89,
           "loss": 0.5
         }
       },
@@ -14997,14 +15468,23 @@
           "latency": 172.19,
           "score": 85.25,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 524.89,
+          "latency": 524.89,
+          "score": 69.0,
+          "health": "ok"
         }
       }
     },
     "ap-7b83c7d1": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 77.55,
@@ -15175,6 +15655,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.55,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.55,
           "uptime": 92.0,
           "speed": 120.0,
@@ -15497,14 +15984,23 @@
           "latency": 85.0,
           "score": 77.55,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.55,
+          "health": "skipped"
         }
       }
     },
     "ap-e2842569": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 73.5,
@@ -15679,6 +16175,13 @@
           "uptime": 99.0,
           "speed": 217.7,
           "latency": 133.65,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 85.55,
+          "uptime": 99.0,
+          "speed": 218.4,
+          "latency": 132.05,
           "loss": 0.5
         }
       },
@@ -15997,14 +16500,23 @@
           "latency": 133.65,
           "score": 85.1,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 132.05,
+          "latency": 132.05,
+          "score": 85.55,
+          "health": "ok"
         }
       }
     },
     "andy-cloud": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 84.55,
@@ -16179,6 +16691,13 @@
           "uptime": 99.0,
           "speed": 64.4,
           "latency": 477.73,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 71.85,
+          "uptime": 99.0,
+          "speed": 69.6,
+          "latency": 465.89,
           "loss": 0.5
         }
       },
@@ -16497,14 +17016,23 @@
           "latency": 477.73,
           "score": 71.2,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 465.89,
+          "latency": 465.89,
+          "score": 71.85,
+          "health": "ok"
         }
       }
     },
     "ap-c914c38d": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 79.0,
@@ -16679,6 +17207,13 @@
           "uptime": 99.0,
           "speed": 218.3,
           "latency": 132.25,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 85.5,
+          "uptime": 99.0,
+          "speed": 214.3,
+          "latency": 141.21,
           "loss": 0.5
         }
       },
@@ -16997,14 +17532,23 @@
           "latency": 132.25,
           "score": 86.15,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 141.21,
+          "latency": 141.21,
+          "score": 85.5,
+          "health": "ok"
         }
       }
     },
     "ap-c06e10dd": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 23,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 24,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 89.9,
@@ -17175,6 +17719,13 @@
           "loss": 35.0
         },
         "2026-12-17": {
+          "score": 37.15,
+          "uptime": 20.0,
+          "speed": 30.8,
+          "latency": 280.0,
+          "loss": 35.0
+        },
+        "2026-12-18": {
           "score": 37.15,
           "uptime": 20.0,
           "speed": 30.8,
@@ -17497,14 +18048,23 @@
           "latency": 280.0,
           "score": 37.15,
           "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 20.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 37.15,
+          "health": "down"
         }
       }
     },
     "flowercloud": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 71.85,
@@ -17679,6 +18239,13 @@
           "uptime": 96.0,
           "speed": 236.9,
           "latency": 73.84,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 82.75,
+          "uptime": 96.0,
+          "speed": 236.0,
+          "latency": 76.01,
           "loss": 0.5
         }
       },
@@ -17997,14 +18564,23 @@
           "latency": 73.84,
           "score": 82.75,
           "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 76.01,
+          "latency": 76.01,
+          "score": 82.75,
+          "health": "waf_protected"
         }
       }
     },
     "ap-d530f097": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 74.1,
@@ -18179,6 +18755,13 @@
           "uptime": 99.0,
           "speed": 144.0,
           "latency": 298.99,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 78.0,
+          "uptime": 99.0,
+          "speed": 140.5,
+          "latency": 306.79,
           "loss": 0.5
         }
       },
@@ -18497,14 +19080,23 @@
           "latency": 298.99,
           "score": 78.45,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 306.79,
+          "latency": 306.79,
+          "score": 78.0,
+          "health": "ok"
         }
       }
     },
     "ap-1406c035": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 92.7,
@@ -18679,6 +19271,13 @@
           "uptime": 99.0,
           "speed": 201.2,
           "latency": 170.54,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 84.55,
+          "uptime": 99.0,
+          "speed": 197.9,
+          "latency": 177.9,
           "loss": 0.5
         }
       },
@@ -18997,6 +19596,15 @@
           "latency": 170.54,
           "score": 84.75,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 177.9,
+          "latency": 177.9,
+          "score": 84.55,
+          "health": "ok"
         }
       }
     },
@@ -19299,9 +19907,9 @@
     },
     "ssrdog": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 70.05,
@@ -19476,6 +20084,13 @@
           "uptime": 99.0,
           "speed": 110.6,
           "latency": 373.86,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 70.0,
+          "uptime": 99.0,
+          "speed": 100.9,
+          "latency": 395.83,
           "loss": 0.5
         }
       },
@@ -19794,14 +20409,23 @@
           "latency": 373.86,
           "score": 70.9,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 395.83,
+          "latency": 395.83,
+          "score": 70.0,
+          "health": "ok"
         }
       }
     },
     "bywave": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 72.3,
@@ -19976,6 +20600,13 @@
           "uptime": 99.0,
           "speed": 106.8,
           "latency": 382.38,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 81.7,
+          "uptime": 99.0,
+          "speed": 194.3,
+          "latency": 186.09,
           "loss": 0.5
         }
       },
@@ -20294,14 +20925,23 @@
           "latency": 382.38,
           "score": 72.7,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 186.09,
+          "latency": 186.09,
+          "score": 81.7,
+          "health": "ok"
         }
       }
     },
     "tntcloud": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 70.05,
@@ -20476,6 +21116,13 @@
           "uptime": 99.0,
           "speed": 169.3,
           "latency": 242.21,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 82.7,
+          "uptime": 99.0,
+          "speed": 186.7,
+          "latency": 203.25,
           "loss": 0.5
         }
       },
@@ -20794,14 +21441,23 @@
           "latency": 242.21,
           "score": 80.7,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 203.25,
+          "latency": 203.25,
+          "score": 82.7,
+          "health": "ok"
         }
       }
     },
     "ap-fdba500f": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 74.7,
@@ -20976,6 +21632,13 @@
           "uptime": 99.0,
           "speed": 162.9,
           "latency": 256.61,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 83.45,
+          "uptime": 99.0,
+          "speed": 189.4,
+          "latency": 197.05,
           "loss": 0.5
         }
       },
@@ -21294,14 +21957,23 @@
           "latency": 256.61,
           "score": 80.8,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 197.05,
+          "latency": 197.05,
+          "score": 83.45,
+          "health": "ok"
         }
       }
     },
     "ap-83fff70f": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 77.85,
@@ -21476,6 +22148,13 @@
           "uptime": 99.0,
           "speed": 195.0,
           "latency": 184.53,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 76.0,
+          "uptime": 99.0,
+          "speed": 107.4,
+          "latency": 381.09,
           "loss": 0.5
         }
       },
@@ -21794,14 +22473,23 @@
           "latency": 184.53,
           "score": 85.0,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 381.09,
+          "latency": 381.09,
+          "score": 76.0,
+          "health": "ok"
         }
       }
     },
     "skylumo": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 54,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 55,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 30.8,
@@ -21972,6 +22660,13 @@
           "loss": 100.0
         },
         "2026-12-17": {
+          "score": 30.8,
+          "uptime": 0.0,
+          "speed": 5.0,
+          "latency": 420.0,
+          "loss": 100.0
+        },
+        "2026-12-18": {
           "score": 30.8,
           "uptime": 0.0,
           "speed": 5.0,
@@ -22289,6 +22984,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 0.0,
+          "ttfbMs": null,
+          "latency": 420.0,
+          "score": 30.8,
+          "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 0.0,
           "ttfbMs": null,
           "latency": 420.0,
@@ -22299,9 +23003,9 @@
     },
     "sogo": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 54,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 55,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 30.8,
@@ -22472,6 +23176,13 @@
           "loss": 100.0
         },
         "2026-12-17": {
+          "score": 30.8,
+          "uptime": 0.0,
+          "speed": 5.0,
+          "latency": 420.0,
+          "loss": 100.0
+        },
+        "2026-12-18": {
           "score": 30.8,
           "uptime": 0.0,
           "speed": 5.0,
@@ -22789,6 +23500,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 0.0,
+          "ttfbMs": null,
+          "latency": 420.0,
+          "score": 30.8,
+          "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 0.0,
           "ttfbMs": null,
           "latency": 420.0,
@@ -22799,9 +23519,9 @@
     },
     "onestep": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 54,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 55,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 30.8,
@@ -22972,6 +23692,13 @@
           "loss": 100.0
         },
         "2026-12-17": {
+          "score": 30.8,
+          "uptime": 0.0,
+          "speed": 5.0,
+          "latency": 420.0,
+          "loss": 100.0
+        },
+        "2026-12-18": {
           "score": 30.8,
           "uptime": 0.0,
           "speed": 5.0,
@@ -23289,6 +24016,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 0.0,
+          "ttfbMs": null,
+          "latency": 420.0,
+          "score": 30.8,
+          "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 0.0,
           "ttfbMs": null,
           "latency": 420.0,
@@ -23299,9 +24035,9 @@
     },
     "ap-a17eb5e1": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 81.8,
@@ -23472,6 +24208,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 81.8,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 81.8,
           "uptime": 92.0,
           "speed": 120.0,
@@ -23789,6 +24532,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 81.8,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -24096,9 +24848,9 @@
     },
     "ap-b90a295c": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 92.7,
@@ -24269,6 +25021,13 @@
           "loss": 0.0
         },
         "2026-12-17": {
+          "score": 92.7,
+          "uptime": 100.0,
+          "speed": 764.8,
+          "latency": 37.0,
+          "loss": 0.0
+        },
+        "2026-12-18": {
           "score": 92.7,
           "uptime": 100.0,
           "speed": 764.8,
@@ -24591,14 +25350,23 @@
           "latency": 37.0,
           "score": 92.7,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 100.0,
+          "ttfbMs": null,
+          "latency": 37.0,
+          "score": 92.7,
+          "health": "skipped"
         }
       }
     },
     "ap-ed7ce7f5": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 92.4,
@@ -24773,6 +25541,13 @@
           "uptime": 99.0,
           "speed": 224.4,
           "latency": 118.57,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 87.1,
+          "uptime": 99.0,
+          "speed": 227.3,
+          "latency": 111.92,
           "loss": 0.5
         }
       },
@@ -25091,14 +25866,23 @@
           "latency": 118.57,
           "score": 86.9,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 111.92,
+          "latency": 111.92,
+          "score": 87.1,
+          "health": "ok"
         }
       }
     },
     "ap-db031d64": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 23,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 24,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 92.05,
@@ -25269,6 +26053,13 @@
           "loss": 35.0
         },
         "2026-12-17": {
+          "score": 36.1,
+          "uptime": 20.0,
+          "speed": 30.8,
+          "latency": 280.0,
+          "loss": 35.0
+        },
+        "2026-12-18": {
           "score": 36.1,
           "uptime": 20.0,
           "speed": 30.8,
@@ -25591,6 +26382,15 @@
           "latency": 280.0,
           "score": 36.1,
           "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 20.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 36.1,
+          "health": "down"
         }
       }
     },
@@ -25611,9 +26411,9 @@
     },
     "ap-c2a3b1cc": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 78.45,
@@ -25788,6 +26588,13 @@
           "uptime": 99.0,
           "speed": 149.1,
           "latency": 287.62,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 85.55,
+          "uptime": 99.0,
+          "speed": 212.1,
+          "latency": 146.13,
           "loss": 0.5
         }
       },
@@ -26106,14 +26913,23 @@
           "latency": 287.62,
           "score": 79.2,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 146.13,
+          "latency": 146.13,
+          "score": 85.55,
+          "health": "ok"
         }
       }
     },
     "ap-0adc0e35": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 23,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 24,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 74.25,
@@ -26284,6 +27100,13 @@
           "loss": 35.0
         },
         "2026-12-17": {
+          "score": 34.6,
+          "uptime": 20.0,
+          "speed": 30.8,
+          "latency": 280.0,
+          "loss": 35.0
+        },
+        "2026-12-18": {
           "score": 34.6,
           "uptime": 20.0,
           "speed": 30.8,
@@ -26606,14 +27429,23 @@
           "latency": 280.0,
           "score": 34.6,
           "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 20.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 34.6,
+          "health": "down"
         }
       }
     },
     "firefly": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 74.1,
@@ -26788,6 +27620,13 @@
           "uptime": 99.0,
           "speed": 200.6,
           "latency": 171.91,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 83.05,
+          "uptime": 99.0,
+          "speed": 197.1,
+          "latency": 179.77,
           "loss": 0.5
         }
       },
@@ -27106,14 +27945,23 @@
           "latency": 171.91,
           "score": 83.25,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 179.77,
+          "latency": 179.77,
+          "score": 83.05,
+          "health": "ok"
         }
       }
     },
     "flyv": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 74.1,
@@ -27284,6 +28132,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 74.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 74.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -27606,14 +28461,23 @@
           "latency": 85.0,
           "score": 74.1,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 74.1,
+          "health": "skipped"
         }
       }
     },
     "ap-332c00eb": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 23,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 24,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 74.1,
@@ -27784,6 +28648,13 @@
           "loss": 35.0
         },
         "2026-12-17": {
+          "score": 34.45,
+          "uptime": 20.0,
+          "speed": 30.8,
+          "latency": 280.0,
+          "loss": 35.0
+        },
+        "2026-12-18": {
           "score": 34.45,
           "uptime": 20.0,
           "speed": 30.8,
@@ -28106,14 +28977,23 @@
           "latency": 280.0,
           "score": 34.45,
           "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 20.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 34.45,
+          "health": "down"
         }
       }
     },
     "ap-18c4c2ab": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 73.2,
@@ -28284,6 +29164,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 73.2,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 73.2,
           "uptime": 92.0,
           "speed": 120.0,
@@ -28606,6 +29493,15 @@
           "latency": 85.0,
           "score": 73.2,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 73.2,
+          "health": "skipped"
         }
       }
     },
@@ -28908,9 +29804,9 @@
     },
     "ap-36cceebb": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 80.55,
@@ -29081,6 +29977,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 79.9,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 79.9,
           "uptime": 92.0,
           "speed": 120.0,
@@ -29403,14 +30306,23 @@
           "latency": 85.0,
           "score": 79.9,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 79.9,
+          "health": "skipped"
         }
       }
     },
     "ap-094a7af3": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 74.85,
@@ -29581,6 +30493,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 74.85,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 74.85,
           "uptime": 92.0,
           "speed": 120.0,
@@ -29903,14 +30822,23 @@
           "latency": 85.0,
           "score": 74.85,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 74.85,
+          "health": "skipped"
         }
       }
     },
     "ap-a089140d": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 90.55,
@@ -30085,6 +31013,13 @@
           "uptime": 99.0,
           "speed": 20.8,
           "latency": 575.61,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 64.25,
+          "uptime": 99.0,
+          "speed": 11.9,
+          "latency": 645.23,
           "loss": 0.5
         }
       },
@@ -30403,14 +31338,23 @@
           "latency": 575.61,
           "score": 66.05,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 645.23,
+          "latency": 645.23,
+          "score": 64.25,
+          "health": "ok"
         }
       }
     },
     "ap-c9ad2d12": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
-      "consecutive_failures": 23,
-      "total_probes": 52,
+      "observed_days": 26,
+      "consecutive_failures": 24,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 74.85,
@@ -30581,6 +31525,13 @@
           "loss": 35.0
         },
         "2026-12-17": {
+          "score": 35.2,
+          "uptime": 20.0,
+          "speed": 30.8,
+          "latency": 280.0,
+          "loss": 35.0
+        },
+        "2026-12-18": {
           "score": 35.2,
           "uptime": 20.0,
           "speed": 30.8,
@@ -30903,6 +31854,15 @@
           "latency": 280.0,
           "score": 35.2,
           "health": "down"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 20.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 35.2,
+          "health": "down"
         }
       }
     },
@@ -30923,9 +31883,9 @@
     },
     "ap-d6cfa44a": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 77.1,
@@ -31096,6 +32056,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -31418,14 +32385,23 @@
           "latency": 85.0,
           "score": 77.1,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
         }
       }
     },
     "ap-9eb71d00": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 76.05,
@@ -31596,6 +32572,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.5,
+          "uptime": 96.0,
+          "speed": 147.8,
+          "latency": 280.0,
+          "loss": 0.5
+        },
+        "2026-12-18": {
           "score": 77.5,
           "uptime": 96.0,
           "speed": 147.8,
@@ -31918,14 +32901,23 @@
           "latency": 280.0,
           "score": 77.5,
           "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 77.5,
+          "health": "waf_protected"
         }
       }
     },
     "ap-4abbbf5e": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 76.65,
@@ -32096,6 +33088,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.2,
+          "uptime": 96.0,
+          "speed": 147.8,
+          "latency": 280.0,
+          "loss": 0.5
+        },
+        "2026-12-18": {
           "score": 77.2,
           "uptime": 96.0,
           "speed": 147.8,
@@ -32418,14 +33417,23 @@
           "latency": 280.0,
           "score": 77.2,
           "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 77.2,
+          "health": "waf_protected"
         }
       }
     },
     "ap-124f5b3b": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 77.1,
@@ -32596,6 +33604,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -32913,6 +33928,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -32923,9 +33947,9 @@
     },
     "ap-45f649e3": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 77.1,
@@ -33096,6 +34120,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -33413,6 +34444,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -33423,9 +34463,9 @@
     },
     "ap-75eb0e5c": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 77.1,
@@ -33596,6 +34636,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.95,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.95,
           "uptime": 92.0,
           "speed": 120.0,
@@ -33913,6 +34960,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.95,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -33923,9 +34979,9 @@
     },
     "ap-1ba2bc30": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 52,
+      "total_probes": 53,
       "daily": {
         "2026-11-23": {
           "score": 77.1,
@@ -34096,6 +35152,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -34413,6 +35476,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -48242,9 +49314,9 @@
     },
     "ap-fb6a73a4": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 50,
+      "total_probes": 51,
       "daily": {
         "2026-11-23": {
           "score": 74.4,
@@ -48415,6 +49487,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 74.4,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 74.4,
           "uptime": 92.0,
           "speed": 120.0,
@@ -48737,14 +49816,23 @@
           "latency": 85.0,
           "score": 74.4,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 74.4,
+          "health": "skipped"
         }
       }
     },
     "ap-3b819696": {
       "first_seen": "2026-11-23",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 50,
+      "total_probes": 51,
       "daily": {
         "2026-11-23": {
           "score": 74.1,
@@ -48915,6 +50003,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 74.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 74.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -49232,6 +50327,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 74.1,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -50256,9 +51360,9 @@
     },
     "ap-b8698a45": {
       "first_seen": "2026-11-24",
-      "observed_days": 24,
+      "observed_days": 25,
       "consecutive_failures": 0,
-      "total_probes": 38,
+      "total_probes": 39,
       "daily": {
         "2026-11-24": {
           "score": 59.55,
@@ -50401,6 +51505,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -50660,14 +51771,23 @@
           "latency": 85.0,
           "score": 77.1,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
         }
       }
     },
     "ap-bdf9e8fa": {
       "first_seen": "2026-11-24",
-      "observed_days": 24,
+      "observed_days": 25,
       "consecutive_failures": 0,
-      "total_probes": 41,
+      "total_probes": 42,
       "daily": {
         "2026-11-24": {
           "score": 62.2,
@@ -50824,6 +51944,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 78.55,
+          "uptime": 96.0,
+          "speed": 147.8,
+          "latency": 280.0,
+          "loss": 0.5
+        },
+        "2026-12-18": {
           "score": 78.55,
           "uptime": 96.0,
           "speed": 147.8,
@@ -51110,6 +52237,15 @@
           "latency": 280.0,
           "score": 78.55,
           "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 78.55,
+          "health": "waf_protected"
         }
       }
     },
@@ -51173,9 +52309,9 @@
     },
     "m78": {
       "first_seen": "2026-11-24",
-      "observed_days": 24,
+      "observed_days": 25,
       "consecutive_failures": 0,
-      "total_probes": 38,
+      "total_probes": 39,
       "daily": {
         "2026-11-24": {
           "score": 72.45,
@@ -51318,6 +52454,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.8,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.8,
           "uptime": 92.0,
           "speed": 120.0,
@@ -51572,6 +52715,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.8,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -51920,9 +53072,9 @@
     },
     "ap-e198f011": {
       "first_seen": "2026-11-24",
-      "observed_days": 24,
+      "observed_days": 25,
       "consecutive_failures": 0,
-      "total_probes": 38,
+      "total_probes": 39,
       "daily": {
         "2026-11-24": {
           "score": 76.2,
@@ -52065,6 +53217,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -52319,6 +53478,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -53012,9 +54180,9 @@
     },
     "gatern": {
       "first_seen": "2026-11-24",
-      "observed_days": 24,
+      "observed_days": 25,
       "consecutive_failures": 0,
-      "total_probes": 37,
+      "total_probes": 38,
       "daily": {
         "2026-11-24": {
           "score": 62.2,
@@ -53150,6 +54318,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 74.25,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 74.25,
           "uptime": 92.0,
           "speed": 120.0,
@@ -53395,6 +54570,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 74.25,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -54025,9 +55209,9 @@
     },
     "ap-2d91993a": {
       "first_seen": "2026-11-24",
-      "observed_days": 24,
+      "observed_days": 25,
       "consecutive_failures": 0,
-      "total_probes": 37,
+      "total_probes": 38,
       "daily": {
         "2026-11-24": {
           "score": 59.55,
@@ -54163,6 +55347,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 75.6,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 75.6,
           "uptime": 92.0,
           "speed": 120.0,
@@ -54408,6 +55599,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 75.6,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -57484,9 +58684,9 @@
     },
     "ap-7092ca6f": {
       "first_seen": "2026-11-25",
-      "observed_days": 23,
+      "observed_days": 24,
       "consecutive_failures": 0,
-      "total_probes": 15,
+      "total_probes": 16,
       "daily": {
         "2026-11-25": {
           "score": 38.55,
@@ -57559,6 +58759,13 @@
           "loss": 0.5
         },
         "2026-12-17": {
+          "score": 76.3,
+          "uptime": 96.0,
+          "speed": 147.8,
+          "latency": 280.0,
+          "loss": 0.5
+        },
+        "2026-12-18": {
           "score": 76.3,
           "uptime": 96.0,
           "speed": 147.8,
@@ -57678,6 +58885,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 96.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 76.3,
+          "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 96.0,
           "ttfbMs": null,
           "latency": 280.0,
@@ -58431,9 +59647,9 @@
     },
     "boostnet": {
       "first_seen": "2026-11-25",
-      "observed_days": 23,
+      "observed_days": 24,
       "consecutive_failures": 0,
-      "total_probes": 33,
+      "total_probes": 34,
       "daily": {
         "2026-11-25": {
           "score": 38.55,
@@ -58562,6 +59778,13 @@
           "loss": 0.5
         },
         "2026-12-17": {
+          "score": 76.75,
+          "uptime": 96.0,
+          "speed": 147.8,
+          "latency": 280.0,
+          "loss": 0.5
+        },
+        "2026-12-18": {
           "score": 76.75,
           "uptime": 96.0,
           "speed": 147.8,
@@ -58780,6 +60003,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 96.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 76.75,
+          "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 96.0,
           "ttfbMs": null,
           "latency": 280.0,
@@ -60834,9 +62066,9 @@
     },
     "mesl": {
       "first_seen": "2026-11-28",
-      "observed_days": 20,
+      "observed_days": 21,
       "consecutive_failures": 0,
-      "total_probes": 36,
+      "total_probes": 37,
       "daily": {
         "2026-11-28": {
           "score": 89.55,
@@ -60965,6 +62197,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 70.2,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 70.2,
           "uptime": 92.0,
           "speed": 120.0,
@@ -61201,6 +62440,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 70.2,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -61789,9 +63037,9 @@
     },
     "ap-da35e1de": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.5,
@@ -61913,6 +63161,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.5,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.5,
           "uptime": 92.0,
           "speed": 120.0,
@@ -62140,6 +63395,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.5,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -62150,9 +63414,9 @@
     },
     "ap-084fee02": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 77.1,
@@ -62274,6 +63538,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -62501,6 +63772,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -62511,9 +63791,9 @@
     },
     "ap-d19fe43f": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 34,
+      "total_probes": 35,
       "daily": {
         "2026-11-30": {
           "score": 75.6,
@@ -62635,6 +63915,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 75.6,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 75.6,
           "uptime": 92.0,
           "speed": 120.0,
@@ -62862,6 +64149,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 75.6,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -62872,9 +64168,9 @@
     },
     "ap-72c35f2d": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.05,
@@ -62996,6 +64292,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.05,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.05,
           "uptime": 92.0,
           "speed": 120.0,
@@ -63223,6 +64526,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.05,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -63233,9 +64545,9 @@
     },
     "ap-fa667222": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 77.1,
@@ -63357,6 +64669,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -63584,6 +64903,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -63752,9 +65080,9 @@
     },
     "ap-a1ccac72": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 77.1,
@@ -63876,6 +65204,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -64103,6 +65438,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -64113,9 +65457,9 @@
     },
     "ap-43a13ef1": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.05,
@@ -64237,6 +65581,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.05,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.05,
           "uptime": 92.0,
           "speed": 120.0,
@@ -64464,6 +65815,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.05,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -64474,9 +65834,9 @@
     },
     "ap-9db52c20": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 77.1,
@@ -64598,6 +65958,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -64825,6 +66192,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -64993,9 +66369,9 @@
     },
     "ap-aacc8ab0": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 77.1,
@@ -65117,6 +66493,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -65344,6 +66727,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -65354,9 +66746,9 @@
     },
     "ap-8bf0d326": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 71.7,
@@ -65478,6 +66870,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 71.7,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 71.7,
           "uptime": 92.0,
           "speed": 120.0,
@@ -65705,6 +67104,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 71.7,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -65873,9 +67281,9 @@
     },
     "ap-a6766564": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.35,
@@ -65997,6 +67405,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.35,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.35,
           "uptime": 92.0,
           "speed": 120.0,
@@ -66224,6 +67639,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.35,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -66234,9 +67658,9 @@
     },
     "ap-8e6b84e7": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.8,
@@ -66358,6 +67782,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.8,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.8,
           "uptime": 92.0,
           "speed": 120.0,
@@ -66585,6 +68016,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.8,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -66595,9 +68035,9 @@
     },
     "ap-7881214a": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.5,
@@ -66719,6 +68159,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.5,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.5,
           "uptime": 92.0,
           "speed": 120.0,
@@ -66946,6 +68393,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.5,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -66956,9 +68412,9 @@
     },
     "ap-9f8c5406": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.05,
@@ -67080,6 +68536,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.05,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.05,
           "uptime": 92.0,
           "speed": 120.0,
@@ -67307,6 +68770,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.05,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -67317,9 +68789,9 @@
     },
     "ap-20721909": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.5,
@@ -67441,6 +68913,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.5,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.5,
           "uptime": 92.0,
           "speed": 120.0,
@@ -67668,6 +69147,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.5,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -67678,9 +69166,9 @@
     },
     "ap-5f0d52e9": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 75.6,
@@ -67802,6 +69290,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 75.6,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 75.6,
           "uptime": 92.0,
           "speed": 120.0,
@@ -68034,14 +69529,23 @@
           "latency": 85.0,
           "score": 75.6,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 75.6,
+          "health": "skipped"
         }
       }
     },
     "ap-c77f4937": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 75.15,
@@ -68163,6 +69667,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 75.15,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 75.15,
           "uptime": 92.0,
           "speed": 120.0,
@@ -68395,14 +69906,23 @@
           "latency": 85.0,
           "score": 75.15,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 75.15,
+          "health": "skipped"
         }
       }
     },
     "ap-1bd39c9f": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.8,
@@ -68524,6 +70044,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.8,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.8,
           "uptime": 92.0,
           "speed": 120.0,
@@ -68751,6 +70278,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.8,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -68761,9 +70297,9 @@
     },
     "ap-56bc3315": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.95,
@@ -68885,6 +70421,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.95,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.95,
           "uptime": 92.0,
           "speed": 120.0,
@@ -69117,14 +70660,23 @@
           "latency": 85.0,
           "score": 76.95,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.95,
+          "health": "skipped"
         }
       }
     },
     "ap-73556533": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 75.15,
@@ -69246,6 +70798,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 75.15,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 75.15,
           "uptime": 92.0,
           "speed": 120.0,
@@ -69478,14 +71037,23 @@
           "latency": 85.0,
           "score": 75.15,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 75.15,
+          "health": "skipped"
         }
       }
     },
     "ap-328833a1": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 75.3,
@@ -69607,6 +71175,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 75.3,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 75.3,
           "uptime": 92.0,
           "speed": 120.0,
@@ -69834,6 +71409,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 75.3,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -69844,9 +71428,9 @@
     },
     "ap-3b529579": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 77.1,
@@ -69968,6 +71552,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -70195,6 +71786,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -70205,9 +71805,9 @@
     },
     "ap-bf67ca7c": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.5,
@@ -70329,6 +71929,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.5,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.5,
           "uptime": 92.0,
           "speed": 120.0,
@@ -70556,6 +72163,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.5,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -70882,9 +72498,9 @@
     },
     "ap-b5f385ab": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.65,
@@ -71006,6 +72622,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.65,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.65,
           "uptime": 92.0,
           "speed": 120.0,
@@ -71238,14 +72861,23 @@
           "latency": 85.0,
           "score": 76.65,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.65,
+          "health": "skipped"
         }
       }
     },
     "ap-a1db3281": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.65,
@@ -71367,6 +72999,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.65,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.65,
           "uptime": 92.0,
           "speed": 120.0,
@@ -71599,14 +73238,23 @@
           "latency": 85.0,
           "score": 76.65,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.65,
+          "health": "skipped"
         }
       }
     },
     "cocoduck-vpn": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 34,
+      "total_probes": 35,
       "daily": {
         "2026-11-30": {
           "score": 75.3,
@@ -71728,6 +73376,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 75.3,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 75.3,
           "uptime": 92.0,
           "speed": 120.0,
@@ -71955,6 +73610,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 75.3,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -71965,9 +73629,9 @@
     },
     "hneko": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.95,
@@ -72089,6 +73753,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.95,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.95,
           "uptime": 92.0,
           "speed": 120.0,
@@ -72316,6 +73987,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.95,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -72326,9 +74006,9 @@
     },
     "immtelecom": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 69.15,
@@ -72450,6 +74130,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 69.15,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 69.15,
           "uptime": 92.0,
           "speed": 120.0,
@@ -72677,6 +74364,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 69.15,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -72687,9 +74383,9 @@
     },
     "ktm-cloud": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 75.6,
@@ -72811,6 +74507,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 75.6,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 75.6,
           "uptime": 92.0,
           "speed": 120.0,
@@ -73043,14 +74746,23 @@
           "latency": 85.0,
           "score": 75.6,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 75.6,
+          "health": "skipped"
         }
       }
     },
     "mitce": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 77.1,
@@ -73172,6 +74884,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 77.1,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 77.1,
           "uptime": 92.0,
           "speed": 120.0,
@@ -73404,14 +75123,23 @@
           "latency": 85.0,
           "score": 77.1,
           "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 77.1,
+          "health": "skipped"
         }
       }
     },
     "nice": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.05,
@@ -73533,6 +75261,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.05,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.05,
           "uptime": 92.0,
           "speed": 120.0,
@@ -73760,6 +75495,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.05,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -73928,9 +75672,9 @@
     },
     "ouo": {
       "first_seen": "2026-11-30",
-      "observed_days": 18,
+      "observed_days": 19,
       "consecutive_failures": 0,
-      "total_probes": 35,
+      "total_probes": 36,
       "daily": {
         "2026-11-30": {
           "score": 76.5,
@@ -74052,6 +75796,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.5,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.5,
           "uptime": 92.0,
           "speed": 120.0,
@@ -74279,6 +76030,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.5,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -79312,9 +81072,9 @@
     },
     "ap-a015533f": {
       "first_seen": "2026-12-05",
-      "observed_days": 13,
+      "observed_days": 14,
       "consecutive_failures": 0,
-      "total_probes": 27,
+      "total_probes": 28,
       "daily": {
         "2026-12-05": {
           "score": 73.3,
@@ -79405,6 +81165,13 @@
           "uptime": 99.0,
           "speed": 225.3,
           "latency": 116.61,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 76.15,
+          "uptime": 99.0,
+          "speed": 102.8,
+          "latency": 391.54,
           "loss": 0.5
         }
       },
@@ -79570,6 +81337,15 @@
           "latency": 116.61,
           "score": 88.9,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 391.54,
+          "latency": 391.54,
+          "score": 76.15,
+          "health": "ok"
         }
       }
     },
@@ -79601,9 +81377,9 @@
     },
     "ap-67f0e990": {
       "first_seen": "2026-12-07",
-      "observed_days": 11,
+      "observed_days": 12,
       "consecutive_failures": 0,
-      "total_probes": 23,
+      "total_probes": 24,
       "daily": {
         "2026-12-07": {
           "score": 73.85,
@@ -79680,6 +81456,13 @@
           "uptime": 99.0,
           "speed": 185.8,
           "latency": 205.25,
+          "loss": 0.5
+        },
+        "2026-12-18": {
+          "score": 83.55,
+          "uptime": 99.0,
+          "speed": 185.6,
+          "latency": 205.59,
           "loss": 0.5
         }
       },
@@ -79809,14 +81592,23 @@
           "latency": 205.25,
           "score": 83.55,
           "health": "ok"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 205.59,
+          "latency": 205.59,
+          "score": 83.55,
+          "health": "ok"
         }
       }
     },
     "ap-69024150": {
       "first_seen": "2026-12-07",
-      "observed_days": 11,
+      "observed_days": 12,
       "consecutive_failures": 0,
-      "total_probes": 23,
+      "total_probes": 24,
       "daily": {
         "2026-12-07": {
           "score": 36.75,
@@ -79889,6 +81681,13 @@
           "loss": 0.5
         },
         "2026-12-17": {
+          "score": 77.05,
+          "uptime": 96.0,
+          "speed": 147.8,
+          "latency": 280.0,
+          "loss": 0.5
+        },
+        "2026-12-18": {
           "score": 77.05,
           "uptime": 96.0,
           "speed": 147.8,
@@ -80022,14 +81821,23 @@
           "latency": 280.0,
           "score": 77.05,
           "health": "waf_protected"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 77.05,
+          "health": "waf_protected"
         }
       }
     },
     "ap-4f144027": {
       "first_seen": "2026-12-07",
-      "observed_days": 11,
+      "observed_days": 12,
       "consecutive_failures": 0,
-      "total_probes": 23,
+      "total_probes": 24,
       "daily": {
         "2026-12-07": {
           "score": 69.15,
@@ -80102,6 +81910,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 69.15,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 69.15,
           "uptime": 92.0,
           "speed": 120.0,
@@ -80230,6 +82045,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 69.15,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -80240,9 +82064,9 @@
     },
     "ap-4335656b": {
       "first_seen": "2026-12-07",
-      "observed_days": 11,
+      "observed_days": 12,
       "consecutive_failures": 0,
-      "total_probes": 23,
+      "total_probes": 24,
       "daily": {
         "2026-12-07": {
           "score": 75.45,
@@ -80315,6 +82139,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 75.45,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 75.45,
           "uptime": 92.0,
           "speed": 120.0,
@@ -80443,6 +82274,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 75.45,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -80453,9 +82293,9 @@
     },
     "ap-f555d153": {
       "first_seen": "2026-12-07",
-      "observed_days": 11,
+      "observed_days": 12,
       "consecutive_failures": 0,
-      "total_probes": 22,
+      "total_probes": 23,
       "daily": {
         "2026-12-07": {
           "score": 74.85,
@@ -80528,6 +82368,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 74.85,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 74.85,
           "uptime": 92.0,
           "speed": 120.0,
@@ -80656,6 +82503,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 74.85,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -80666,9 +82522,9 @@
     },
     "ap-ecef1290": {
       "first_seen": "2026-12-07",
-      "observed_days": 11,
+      "observed_days": 12,
       "consecutive_failures": 0,
-      "total_probes": 23,
+      "total_probes": 24,
       "daily": {
         "2026-12-07": {
           "score": 74.85,
@@ -80741,6 +82597,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 74.85,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 74.85,
           "uptime": 92.0,
           "speed": 120.0,
@@ -80869,6 +82732,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 74.85,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
@@ -80879,9 +82751,9 @@
     },
     "ap-6cceb5d1": {
       "first_seen": "2026-12-07",
-      "observed_days": 11,
+      "observed_days": 12,
       "consecutive_failures": 0,
-      "total_probes": 23,
+      "total_probes": 24,
       "daily": {
         "2026-12-07": {
           "score": 76.95,
@@ -80954,6 +82826,13 @@
           "loss": 1.2
         },
         "2026-12-17": {
+          "score": 76.95,
+          "uptime": 92.0,
+          "speed": 120.0,
+          "latency": 85.0,
+          "loss": 1.2
+        },
+        "2026-12-18": {
           "score": 76.95,
           "uptime": 92.0,
           "speed": 120.0,
@@ -81082,6 +82961,15 @@
         "2026-12-18#normal": {
           "key": "2026-12-18#normal",
           "slot": "normal",
+          "uptime": 92.0,
+          "ttfbMs": null,
+          "latency": 85.0,
+          "score": 76.95,
+          "health": "skipped"
+        },
+        "2026-12-18#peak": {
+          "key": "2026-12-18#peak",
+          "slot": "peak",
           "uptime": 92.0,
           "ttfbMs": null,
           "latency": 85.0,
