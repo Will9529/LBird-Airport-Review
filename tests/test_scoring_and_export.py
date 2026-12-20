@@ -124,6 +124,30 @@ def test_legacy_skipped_slots_are_dropped_when_real_probe_starts():
     assert st["total_probes"] == 10
 
 
+def test_name_change_keeps_former_names_across_runs():
+    entry = {"slug": "rename-test", "name": "山水云", "website": "https://rename.example.org", "priceMonthly": 15.0}
+    web_ok = WebHealthResult(url="https://rename.example.org", ok=True, http_status=200, ttfb_ms=100.0, dns_ok=True, tls_ok=True)
+    t0 = datetime(2026, 12, 20, 6, 0, tzinfo=timezone.utc)
+    rec1, st1 = evaluate_target(entry, web_ok, TelegramResult(), SubProbeResult(), "", {}, now=t0)
+    assert rec1["formerNames"] == []
+
+    renamed = {**entry, "name": "Now加速"}
+    rec2, st2 = evaluate_target(renamed, web_ok, TelegramResult(), SubProbeResult(), "", st1, now=t0 + timedelta(hours=7))
+    assert rec2["name"] == "Now加速"
+    assert rec2["formerNames"] == ["山水云"]
+    assert st2["last_name"] == "Now加速"
+    assert st2["former_names"] == ["山水云"]
+
+    # Flipping back must not list the current display name as a former name.
+    rec3, st3 = evaluate_target(entry, web_ok, TelegramResult(), SubProbeResult(), "", st2, now=t0 + timedelta(days=1))
+    assert rec3["formerNames"] == ["Now加速"]
+
+    # Case/space-only variants are not meaningful renames.
+    formatted = {"slug": "format-test", "name": "BHcloud/蜂巢", "website": "https://format.example.org", "priceMonthly": 15.0}
+    rec4, st4 = evaluate_target(formatted, web_ok, TelegramResult(), SubProbeResult(), "", {"last_name": "BHcloud / 蜂巢"}, now=t0)
+    assert rec4["formerNames"] == []
+
+
 def test_export_and_secret_leak_validator(tmp_path: Path):
     now = datetime(2026, 11, 24, 0, 0, tzinfo=timezone.utc)
     airports = [

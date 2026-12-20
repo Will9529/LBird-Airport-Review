@@ -20,6 +20,20 @@ from lbird.collectors.telegram_collector import parse_telegram_preview_html
 from lbird.http_client import is_safe_public_url
 
 
+def test_catalog_merger_remembers_former_names_without_case_noise():
+    merger = CatalogMerger()
+    first = merger.add_or_merge({"slug": "ap-rename-test", "name": "山水云", "website": "#", "priceMonthly": 15.0}, validate_name=True)
+    second = merger.add_or_merge({"slug": "ap-rename-test", "name": "Now加速", "website": "#", "priceMonthly": 15.0}, validate_name=True)
+    assert first is second
+    assert second["name"] == "Now加速"
+    assert second["formerNames"] == ["山水云"]
+
+    # A formatting-only difference (case/space) must not be recorded.
+    merger.add_or_merge({"slug": "ap-format-test", "name": "BHcloud/蜂巢", "website": "#", "priceMonthly": 15.0}, validate_name=True)
+    formatted = merger.add_or_merge({"slug": "ap-format-test", "name": "BHcloud / 蜂巢", "website": "#", "priceMonthly": 15.0}, validate_name=True)
+    assert not formatted.get("formerNames")
+
+
 def test_ssrf_guard_blocks_private_and_metadata_urls():
     assert is_safe_public_url("https://github.com/Will9529")
     assert not is_safe_public_url("http://127.0.0.1:8080/admin")

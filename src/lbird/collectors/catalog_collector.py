@@ -1437,15 +1437,59 @@ def _name_quality_score(name: str) -> tuple[int, int, int]:
     return (penalty, has_cjk, len_score)
 
 
+_NAME_IDENTITY_RE = re.compile(r"[\s\-_/|｜()（）\[\]【】·•・.,，。:：]+")
+
+
+def _former_name_key(name: str) -> str:
+    return _NAME_IDENTITY_RE.sub("", clean_airport_name(str(name or ""))).lower()
+
+
+def _remember_former_names(entry: dict[str, Any], *names: Any) -> None:
+    """Keep aliases an airport used to appear under; never list the current display name."""
+    current_key = _former_name_key(str(entry.get("name") or ""))
+    existing = entry.get("formerNames") if isinstance(entry.get("formerNames"), list) else []
+    out: list[str] = []
+    seen: set[str] = set()
+
+    def add(raw: Any) -> None:
+        nm = clean_airport_name(str(raw or ""))
+        key = _former_name_key(nm)
+        if not nm or not key or key == current_key or key in seen:
+            return
+        seen.add(key)
+        out.append(nm)
+
+    for raw in existing:
+        add(raw)
+    for raw in names:
+        if isinstance(raw, (list, tuple, set)):
+            for item in raw:
+                add(item)
+        else:
+            add(raw)
+    if out:
+        entry["formerNames"] = out[:12]
+    elif "formerNames" in entry:
+        entry.pop("formerNames", None)
+
+
 def _merge_entry(target: dict[str, Any], incoming: dict[str, Any]) -> None:
     """Merge richer metadata from secondary directory/risk sources into existing entry."""
     inc_name = clean_airport_name(str(incoming.get("name") or ""))
     tgt_name = clean_airport_name(str(target.get("name") or ""))
+    inc_formers = incoming.get("formerNames") if isinstance(incoming.get("formerNames"), list) else []
     if inc_name and tgt_name and not target.get("public_subscription_url"):
         if _name_quality_score(inc_name) > _name_quality_score(tgt_name):
             target["name"] = inc_name
+            _remember_former_names(target, tgt_name, *inc_formers)
+        else:
+            _remember_former_names(target, inc_name, *inc_formers)
     elif tgt_name:
         target["name"] = tgt_name
+        _remember_former_names(target, *inc_formers)
+    elif inc_name:
+        target["name"] = inc_name
+        _remember_former_names(target, *inc_formers)
 
     if incoming.get("nodes", 0) > target.get("nodes", 0):
         target["nodes"] = incoming["nodes"]
@@ -1512,6 +1556,8 @@ class CatalogMerger:
         if slug:
             self.by_slug[slug] = item
         aliases = extract_alias_keys(str(item.get("name") or ""))
+        for former in (item.get("formerNames") or []):
+            aliases |= extract_alias_keys(str(former or ""))
         if extra_aliases:
             aliases |= extra_aliases
         for k in aliases:

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
@@ -53,6 +54,36 @@ def _clean_prev_history(prev_state: dict[str, Any]) -> tuple[dict[str, Any], dic
     return slots, daily
 
 
+_NAME_IDENTITY_RE = re.compile(r"[\s\-_/|｜()（）\[\]【】·•・.,，。:：]+")
+
+
+def _name_identity(name: str) -> str:
+    return _NAME_IDENTITY_RE.sub("", str(name or "").strip()).lower()
+
+
+def _merge_former_names(current_name: str, *groups: Any) -> list[str]:
+    """Collect meaningful aliases (ignore case/space-only variants); never include the current name."""
+    current_key = _name_identity(current_name)
+    out: list[str] = []
+    seen: set[str] = set()
+
+    def add(raw: Any) -> None:
+        nm = str(raw or "").strip()
+        key = _name_identity(nm)
+        if not nm or not key or key == current_key or key in seen:
+            return
+        seen.add(key)
+        out.append(nm)
+
+    for group in groups:
+        if isinstance(group, (list, tuple, set)):
+            for item in group:
+                add(item)
+        else:
+            add(group)
+    return out[:12]
+
+
 def evaluate_target(
     entry: dict[str, Any],
     web: WebHealthResult,
@@ -75,6 +106,17 @@ def evaluate_target(
 
     is_risk_entry = bool(entry.get("is_risk_entry"))
     is_directory_only = (str(entry.get("website") or "#").strip() == "#") and not sub.probed
+
+    current_name = str(entry.get("name") or "").strip()
+    incoming_formers = entry.get("formerNames") if isinstance(entry.get("formerNames"), list) else []
+    previous_formers = prev_state.get("former_names") if isinstance(prev_state.get("former_names"), list) else []
+    previous_name = str(prev_state.get("last_name") or "").strip()
+    former_names = _merge_former_names(
+        current_name,
+        previous_formers,
+        incoming_formers,
+        [previous_name] if previous_name else [],
+    )
 
     if is_risk_entry:
         scores = {"S": 28, "P": 28, "N": 32, "C": 48, "R": 18}
@@ -343,6 +385,7 @@ def evaluate_target(
     airport_record: dict[str, Any] = {
         "slug": entry["slug"],
         "name": entry["name"],
+        "formerNames": former_names,
         "color": entry.get("color") or "#0d9488",
         "status": status,
         "dataTier": data_tier,
@@ -397,6 +440,8 @@ def evaluate_target(
         "observed_days": observed_days,
         "consecutive_failures": consecutive_failures,
         "total_probes": int(prev_state.get("total_probes") or 0) + (max(1, sub.sample_count) if records_real_probe else 0),
+        "last_name": current_name,
+        "former_names": former_names,
         "daily": trimmed_daily,
         "slots": trimmed_slots,
     }
