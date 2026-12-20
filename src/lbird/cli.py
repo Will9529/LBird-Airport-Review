@@ -28,6 +28,20 @@ from lbird.models import SubProbeResult, TelegramResult, WebHealthResult
 from lbird.scoring import build_monthly_report, evaluate_target
 
 
+def resolve_risk_reason(entry: dict[str, Any], risk_map: dict[str, str]) -> str:
+    """Match risk records by slug, current name, and former names so a rename cannot shed risk history."""
+    risk_reason = str(entry.get("risk_reason") or risk_map.get(str(entry.get("slug") or "")) or "")
+    if risk_reason:
+        return risk_reason
+    risk_aliases = set(extract_alias_keys(str(entry.get("name") or "")))
+    for former_name in (entry.get("formerNames") or []):
+        risk_aliases |= extract_alias_keys(str(former_name or ""))
+    for alias_k in risk_aliases:
+        if alias_k in risk_map:
+            return str(risk_map[alias_k])
+    return ""
+
+
 async def run_pipeline(config_dir: Path, data_dir: Path, readme_path: Path | None, offline: bool = False) -> dict[str, Any]:
     sources_cfg = load_yaml_file(config_dir / "sources.yaml")
     deny_doc = load_yaml_file(config_dir / "denylist.yaml")
@@ -133,12 +147,7 @@ async def run_pipeline(config_dir: Path, data_dir: Path, readme_path: Path | Non
                     )
                     web_res, tg_res, sub_res = await asyncio.gather(web_task, tg_task, sub_task)
 
-            risk_reason = str(entry.get("risk_reason") or risk_map.get(slug) or "")
-            if not risk_reason:
-                for alias_k in extract_alias_keys(str(entry.get("name") or "")):
-                    if alias_k in risk_map:
-                        risk_reason = risk_map[alias_k]
-                        break
+            risk_reason = resolve_risk_reason(entry, risk_map)
             prev_target_state = state["targets"].get(slug, {})
             airport_rec, next_target_state = evaluate_target(entry, web_res, tg_res, sub_res, risk_reason, prev_target_state, now)
             return airport_rec, next_target_state, tg_res.deals

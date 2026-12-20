@@ -5,8 +5,16 @@ from datetime import datetime, timezone
 from lbird.collectors.catalog_collector import parse_qweqwe_csv
 from lbird.collectors.news_collector import parse_feed_xml
 from lbird.collectors.official_resolver import is_valid_resolved_origin, normalize_cache_key
+from lbird.cli import resolve_risk_reason
 from lbird.models import SubProbeResult, TelegramResult, WebHealthResult
 from lbird.scoring import evaluate_target
+
+
+def test_former_names_keep_matching_risk_records():
+    entry = {"slug": "renamed-airport", "name": "Now加速", "formerNames": ["山水云"]}
+    assert resolve_risk_reason(entry, {"山水云": "疑似跑路"}) == "疑似跑路"
+    assert resolve_risk_reason(entry, {"now加速": "已下架"}) == "已下架"
+    assert resolve_risk_reason(entry, {}) == ""
 
 
 def test_official_resolver_filters_competitors_and_private():
