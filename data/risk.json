@@ -2,19 +2,20 @@
   {
     "slug": "barry-v2ray-oss",
     "name": "Barry-V2ray 开源样本",
+    "formerNames": [],
     "color": "#0369a1",
-    "status": "watch",
+    "status": "risk",
     "dataTier": "sub_probed",
     "officialUrl": "",
-    "nodes": 225,
+    "nodes": 238,
     "priceMonthly": 0.0,
     "observedDays": 28,
-    "historyPoints": 40,
-    "score": 66.7,
+    "historyPoints": 41,
+    "score": 60.75,
     "scores": {
-      "S": 64,
-      "P": 60,
-      "N": 45,
+      "S": 55,
+      "P": 55,
+      "N": 35,
       "C": 98,
       "R": 88
     },
@@ -28,8 +29,8 @@
     ],
     "regions": [
       "英国",
-      "德国",
       "美国",
+      "德国",
       "新加坡"
     ],
     "routes": [
@@ -85,7 +86,7 @@
         59.4,
         60.95,
         66.6,
-        66.7
+        60.75
       ],
       "uptime": [
         37.5,
@@ -113,7 +114,7 @@
         43.75,
         37.5,
         56.25,
-        50.0
+        37.5
       ],
       "speed": [
         83.7,
@@ -141,7 +142,7 @@
         78.1,
         88.3,
         115.9,
-        119.1
+        88.4
       ],
       "latency": [
         126.15,
@@ -169,7 +170,7 @@
         225.36,
         99.08,
         164.44,
-        93.11
+        98.1
       ],
       "loss": [
         62.5,
@@ -197,7 +198,7 @@
         56.25,
         62.5,
         43.75,
-        50.0
+        62.5
       ]
     },
     "slotHistory": [
@@ -560,18 +561,27 @@
         "latency": 93.11,
         "score": 66.7,
         "health": "ok"
+      },
+      {
+        "key": "2026-12-21#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 311.81,
+        "latency": 98.1,
+        "score": 60.75,
+        "health": "down"
       }
     ],
-    "summary": "近期连通性存在波动（探测可用率 50.0%、中位延迟 93ms），持续观测中。",
+    "summary": "自动化探测连续 0 次异常（可用率 37.5%），已触发风险观察。",
     "website": "https://github.com/barry-far/V2ray-Config",
     "probeMeta": {
       "mode": "tcp_passive",
       "dataTier": "sub_probed",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
-      "healthStatus": "ok",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
+      "healthStatus": "down",
       "httpStatus": 200,
-      "ttfbMs": 377.16,
+      "ttfbMs": 311.81,
       "dnsOk": true,
       "tlsOk": true,
       "tlsDaysLeft": 38,
@@ -585,12 +595,12 @@
         "vless",
         "vmess"
       ]
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "v2ray-aggregator-oss",
     "name": "V2RayAggregator 开源样本",
+    "formerNames": [],
     "color": "#0f766e",
     "status": "risk",
     "dataTier": "sub_probed",
@@ -598,12 +608,12 @@
     "nodes": 4118,
     "priceMonthly": 0.0,
     "observedDays": 28,
-    "historyPoints": 40,
-    "score": 54.8,
+    "historyPoints": 41,
+    "score": 52.65,
     "scores": {
       "S": 42,
-      "P": 50,
-      "N": 31,
+      "P": 47,
+      "N": 24,
       "C": 98,
       "R": 88
     },
@@ -680,7 +690,7 @@
         60.95,
         60.7,
         59.6,
-        54.8
+        52.65
       ],
       "uptime": [
         18.75,
@@ -736,7 +746,7 @@
         81.2,
         81.2,
         78.3,
-        48.8
+        44.1
       ],
       "latency": [
         42.26,
@@ -764,7 +774,7 @@
         15.83,
         26.69,
         65.19,
-        41.89
+        99.03
       ],
       "loss": [
         81.25,
@@ -1155,6 +1165,15 @@
         "latency": 41.89,
         "score": 54.8,
         "health": "down"
+      },
+      {
+        "key": "2026-12-21#normal",
+        "slot": "normal",
+        "uptime": 18.75,
+        "ttfbMs": 662.79,
+        "latency": 99.03,
+        "score": 52.65,
+        "health": "down"
       }
     ],
     "summary": "自动化探测连续 0 次异常（可用率 18.8%），已触发风险观察。",
@@ -1162,11 +1181,11 @@
     "probeMeta": {
       "mode": "tcp_passive",
       "dataTier": "sub_probed",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": 200,
-      "ttfbMs": 375.15,
+      "ttfbMs": 662.79,
       "dnsOk": true,
       "tlsOk": true,
       "tlsDaysLeft": 38,
@@ -1179,12 +1198,12 @@
         "trojan",
         "vmess"
       ]
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "ap-c06e10dd",
     "name": "飞猫云",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "web_monitored",
@@ -1192,7 +1211,7 @@
     "nodes": 88,
     "priceMonthly": 8.0,
     "observedDays": 28,
-    "historyPoints": 40,
+    "historyPoints": 41,
     "score": 37.15,
     "scores": {
       "S": 18,
@@ -1745,15 +1764,24 @@
         "latency": 280.0,
         "score": 37.15,
         "health": "down"
+      },
+      {
+        "key": "2026-12-21#normal",
+        "slot": "normal",
+        "uptime": 20.0,
+        "ttfbMs": null,
+        "latency": 280.0,
+        "score": 37.15,
+        "health": "down"
       }
     ],
-    "summary": "自动化探测连续 28 次异常（可用率 20.0%），已触发风险观察。",
+    "summary": "自动化探测连续 29 次异常（可用率 20.0%），已触发风险观察。",
     "website": "https://vip02.flyingcat.work/",
     "probeMeta": {
       "mode": "web_health",
       "dataTier": "web_monitored",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -1761,9 +1789,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 28,
+      "consecutiveFailures": 29,
       "externalRisk": "",
-      "probeRisk": "连续 28 次探测异常",
+      "probeRisk": "连续 29 次探测异常",
       "protocols": []
     },
     "ratingMeta": {
@@ -1781,12 +1809,12 @@
       "nodesObserved": 50,
       "protocolObserved": "",
       "note": ""
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "ap-320de560",
     "name": "快狸",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "web_monitored",
@@ -1794,7 +1822,7 @@
     "nodes": 38,
     "priceMonthly": 15.0,
     "observedDays": 28,
-    "historyPoints": 40,
+    "historyPoints": 41,
     "score": 37.0,
     "scores": {
       "S": 18,
@@ -1927,7 +1955,7 @@
         33.0,
         25.1,
         37.9,
-        33.5
+        33.3
       ],
       "latency": [
         137.21,
@@ -1955,7 +1983,7 @@
         255.29,
         343.22,
         200.62,
-        249.92
+        251.69
       ],
       "loss": [
         0.5,
@@ -2346,25 +2374,34 @@
         "latency": 249.92,
         "score": 37.0,
         "health": "down"
+      },
+      {
+        "key": "2026-12-21#normal",
+        "slot": "normal",
+        "uptime": 20.0,
+        "ttfbMs": 251.69,
+        "latency": 251.69,
+        "score": 37.0,
+        "health": "down"
       }
     ],
-    "summary": "自动化探测连续 28 次异常（可用率 20.0%），已触发风险观察。",
+    "summary": "自动化探测连续 29 次异常（可用率 20.0%），已触发风险观察。",
     "website": "https://01.kuailicloudt.cc/",
     "probeMeta": {
       "mode": "web_health",
       "dataTier": "web_monitored",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": 521,
-      "ttfbMs": 249.92,
+      "ttfbMs": 251.69,
       "dnsOk": true,
       "tlsOk": true,
       "tlsDaysLeft": 63,
       "panelType": "",
-      "consecutiveFailures": 28,
+      "consecutiveFailures": 29,
       "externalRisk": "",
-      "probeRisk": "连续 28 次探测异常",
+      "probeRisk": "连续 29 次探测异常",
       "protocols": []
     },
     "ratingMeta": {
@@ -2372,12 +2409,12 @@
       "status": "待评",
       "confidence": "低",
       "reason": "客户端与线路资料不能替代长期服务证据"
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "ap-23d38921",
     "name": "宇宙云",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "web_monitored",
@@ -2385,7 +2422,7 @@
     "nodes": 60,
     "priceMonthly": 12.5,
     "observedDays": 28,
-    "historyPoints": 40,
+    "historyPoints": 41,
     "score": 36.4,
     "scores": {
       "S": 18,
@@ -2929,15 +2966,24 @@
         "latency": 280.0,
         "score": 36.4,
         "health": "down"
+      },
+      {
+        "key": "2026-12-21#normal",
+        "slot": "normal",
+        "uptime": 20.0,
+        "ttfbMs": null,
+        "latency": 280.0,
+        "score": 36.4,
+        "health": "down"
       }
     ],
-    "summary": "自动化探测连续 28 次异常（可用率 20.0%），已触发风险观察。",
+    "summary": "自动化探测连续 29 次异常（可用率 20.0%），已触发风险观察。",
     "website": "https://universeyun.cc/",
     "probeMeta": {
       "mode": "web_health",
       "dataTier": "web_monitored",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -2945,9 +2991,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 28,
+      "consecutiveFailures": 29,
       "externalRisk": "",
-      "probeRisk": "连续 28 次探测异常",
+      "probeRisk": "连续 29 次探测异常",
       "protocols": []
     },
     "ratingMeta": {
@@ -2955,12 +3001,12 @@
       "status": "暂停推荐",
       "confidence": "中",
       "reason": "多条付费用户可用性与售后反馈未获得明确恢复证据；不据此认定跑路"
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "ap-db031d64",
     "name": "极连云",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "web_monitored",
@@ -2968,7 +3014,7 @@
     "nodes": 58,
     "priceMonthly": 14.4,
     "observedDays": 28,
-    "historyPoints": 19,
+    "historyPoints": 20,
     "score": 36.1,
     "scores": {
       "S": 18,
@@ -3279,15 +3325,24 @@
         "latency": 280.0,
         "score": 36.1,
         "health": "down"
+      },
+      {
+        "key": "2026-12-21#normal",
+        "slot": "normal",
+        "uptime": 20.0,
+        "ttfbMs": null,
+        "latency": 280.0,
+        "score": 36.1,
+        "health": "down"
       }
     ],
-    "summary": "自动化探测连续 28 次异常（可用率 20.0%），已触发风险观察。",
+    "summary": "自动化探测连续 29 次异常（可用率 20.0%），已触发风险观察。",
     "website": "https://web01.hyperlink.mobi/",
     "probeMeta": {
       "mode": "web_health",
       "dataTier": "web_monitored",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -3295,9 +3350,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 28,
+      "consecutiveFailures": 29,
       "externalRisk": "",
-      "probeRisk": "连续 28 次探测异常",
+      "probeRisk": "连续 29 次探测异常",
       "protocols": []
     },
     "ratingMeta": {
@@ -3315,12 +3370,12 @@
       "nodesObserved": 58,
       "protocolObserved": "Shadowsocks",
       "note": "分地区汇总合计 58 个节点、与工具声明的 61 个存在 3 个差额；差额节点未在分区表中体现，原始截图为准"
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "ap-3766603f",
     "name": "光年梯",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "web_monitored",
@@ -3328,7 +3383,7 @@
     "nodes": 62,
     "priceMonthly": 18.0,
     "observedDays": 28,
-    "historyPoints": 40,
+    "historyPoints": 41,
     "score": 35.5,
     "scores": {
       "S": 18,
@@ -3872,15 +3927,24 @@
         "latency": 280.0,
         "score": 35.5,
         "health": "down"
+      },
+      {
+        "key": "2026-12-21#normal",
+        "slot": "normal",
+        "uptime": 20.0,
+        "ttfbMs": null,
+        "latency": 280.0,
+        "score": 35.5,
+        "health": "down"
       }
     ],
-    "summary": "自动化探测连续 28 次异常（可用率 20.0%），已触发风险观察。",
+    "summary": "自动化探测连续 29 次异常（可用率 20.0%），已触发风险观察。",
     "website": "https://gnt01.lightyear.club/",
     "probeMeta": {
       "mode": "web_health",
       "dataTier": "web_monitored",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -3888,9 +3952,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 28,
+      "consecutiveFailures": 29,
       "externalRisk": "",
-      "probeRisk": "连续 28 次探测异常",
+      "probeRisk": "连续 29 次探测异常",
       "protocols": []
     },
     "ratingMeta": {
@@ -3898,12 +3962,12 @@
       "status": "待评",
       "confidence": "低",
       "reason": "线路宣传不足以证明晚高峰和售后质量"
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "ap-c9ad2d12",
     "name": "灵动云",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "web_monitored",
@@ -3911,7 +3975,7 @@
     "nodes": 0,
     "priceMonthly": 20.0,
     "observedDays": 28,
-    "historyPoints": 19,
+    "historyPoints": 20,
     "score": 35.2,
     "scores": {
       "S": 18,
@@ -4210,15 +4274,24 @@
         "latency": 280.0,
         "score": 35.2,
         "health": "down"
+      },
+      {
+        "key": "2026-12-21#normal",
+        "slot": "normal",
+        "uptime": 20.0,
+        "ttfbMs": null,
+        "latency": 280.0,
+        "score": 35.2,
+        "health": "down"
       }
     ],
-    "summary": "自动化探测连续 28 次异常（可用率 20.0%），已触发风险观察。",
+    "summary": "自动化探测连续 29 次异常（可用率 20.0%），已触发风险观察。",
     "website": "https://trevona.lingdongyunttt.homes/",
     "probeMeta": {
       "mode": "web_health",
       "dataTier": "web_monitored",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -4226,16 +4299,16 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 28,
+      "consecutiveFailures": 29,
       "externalRisk": "",
-      "probeRisk": "连续 28 次探测异常",
+      "probeRisk": "连续 29 次探测异常",
       "protocols": []
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "ap-0adc0e35",
     "name": "隐形人",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "web_monitored",
@@ -4243,7 +4316,7 @@
     "nodes": 0,
     "priceMonthly": 24.0,
     "observedDays": 28,
-    "historyPoints": 19,
+    "historyPoints": 20,
     "score": 34.6,
     "scores": {
       "S": 18,
@@ -4556,15 +4629,24 @@
         "latency": 280.0,
         "score": 34.6,
         "health": "down"
+      },
+      {
+        "key": "2026-12-21#normal",
+        "slot": "normal",
+        "uptime": 20.0,
+        "ttfbMs": null,
+        "latency": 280.0,
+        "score": 34.6,
+        "health": "down"
       }
     ],
-    "summary": "自动化探测连续 28 次异常（可用率 20.0%），已触发风险观察。",
+    "summary": "自动化探测连续 29 次异常（可用率 20.0%），已触发风险观察。",
     "website": "https://varnexa.invisiblettt.homes/",
     "probeMeta": {
       "mode": "web_health",
       "dataTier": "web_monitored",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -4572,16 +4654,16 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 28,
+      "consecutiveFailures": 29,
       "externalRisk": "",
-      "probeRisk": "连续 28 次探测异常",
+      "probeRisk": "连续 29 次探测异常",
       "protocols": []
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "ap-332c00eb",
     "name": "梯子云",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "web_monitored",
@@ -4589,7 +4671,7 @@
     "nodes": 0,
     "priceMonthly": 25.0,
     "observedDays": 28,
-    "historyPoints": 19,
+    "historyPoints": 20,
     "score": 34.45,
     "scores": {
       "S": 18,
@@ -4888,15 +4970,24 @@
         "latency": 280.0,
         "score": 34.45,
         "health": "down"
+      },
+      {
+        "key": "2026-12-21#normal",
+        "slot": "normal",
+        "uptime": 20.0,
+        "ttfbMs": null,
+        "latency": 280.0,
+        "score": 34.45,
+        "health": "down"
       }
     ],
-    "summary": "自动化探测连续 28 次异常（可用率 20.0%），已触发风险观察。",
+    "summary": "自动化探测连续 29 次异常（可用率 20.0%），已触发风险观察。",
     "website": "https://yingsu.top/",
     "probeMeta": {
       "mode": "web_health",
       "dataTier": "web_monitored",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -4904,16 +4995,16 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 28,
+      "consecutiveFailures": 29,
       "externalRisk": "",
-      "probeRisk": "连续 28 次探测异常",
+      "probeRisk": "连续 29 次探测异常",
       "protocols": []
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "ap-0955fbc8",
     "name": "二猫云",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "risk_listed",
@@ -5472,8 +5563,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -5481,16 +5572,16 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 27,
+      "consecutiveFailures": 28,
       "externalRisk": "公开目录记录已下架/停止收录（2026-12-08）。",
-      "probeRisk": "连续 27 次探测异常",
+      "probeRisk": "连续 28 次探测异常",
       "protocols": []
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "skylumo",
     "name": "SKYLUMO",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "risk_listed",
@@ -6044,8 +6135,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -6053,16 +6144,16 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 59,
+      "consecutiveFailures": 60,
       "externalRisk": "公开目录记录已下架/停止收录（2026-11-18）。",
-      "probeRisk": "连续 59 次探测异常",
+      "probeRisk": "连续 60 次探测异常",
       "protocols": []
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "sogo",
     "name": "Sogo云",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "risk_listed",
@@ -6628,8 +6719,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -6637,16 +6728,16 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 59,
+      "consecutiveFailures": 60,
       "externalRisk": "公开目录记录已下架/停止收录（2026-07-12）。",
-      "probeRisk": "连续 59 次探测异常",
+      "probeRisk": "连续 60 次探测异常",
       "protocols": []
-    },
-    "formerNames": []
+    }
   },
   {
     "slug": "onestep",
     "name": "OneStep",
+    "formerNames": [],
     "color": "#0d9488",
     "status": "risk",
     "dataTier": "risk_listed",
@@ -7200,8 +7291,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-20T11:16:27.627282+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-20T17:32:38.106798+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -7209,11 +7300,10 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 59,
+      "consecutiveFailures": 60,
       "externalRisk": "公开目录记录已下架/停止收录（2026-05-06）。",
-      "probeRisk": "连续 59 次探测异常",
+      "probeRisk": "连续 60 次探测异常",
       "protocols": []
-    },
-    "formerNames": []
+    }
   }
 ]
