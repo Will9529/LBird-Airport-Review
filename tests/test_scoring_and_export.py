@@ -41,6 +41,89 @@ def test_weighted_score_and_status_transitions():
     assert st["consecutive_failures"] == 3
 
 
+def test_directory_only_uses_catalog_baseline_without_fake_history():
+    entry = {
+        "slug": "catalog-only",
+        "name": "Catalog Only",
+        "website": "#",
+        "priceMonthly": 15.0,
+        "nodes": 52,
+        "externalRating": 4.3,
+        "benchUptime": 100.0,
+        "benchLatencyMs": 37.0,
+        "benchSpeedMbps": 764.8,
+    }
+    t0 = datetime(2026, 11, 25, 6, 0, tzinfo=timezone.utc)
+    rec1, st1 = evaluate_target(entry, WebHealthResult(url="#"), TelegramResult(), SubProbeResult(), "", {}, now=t0)
+    assert rec1["dataTier"] == "directory_only"
+    assert rec1["probeMeta"]["healthStatus"] == "skipped"
+    assert rec1["score"] == 92.7
+    assert rec1["historyPoints"] == 0
+    assert rec1["slotHistory"] == []
+    assert rec1["history"]["score"] == []
+    assert st1["slots"] == {}
+    assert st1["daily"] == {}
+    assert st1["total_probes"] == 0
+
+    # Legacy polluted state from the old code must be cleaned up, not carried forward.
+    legacy_state = {
+        "first_seen": "2026-11-24",
+        "daily": {"2026-11-24": {"score": 92.7, "uptime": 100.0, "speed": 764.8, "latency": 37.0, "loss": 0.0}},
+        "slots": {
+            "2026-11-24#normal": {
+                "key": "2026-11-24#normal", "slot": "normal", "uptime": 100.0,
+                "ttfbMs": None, "latency": 37.0, "score": 92.7, "health": "skipped",
+            }
+        },
+    }
+    rec2, st2 = evaluate_target(entry, WebHealthResult(url="#"), TelegramResult(), SubProbeResult(), "", legacy_state, now=t0 + timedelta(hours=7))
+    assert rec2["slotHistory"] == []
+    assert rec2["history"]["score"] == []
+    assert rec2["historyPoints"] == 0
+    assert st2["slots"] == {}
+    assert st2["daily"] == {}
+
+
+def test_legacy_skipped_slots_are_dropped_when_real_probe_starts():
+    legacy_state = {
+        "first_seen": "2026-12-17",
+        "total_probes": 9,
+        "daily": {
+            "2026-12-17": {"score": 92.7, "uptime": 100.0, "speed": 764.8, "latency": 37.0, "loss": 0.0},
+            "2026-12-18": {"score": 92.7, "uptime": 100.0, "speed": 764.8, "latency": 37.0, "loss": 0.0},
+            "2026-12-19": {"score": 87.4, "uptime": 99.0, "speed": 210.0, "latency": 110.15, "loss": 0.5},
+        },
+        "slots": {
+            "2026-12-17#normal": {
+                "key": "2026-12-17#normal", "slot": "normal", "uptime": 100.0,
+                "ttfbMs": None, "latency": 37.0, "score": 92.7, "health": "skipped",
+            },
+            "2026-12-18#peak": {
+                "key": "2026-12-18#peak", "slot": "peak", "uptime": 100.0,
+                "ttfbMs": None, "latency": 37.0, "score": 92.7, "health": "skipped",
+            },
+            "2026-12-19#peak": {
+                "key": "2026-12-19#peak", "slot": "peak", "uptime": 99.0,
+                "ttfbMs": 110.15, "latency": 110.15, "score": 87.4, "health": "ok",
+            },
+        },
+    }
+    entry = {"slug": "speedworld", "name": "SpeedWorld", "website": "https://speedworld.example.org", "priceMonthly": 15.0}
+    web_ok = WebHealthResult(
+        url="https://speedworld.example.org", ok=True, http_status=200, ttfb_ms=101.24, dns_ok=True, tls_ok=True
+    )
+    now = datetime(2026, 12, 20, 6, 0, tzinfo=timezone.utc)
+    rec, st = evaluate_target(entry, web_ok, TelegramResult(), SubProbeResult(), "", legacy_state, now=now)
+
+    assert [s["key"] for s in rec["slotHistory"]] == ["2026-12-19#peak", "2026-12-20#normal"]
+    assert all(s["health"] == "ok" for s in rec["slotHistory"])
+    assert rec["historyPoints"] == 2
+    assert rec["history"]["score"] == [87.4, rec["score"]]
+    assert sorted(st["daily"]) == ["2026-12-19", "2026-12-20"]
+    assert sorted(st["slots"]) == ["2026-12-19#peak", "2026-12-20#normal"]
+    assert st["total_probes"] == 10
+
+
 def test_export_and_secret_leak_validator(tmp_path: Path):
     now = datetime(2026, 11, 24, 0, 0, tzinfo=timezone.utc)
     airports = [

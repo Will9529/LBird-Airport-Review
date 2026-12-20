@@ -23,10 +23,34 @@ def compute_weighted_score(scores: dict[str, int]) -> float:
 
 def _pad_series(values: list[float], target_len: int = 30) -> list[float]:
     if not values:
-        return [0.0, 0.0]
+        return []
     if len(values) == 1:
         return [values[0], values[0]]
     return values[-target_len:]
+
+
+def _slot_date(key: str) -> str:
+    return str(key).split("#", 1)[0]
+
+
+def _clean_prev_history(prev_state: dict[str, Any]) -> tuple[dict[str, Any], dict[str, Any]]:
+    """Drop legacy synthetic slots (health=skipped) and daily rows without a real probe behind them."""
+    raw_slots = prev_state.get("slots")
+    raw_slots = raw_slots if isinstance(raw_slots, dict) else {}
+    slots = {
+        str(k): v
+        for k, v in raw_slots.items()
+        if isinstance(v, dict) and v.get("health") and v.get("health") != "skipped"
+    }
+    measured_dates = {_slot_date(k) for k in slots}
+    raw_daily = prev_state.get("daily")
+    raw_daily = raw_daily if isinstance(raw_daily, dict) else {}
+    daily = {
+        str(d): v
+        for d, v in raw_daily.items()
+        if str(d) in measured_dates and isinstance(v, dict)
+    }
+    return slots, daily
 
 
 def evaluate_target(
@@ -275,27 +299,28 @@ def evaluate_target(
         else:
             health_status = "down"
 
-    daily_map: dict[str, dict[str, float]] = dict(prev_state.get("daily") or {})
-    daily_map[today] = {
-        "score": total_score,
-        "uptime": round(uptime_pct, 2),
-        "speed": round(speed_mbps, 2),
-        "latency": round(latency_ms, 2),
-        "loss": round(loss_pct, 2),
-    }
+    records_real_probe = data_tier in ("web_monitored", "sub_probed")
+    slots_map, daily_map = _clean_prev_history(prev_state)
+    if records_real_probe:
+        daily_map[today] = {
+            "score": total_score,
+            "uptime": round(uptime_pct, 2),
+            "speed": round(speed_mbps, 2),
+            "latency": round(latency_ms, 2),
+            "loss": round(loss_pct, 2),
+        }
+        slots_map[slot_key] = {
+            "key": slot_key,
+            "slot": slot_name,
+            "uptime": round(uptime_pct, 2),
+            "ttfbMs": round(web.ttfb_ms, 2) if web.ttfb_ms is not None else None,
+            "latency": round(latency_ms, 2),
+            "score": total_score,
+            "health": health_status,
+        }
     sorted_days = sorted(daily_map.keys())[-30:]
     trimmed_daily = {d: daily_map[d] for d in sorted_days}
 
-    slots_map: dict[str, dict[str, Any]] = dict(prev_state.get("slots") or {})
-    slots_map[slot_key] = {
-        "key": slot_key,
-        "slot": slot_name,
-        "uptime": round(uptime_pct, 2),
-        "ttfbMs": round(web.ttfb_ms, 2) if web.ttfb_ms is not None else None,
-        "latency": round(latency_ms, 2),
-        "score": total_score,
-        "health": health_status,
-    }
     sorted_slots = sorted(slots_map.keys())[-60:]
     trimmed_slots = {k: slots_map[k] for k in sorted_slots}
     slot_history = [trimmed_slots[k] for k in sorted_slots]
@@ -371,7 +396,7 @@ def evaluate_target(
         "first_seen": first_seen,
         "observed_days": observed_days,
         "consecutive_failures": consecutive_failures,
-        "total_probes": int(prev_state.get("total_probes") or 0) + max(1, sub.sample_count),
+        "total_probes": int(prev_state.get("total_probes") or 0) + (max(1, sub.sample_count) if records_real_probe else 0),
         "daily": trimmed_daily,
         "slots": trimmed_slots,
     }

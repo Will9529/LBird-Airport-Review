@@ -114,13 +114,15 @@ def render_dashboard_markdown(airports: list[dict[str, Any]], updated_at: str) -
         st = a.get("status", "normal")
         badge = "🟢 normal" if st == "normal" else "🟡 watch"
         hist = a.get("history") or {}
-        lat = (hist.get("latency") or [0])[-1]
-        up = (hist.get("uptime") or [0])[-1]
+        lat_series = hist.get("latency") or []
+        up_series = hist.get("uptime") or []
+        lat = lat_series[-1] if lat_series else "—"
+        up = f"{up_series[-1]}%" if up_series else "—"
         mode = (a.get("probeMeta") or {}).get("mode", "web_health")
         site = a.get("website", "#")
         title_col = f"[{a['name']}]({site})" if site != "#" else a["name"]
         lines.append(
-            f"| {title_col} | {badge} | **{a['score']:.2f}** | {a.get('nodes', 0)} | {lat} | {up}% | `{mode}` |"
+            f"| {title_col} | {badge} | **{a['score']:.2f}** | {a.get('nodes', 0)} | {lat} | {up} | `{mode}` |"
         )
 
     risk_list = [a for a in airports if a.get("status") == "risk"]

@@ -51,7 +51,7 @@
 | [Bitz Net](https://bas.webitz.net/) | 🟢 normal | **82.05** | 0 | 85.44 | 99.0% | `web_health` |
 | [唯兔云](https://vfdgd5.fedttt.my/) | 🟢 normal | **81.95** | 50 | 265.49 | 99.0% | `web_health` |
 | [Au1rxx 开源聚合样本](https://github.com/Au1rxx/free-vpn-subscriptions) | 🟢 normal | **81.90** | 825 | 219.73 | 93.75% | `tcp_passive` |
-| 动力港 | 🟢 normal | **81.80** | 70 | 85.0 | 92.0% | `directory_index` |
+| 动力港 | 🟢 normal | **81.80** | 70 | — | — | `directory_index` |
 | [69云](https://69yun69.com/) | 🟢 normal | **81.55** | 0 | 245.21 | 99.0% | `web_health` |
 | [龙猫云](https://inv06.lmaff01.cc/) | 🟢 normal | **81.05** | 0 | 253.65 | 99.0% | `web_health` |
 | [Firefly](https://umi.fireflychat.net/) | 🟢 normal | **80.85** | 0 | 227.39 | 99.0% | `web_health` |
