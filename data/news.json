@@ -1,5 +1,14 @@
 [
   {
+    "id": "n-cd605ce9ba",
+    "category": "内核动态",
+    "title": "Mihomo v1.19.36",
+    "summary": "What's Changed 148bb6b feat: add sudoku v2 (tsudoku) support ( #3643 ) by @saba-futai 1c0a2ef feat: support advertise-tags for Tailscale ou…",
+    "date": "2026/12/24",
+    "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.36",
+    "content": "What's Changed\n148bb6b\nfeat: add sudoku v2 (tsudoku) support (\n#3643\n) by\n@saba-futai\n1c0a2ef\nfeat: support\nadvertise-tags\nfor Tailscale outbound (\n#3632\n) by\n@ppanphper\n3324a28\nfeat: add Naive UoT support by\n@wwqgtxx\n4cd419e\nfeat: add Naive outbound support by\n@wwqgtxx\n60d4370\nfeat: add Naive inbound support by\n@wwqgtxx\nfb87c1a\nfeat: add\nmihomo yq\nsubcommand for the official binary by\n@wwqgtxx\nBUG & Fix\n525d060\nfix: parse unsigned ranges overflow by\n@wwqgtxx\n6a1b869\nfix: UID/PROCESS-NAME rules miss IPv4 traffic from dual-stack sockets on Linux (\n#3497\n) by\n@sina\n6de5b6e\nfix: avoid mekya busy loop when polling-interval-initial is omitted (\n#3679\n) by @not_me\n89c812b\nfix: fall back to KERN_PROCARGS2 for process path on macOS (\n#3630\n) by\n@karim\nMasmoudi\n90a5d27\nfix: decode padded base64 in legacy ss share links (\n#3649\n) by\n@AresWei\n9417623\nfix: retry listen attempts in sudoku test by\n@wwqgtxx\n9bc867b\nfix: uninitialized padding in requests and frames in h2mux by\n@wwqgtxx\nd3dadab\nfix: keep the host parameter of trojan ws share links in converter (\n#3674\n) by\n@AresWei\nd46a8e8\nfix: reject out-of-range values in integer range parsing (\n#3567\n) by\n@faris\nBasha TM\neaaec36\nfix: data losin…\n\n官方发布页：https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.36"
+  },
+  {
     "id": "n-876a69cc5e",
     "category": "内核动态",
     "title": "sing-box 1.14.11",
@@ -232,14 +241,5 @@
     "date": "2026/07/18",
     "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.29",
     "content": "What's Changed\nbd749c6\nfeat: sync anytls v0.0.13 (\n#2990\n) by\n@anytls\ne26714a\nfeat: support TLS rekey fix, data-ciphers negotiation, tls-crypt-v2 for OpenVPN (\n#2989\n) by\n@Lanlan13-14\n0e7c3c7\nfeat: support restls for anytls outbound and listener by\n@wwqgtxx\n2b2bdf6\nfeat: support jls for shadowsocks outbound and listener by\n@wwqgtxx\n5677fd3\nfeat: add\nname-cert-verify\nto support separate certificate verification name by\n@wwqgtxx\n611a448\nfeat: support jls for vmess/vless/trojan outbound and listener by\n@wwqgtxx\n6d96163\nfeat: support\noverride-expr\nfor proxy provider override by\n@wwqgtxx\n769ea6f\nfeat: support restls for vmess/vless/trojan outbound and listener by\n@wwqgtxx\n76d8088\nfeat: add support for TLSAuth for Openvpn (\n#2969\n) by\n@lyaaz\n8fe7f74\nfeat: support jls for anytls outbound and listener by\n@wwqgtxx\n9ab7543\nfeat: support restls/jls for snell outbound and listener by\n@wwqgtxx\naea5ce4\nfeat: support shadowquic outbound and listener by\n@wwqgtxx\nbc0e5aa\nfeat: support shadowtls for anytls outbound and listener by\n@wwqgtxx\nbfa9ea1\nfeat: support brutal for shadowquic (mihomo private extension) by\n@wwqgtxx\nc015694\nfeat: support shadowtls for vmess/vless/trojan outbound and listener b…\n\n官方发布页：https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.29"
-  },
-  {
-    "id": "n-61cd5cf926",
-    "category": "内核动态",
-    "title": "Mihomo v1.19.28",
-    "summary": "What's Changed ea19cda feat: add rematch outbound type and REMATCH-NAME rule type ( #2862 ) by @peter Solomon d20e850 feat: support custom…",
-    "date": "2026/07/08",
-    "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.28",
-    "content": "What's Changed\nea19cda\nfeat: add\nrematch\noutbound type and\nREMATCH-NAME\nrule type (\n#2862\n) by\n@peter\nSolomon\nd20e850\nfeat: support custom peer-info for openvpn outbound (\n#2926\n) by\n@Easy-Ez\n1686d56\nfeat: convert support\nsession-table\nand\nsession-length\nfor\nxhttp-opts\nfields (\n#2889\n) by\n@legiz-ru\n01111ff\nfeat: add\nhandshake-timeout\nfor masque by\n@wwqgtxx\n1c4f7c4\nfeat: support shadow-tls for snell by\n@wwqgtxx\n1f80d91\nfeat: support\nsession-table\nand\nsession-length\nfor xhttp client by\n@wwqgtxx\n2f510e8\nfeat: support tlsmirror for vmess by\n@wwqgtxx\n7870f8f\nfeat: add\nhandshake-timeout\nfor OpenVPN by\n@wwqgtxx\n8c40e36\nfeat: support\nfallback-lazy-query\nfor dns section by\n@wwqgtxx\n8e2aba4\nfeat: support\nnetwork: h3-l4proxy\nfor masque outbound by\n@wwqgtxx\na198581\nfeat: support mkcp for vmess by\n@wwqgtxx\na1c09ad\nfeat: support restls for shadowsocks listener by\n@wwqgtxx\nad730ae\nfeat: support\nlisten-routing-mark\nfor dns section by\n@wwqgtxx\nbe9164e\nfeat: add\ndefault-selected\nfor select group by\n@wwqgtxx\nd67572b\nfeat: support\nrouting-mark\nfor listeners except tun/redir/tproxy and top-level\nexternal-controller-routing-mark\nby\n@wwqgtxx\ne10a1a7\nfeat: support mekya for vmess by\n@wwqgtxx\n85c1798\nbrea…\n\n官方发布页：https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.28"
   }
 ]
