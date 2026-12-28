@@ -1,5 +1,772 @@
 [
   {
+    "slug": "v2ray-aggregator-oss",
+    "name": "V2RayAggregator 开源样本",
+    "formerNames": [],
+    "color": "#0f766e",
+    "status": "risk",
+    "dataTier": "sub_probed",
+    "officialUrl": "",
+    "nodes": 3660,
+    "priceMonthly": 0.0,
+    "observedDays": 36,
+    "historyPoints": 57,
+    "score": 62.8,
+    "scores": {
+      "S": 55,
+      "P": 56,
+      "N": 41,
+      "C": 98,
+      "R": 94
+    },
+    "trial": true,
+    "refund": false,
+    "founded": "2022-08",
+    "tags": [
+      "开源样本",
+      "公开研究",
+      "URI 聚合"
+    ],
+    "regions": [
+      "美国",
+      "英国",
+      "德国",
+      "台湾",
+      "日本",
+      "香港",
+      "新加坡",
+      "韩国"
+    ],
+    "routes": [
+      "中转",
+      "BGP"
+    ],
+    "clients": [
+      "v2rayN",
+      "Shadowrocket",
+      "Sing-box",
+      "Karing"
+    ],
+    "streaming": [],
+    "payments": [
+      "开源免费"
+    ],
+    "importMethods": [
+      "URI 列表",
+      "Base64 订阅"
+    ],
+    "plans": [
+      {
+        "name": "公开开源测试集",
+        "traffic": "不限（社区共享）",
+        "price": 0,
+        "cycle": "公开研究",
+        "devices": "测试用途"
+      }
+    ],
+    "telegram": {},
+    "history": {
+      "score": [
+        54.75,
+        58.25,
+        60.9,
+        63.5,
+        60.7,
+        63.95,
+        63.95,
+        54.8,
+        53.1,
+        47.7,
+        57.3,
+        50.95,
+        60.95,
+        57.75,
+        63.95,
+        63.95,
+        64.2,
+        62.85,
+        60.95,
+        60.7,
+        59.6,
+        52.65,
+        60.7,
+        64.55,
+        58.9,
+        62.15,
+        67.55,
+        49.1,
+        62.8,
+        62.8
+      ],
+      "uptime": [
+        25.0,
+        25.0,
+        37.5,
+        37.5,
+        31.25,
+        37.5,
+        37.5,
+        18.75,
+        18.75,
+        6.25,
+        25.0,
+        18.75,
+        31.25,
+        25.0,
+        37.5,
+        37.5,
+        37.5,
+        37.5,
+        31.25,
+        31.25,
+        31.25,
+        18.75,
+        31.25,
+        37.5,
+        37.5,
+        43.75,
+        43.75,
+        37.5,
+        37.5,
+        37.5
+      ],
+      "speed": [
+        56.8,
+        65.0,
+        86.5,
+        97.2,
+        81.2,
+        97.5,
+        97.5,
+        48.8,
+        44.9,
+        15.7,
+        64.4,
+        40.3,
+        81.2,
+        65.0,
+        97.5,
+        97.5,
+        97.5,
+        94.0,
+        81.2,
+        81.2,
+        78.3,
+        44.1,
+        81.2,
+        97.5,
+        75.3,
+        87.7,
+        113.8,
+        26.7,
+        91.3,
+        91.3
+      ],
+      "latency": [
+        117.76,
+        7.74,
+        109.59,
+        46.42,
+        40.21,
+        33.33,
+        25.46,
+        39.94,
+        90.26,
+        63.51,
+        49.69,
+        144.13,
+        6.99,
+        38.04,
+        21.3,
+        19.5,
+        13.43,
+        64.91,
+        15.83,
+        26.69,
+        65.19,
+        99.03,
+        41.1,
+        27.45,
+        175.84,
+        176.81,
+        31.57,
+        464.1,
+        81.27,
+        81.47
+      ],
+      "loss": [
+        75.0,
+        75.0,
+        62.5,
+        62.5,
+        68.75,
+        62.5,
+        62.5,
+        81.25,
+        81.25,
+        93.75,
+        75.0,
+        81.25,
+        68.75,
+        75.0,
+        62.5,
+        62.5,
+        62.5,
+        62.5,
+        68.75,
+        68.75,
+        68.75,
+        81.25,
+        68.75,
+        62.5,
+        62.5,
+        56.25,
+        56.25,
+        62.5,
+        62.5,
+        62.5
+      ]
+    },
+    "slotHistory": [
+      {
+        "key": "2026-11-25#normal",
+        "slot": "normal",
+        "uptime": 31.25,
+        "ttfbMs": 370.08,
+        "latency": 89.85,
+        "score": 58.75,
+        "health": "down"
+      },
+      {
+        "key": "2026-11-26#normal",
+        "slot": "normal",
+        "uptime": 18.75,
+        "ttfbMs": 380.96,
+        "latency": 42.26,
+        "score": 54.8,
+        "health": "down"
+      },
+      {
+        "key": "2026-11-26#peak",
+        "slot": "peak",
+        "uptime": 31.25,
+        "ttfbMs": 429.17,
+        "latency": 80.27,
+        "score": 58.95,
+        "health": "down"
+      },
+      {
+        "key": "2026-11-27#normal",
+        "slot": "normal",
+        "uptime": 12.5,
+        "ttfbMs": 453.62,
+        "latency": 13.54,
+        "score": 52.05,
+        "health": "down"
+      },
+      {
+        "key": "2026-11-27#peak",
+        "slot": "peak",
+        "uptime": 25.0,
+        "ttfbMs": 491.18,
+        "latency": 87.56,
+        "score": 55.8,
+        "health": "down"
+      },
+      {
+        "key": "2026-11-28#normal",
+        "slot": "normal",
+        "uptime": 31.25,
+        "ttfbMs": 451.81,
+        "latency": 86.58,
+        "score": 58.75,
+        "health": "down"
+      },
+      {
+        "key": "2026-11-28#peak",
+        "slot": "peak",
+        "uptime": 31.25,
+        "ttfbMs": 350.72,
+        "latency": 93.59,
+        "score": 58.55,
+        "health": "down"
+      },
+      {
+        "key": "2026-11-29#normal",
+        "slot": "normal",
+        "uptime": 18.75,
+        "ttfbMs": 860.74,
+        "latency": 6.48,
+        "score": 55.3,
+        "health": "down"
+      },
+      {
+        "key": "2026-11-29#peak",
+        "slot": "peak",
+        "uptime": 43.75,
+        "ttfbMs": 386.17,
+        "latency": 7.03,
+        "score": 67.45,
+        "health": "down"
+      },
+      {
+        "key": "2026-11-30#normal",
+        "slot": "normal",
+        "uptime": 25.0,
+        "ttfbMs": 423.45,
+        "latency": 117.76,
+        "score": 54.75,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-01#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 453.12,
+        "latency": 109.59,
+        "score": 60.9,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-02#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 400.21,
+        "latency": 108.27,
+        "score": 60.9,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-02#peak",
+        "slot": "peak",
+        "uptime": 37.5,
+        "ttfbMs": 890.34,
+        "latency": 46.42,
+        "score": 63.5,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-03#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 346.76,
+        "latency": 67.34,
+        "score": 62.85,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-03#peak",
+        "slot": "peak",
+        "uptime": 31.25,
+        "ttfbMs": 525.49,
+        "latency": 40.21,
+        "score": 60.7,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-04#normal",
+        "slot": "normal",
+        "uptime": 25.0,
+        "ttfbMs": 449.64,
+        "latency": 65.84,
+        "score": 56.9,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-05#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 376.49,
+        "latency": 33.33,
+        "score": 63.95,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-05#peak",
+        "slot": "peak",
+        "uptime": 37.5,
+        "ttfbMs": 363.54,
+        "latency": 12.41,
+        "score": 64.2,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-06#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 351.46,
+        "latency": 25.46,
+        "score": 63.95,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-06#peak",
+        "slot": "peak",
+        "uptime": 31.25,
+        "ttfbMs": 402.57,
+        "latency": 28.95,
+        "score": 60.7,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-07#normal",
+        "slot": "normal",
+        "uptime": 18.75,
+        "ttfbMs": 450.8,
+        "latency": 39.94,
+        "score": 54.8,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-07#peak",
+        "slot": "peak",
+        "uptime": 12.5,
+        "ttfbMs": 459.72,
+        "latency": 561.5,
+        "score": 40.6,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-08#normal",
+        "slot": "normal",
+        "uptime": 6.25,
+        "ttfbMs": 456.18,
+        "latency": 60.44,
+        "score": 47.7,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-09#normal",
+        "slot": "normal",
+        "uptime": 6.25,
+        "ttfbMs": 507.0,
+        "latency": 63.51,
+        "score": 47.7,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-10#normal",
+        "slot": "normal",
+        "uptime": 18.75,
+        "ttfbMs": 364.95,
+        "latency": 100.75,
+        "score": 52.45,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-11#normal",
+        "slot": "normal",
+        "uptime": 18.75,
+        "ttfbMs": 353.44,
+        "latency": 38.05,
+        "score": 54.8,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-12#normal",
+        "slot": "normal",
+        "uptime": 31.25,
+        "ttfbMs": 315.78,
+        "latency": 7.26,
+        "score": 60.95,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-13#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 510.72,
+        "latency": 10.95,
+        "score": 64.2,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-14#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 327.68,
+        "latency": 12.78,
+        "score": 64.2,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-15#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 517.87,
+        "latency": 19.5,
+        "score": 63.95,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-15#peak",
+        "slot": "peak",
+        "uptime": 37.5,
+        "ttfbMs": 2486.48,
+        "latency": 13.43,
+        "score": 64.2,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-16#normal",
+        "slot": "normal",
+        "uptime": 25.0,
+        "ttfbMs": 460.65,
+        "latency": 52.17,
+        "score": 57.1,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-17#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 1168.94,
+        "latency": 64.91,
+        "score": 62.85,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-17#peak",
+        "slot": "peak",
+        "uptime": 31.25,
+        "ttfbMs": 370.19,
+        "latency": 46.26,
+        "score": 60.25,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-18#normal",
+        "slot": "normal",
+        "uptime": 31.25,
+        "ttfbMs": 447.64,
+        "latency": 15.83,
+        "score": 60.95,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-18#peak",
+        "slot": "peak",
+        "uptime": 31.25,
+        "ttfbMs": 504.26,
+        "latency": 29.63,
+        "score": 60.7,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-19#normal",
+        "slot": "normal",
+        "uptime": 31.25,
+        "ttfbMs": 610.06,
+        "latency": 26.69,
+        "score": 60.7,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-19#peak",
+        "slot": "peak",
+        "uptime": 31.25,
+        "ttfbMs": 447.61,
+        "latency": 67.22,
+        "score": 59.6,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-20#normal",
+        "slot": "normal",
+        "uptime": 31.25,
+        "ttfbMs": 390.64,
+        "latency": 65.19,
+        "score": 59.6,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-20#peak",
+        "slot": "peak",
+        "uptime": 18.75,
+        "ttfbMs": 375.15,
+        "latency": 41.89,
+        "score": 54.8,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-21#normal",
+        "slot": "normal",
+        "uptime": 18.75,
+        "ttfbMs": 662.79,
+        "latency": 99.03,
+        "score": 52.65,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-21#peak",
+        "slot": "peak",
+        "uptime": 31.25,
+        "ttfbMs": 411.81,
+        "latency": 10.32,
+        "score": 60.95,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-22#normal",
+        "slot": "normal",
+        "uptime": 31.25,
+        "ttfbMs": 372.45,
+        "latency": 41.1,
+        "score": 60.7,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-22#peak",
+        "slot": "peak",
+        "uptime": 43.75,
+        "ttfbMs": 379.97,
+        "latency": 60.49,
+        "score": 66.7,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-23#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 438.07,
+        "latency": 27.45,
+        "score": 64.55,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-23#peak",
+        "slot": "peak",
+        "uptime": 37.5,
+        "ttfbMs": 364.17,
+        "latency": 143.5,
+        "score": 60.2,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-24#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 1338.62,
+        "latency": 175.84,
+        "score": 58.9,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-24#peak",
+        "slot": "peak",
+        "uptime": 43.75,
+        "ttfbMs": 392.97,
+        "latency": 147.79,
+        "score": 63.2,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-25#normal",
+        "slot": "normal",
+        "uptime": 43.75,
+        "ttfbMs": 381.56,
+        "latency": 176.81,
+        "score": 62.15,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-25#peak",
+        "slot": "peak",
+        "uptime": 43.75,
+        "ttfbMs": 355.5,
+        "latency": 72.83,
+        "score": 66.25,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-26#normal",
+        "slot": "normal",
+        "uptime": 43.75,
+        "ttfbMs": 484.42,
+        "latency": 31.57,
+        "score": 67.55,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-26#peak",
+        "slot": "peak",
+        "uptime": 37.5,
+        "ttfbMs": 464.82,
+        "latency": 45.75,
+        "score": 64.1,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-27#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 1703.09,
+        "latency": 464.1,
+        "score": 49.1,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-27#peak",
+        "slot": "peak",
+        "uptime": 25.0,
+        "ttfbMs": 348.81,
+        "latency": 72.96,
+        "score": 57.05,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-28#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 356.52,
+        "latency": 81.27,
+        "score": 62.8,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-28#peak",
+        "slot": "peak",
+        "uptime": 31.25,
+        "ttfbMs": 352.58,
+        "latency": 96.13,
+        "score": 58.9,
+        "health": "down"
+      },
+      {
+        "key": "2026-12-29#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 401.36,
+        "latency": 81.47,
+        "score": 62.8,
+        "health": "down"
+      }
+    ],
+    "summary": "自动化探测连续 0 次异常（可用率 37.5%），已触发风险观察。",
+    "website": "https://github.com/mahdibland/V2RayAggregator",
+    "probeMeta": {
+      "mode": "tcp_passive",
+      "dataTier": "sub_probed",
+      "checkedAt": "2026-12-28T23:04:51.287703+00:00",
+      "slot": "normal",
+      "healthStatus": "down",
+      "httpStatus": 200,
+      "ttfbMs": 401.36,
+      "dnsOk": true,
+      "tlsOk": true,
+      "tlsDaysLeft": 87,
+      "panelType": "",
+      "consecutiveFailures": 0,
+      "externalRisk": "",
+      "probeRisk": "",
+      "protocols": [
+        "ss",
+        "trojan",
+        "vmess"
+      ]
+    }
+  },
+  {
     "slug": "barry-v2ray-oss",
     "name": "Barry-V2ray 开源样本",
     "formerNames": [],
@@ -7,15 +774,15 @@
     "status": "risk",
     "dataTier": "sub_probed",
     "officialUrl": "",
-    "nodes": 293,
+    "nodes": 290,
     "priceMonthly": 0.0,
     "observedDays": 36,
-    "historyPoints": 56,
-    "score": 62.65,
+    "historyPoints": 57,
+    "score": 59.85,
     "scores": {
       "S": 55,
-      "P": 57,
-      "N": 39,
+      "P": 53,
+      "N": 30,
       "C": 98,
       "R": 94
     },
@@ -90,7 +857,7 @@
         68.55,
         60.5,
         64.4,
-        62.65
+        59.85
       ],
       "uptime": [
         56.25,
@@ -154,7 +921,7 @@
         127.2,
         86.1,
         104.5,
-        94.6
+        81.6
       ],
       "latency": [
         151.7,
@@ -186,7 +953,7 @@
         119.56,
         111.94,
         91.46,
-        61.39
+        138.48
       ],
       "loss": [
         43.75,
@@ -725,6 +1492,15 @@
         "latency": 61.39,
         "score": 62.65,
         "health": "down"
+      },
+      {
+        "key": "2026-12-29#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 378.23,
+        "latency": 138.48,
+        "score": 59.85,
+        "health": "down"
       }
     ],
     "summary": "自动化探测连续 0 次异常（可用率 37.5%），已触发风险观察。",
@@ -732,14 +1508,14 @@
     "probeMeta": {
       "mode": "tcp_passive",
       "dataTier": "sub_probed",
-      "checkedAt": "2026-12-28T14:55:27.024123+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-28T23:04:51.287703+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": 200,
-      "ttfbMs": 290.62,
+      "ttfbMs": 378.23,
       "dnsOk": true,
       "tlsOk": true,
-      "tlsDaysLeft": 89,
+      "tlsDaysLeft": 87,
       "panelType": "",
       "consecutiveFailures": 0,
       "externalRisk": "",
@@ -748,1504 +1524,8 @@
         "hysteria2",
         "ss",
         "vless",
-        "vmess",
-        "wireguard"
-      ]
-    }
-  },
-  {
-    "slug": "v2ray-aggregator-oss",
-    "name": "V2RayAggregator 开源样本",
-    "formerNames": [],
-    "color": "#0f766e",
-    "status": "risk",
-    "dataTier": "sub_probed",
-    "officialUrl": "",
-    "nodes": 1503,
-    "priceMonthly": 0.0,
-    "observedDays": 36,
-    "historyPoints": 56,
-    "score": 58.9,
-    "scores": {
-      "S": 50,
-      "P": 52,
-      "N": 34,
-      "C": 98,
-      "R": 94
-    },
-    "trial": true,
-    "refund": false,
-    "founded": "2022-08",
-    "tags": [
-      "开源样本",
-      "公开研究",
-      "URI 聚合"
-    ],
-    "regions": [
-      "美国",
-      "英国",
-      "德国",
-      "台湾",
-      "日本",
-      "香港",
-      "新加坡",
-      "韩国"
-    ],
-    "routes": [
-      "中转",
-      "BGP"
-    ],
-    "clients": [
-      "v2rayN",
-      "Shadowrocket",
-      "Sing-box",
-      "Karing"
-    ],
-    "streaming": [],
-    "payments": [
-      "开源免费"
-    ],
-    "importMethods": [
-      "URI 列表",
-      "Base64 订阅"
-    ],
-    "plans": [
-      {
-        "name": "公开开源测试集",
-        "traffic": "不限（社区共享）",
-        "price": 0,
-        "cycle": "公开研究",
-        "devices": "测试用途"
-      }
-    ],
-    "telegram": {},
-    "history": {
-      "score": [
-        54.75,
-        58.25,
-        60.9,
-        63.5,
-        60.7,
-        63.95,
-        63.95,
-        54.8,
-        53.1,
-        47.7,
-        57.3,
-        50.95,
-        60.95,
-        57.75,
-        63.95,
-        63.95,
-        64.2,
-        62.85,
-        60.95,
-        60.7,
-        59.6,
-        52.65,
-        60.7,
-        64.55,
-        58.9,
-        62.15,
-        67.55,
-        49.1,
-        62.8,
-        58.9
-      ],
-      "uptime": [
-        25.0,
-        25.0,
-        37.5,
-        37.5,
-        31.25,
-        37.5,
-        37.5,
-        18.75,
-        18.75,
-        6.25,
-        25.0,
-        18.75,
-        31.25,
-        25.0,
-        37.5,
-        37.5,
-        37.5,
-        37.5,
-        31.25,
-        31.25,
-        31.25,
-        18.75,
-        31.25,
-        37.5,
-        37.5,
-        43.75,
-        43.75,
-        37.5,
-        37.5,
-        31.25
-      ],
-      "speed": [
-        56.8,
-        65.0,
-        86.5,
-        97.2,
-        81.2,
-        97.5,
-        97.5,
-        48.8,
-        44.9,
-        15.7,
-        64.4,
-        40.3,
-        81.2,
-        65.0,
-        97.5,
-        97.5,
-        97.5,
-        94.0,
-        81.2,
-        81.2,
-        78.3,
-        44.1,
-        81.2,
-        97.5,
-        75.3,
-        87.7,
-        113.8,
-        26.7,
-        91.3,
-        74.0
-      ],
-      "latency": [
-        117.76,
-        7.74,
-        109.59,
-        46.42,
-        40.21,
-        33.33,
-        25.46,
-        39.94,
-        90.26,
-        63.51,
-        49.69,
-        144.13,
-        6.99,
-        38.04,
-        21.3,
-        19.5,
-        13.43,
-        64.91,
-        15.83,
-        26.69,
-        65.19,
-        99.03,
-        41.1,
-        27.45,
-        175.84,
-        176.81,
-        31.57,
-        464.1,
-        81.27,
-        96.13
-      ],
-      "loss": [
-        75.0,
-        75.0,
-        62.5,
-        62.5,
-        68.75,
-        62.5,
-        62.5,
-        81.25,
-        81.25,
-        93.75,
-        75.0,
-        81.25,
-        68.75,
-        75.0,
-        62.5,
-        62.5,
-        62.5,
-        62.5,
-        68.75,
-        68.75,
-        68.75,
-        81.25,
-        68.75,
-        62.5,
-        62.5,
-        56.25,
-        56.25,
-        62.5,
-        62.5,
-        68.75
-      ]
-    },
-    "slotHistory": [
-      {
-        "key": "2026-11-25#normal",
-        "slot": "normal",
-        "uptime": 31.25,
-        "ttfbMs": 370.08,
-        "latency": 89.85,
-        "score": 58.75,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-26#normal",
-        "slot": "normal",
-        "uptime": 18.75,
-        "ttfbMs": 380.96,
-        "latency": 42.26,
-        "score": 54.8,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-26#peak",
-        "slot": "peak",
-        "uptime": 31.25,
-        "ttfbMs": 429.17,
-        "latency": 80.27,
-        "score": 58.95,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-27#normal",
-        "slot": "normal",
-        "uptime": 12.5,
-        "ttfbMs": 453.62,
-        "latency": 13.54,
-        "score": 52.05,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-27#peak",
-        "slot": "peak",
-        "uptime": 25.0,
-        "ttfbMs": 491.18,
-        "latency": 87.56,
-        "score": 55.8,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-28#normal",
-        "slot": "normal",
-        "uptime": 31.25,
-        "ttfbMs": 451.81,
-        "latency": 86.58,
-        "score": 58.75,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-28#peak",
-        "slot": "peak",
-        "uptime": 31.25,
-        "ttfbMs": 350.72,
-        "latency": 93.59,
-        "score": 58.55,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-29#normal",
-        "slot": "normal",
-        "uptime": 18.75,
-        "ttfbMs": 860.74,
-        "latency": 6.48,
-        "score": 55.3,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-29#peak",
-        "slot": "peak",
-        "uptime": 43.75,
-        "ttfbMs": 386.17,
-        "latency": 7.03,
-        "score": 67.45,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-30#normal",
-        "slot": "normal",
-        "uptime": 25.0,
-        "ttfbMs": 423.45,
-        "latency": 117.76,
-        "score": 54.75,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-01#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 453.12,
-        "latency": 109.59,
-        "score": 60.9,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-02#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 400.21,
-        "latency": 108.27,
-        "score": 60.9,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-02#peak",
-        "slot": "peak",
-        "uptime": 37.5,
-        "ttfbMs": 890.34,
-        "latency": 46.42,
-        "score": 63.5,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-03#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 346.76,
-        "latency": 67.34,
-        "score": 62.85,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-03#peak",
-        "slot": "peak",
-        "uptime": 31.25,
-        "ttfbMs": 525.49,
-        "latency": 40.21,
-        "score": 60.7,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-04#normal",
-        "slot": "normal",
-        "uptime": 25.0,
-        "ttfbMs": 449.64,
-        "latency": 65.84,
-        "score": 56.9,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-05#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 376.49,
-        "latency": 33.33,
-        "score": 63.95,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-05#peak",
-        "slot": "peak",
-        "uptime": 37.5,
-        "ttfbMs": 363.54,
-        "latency": 12.41,
-        "score": 64.2,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-06#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 351.46,
-        "latency": 25.46,
-        "score": 63.95,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-06#peak",
-        "slot": "peak",
-        "uptime": 31.25,
-        "ttfbMs": 402.57,
-        "latency": 28.95,
-        "score": 60.7,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-07#normal",
-        "slot": "normal",
-        "uptime": 18.75,
-        "ttfbMs": 450.8,
-        "latency": 39.94,
-        "score": 54.8,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-07#peak",
-        "slot": "peak",
-        "uptime": 12.5,
-        "ttfbMs": 459.72,
-        "latency": 561.5,
-        "score": 40.6,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-08#normal",
-        "slot": "normal",
-        "uptime": 6.25,
-        "ttfbMs": 456.18,
-        "latency": 60.44,
-        "score": 47.7,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-09#normal",
-        "slot": "normal",
-        "uptime": 6.25,
-        "ttfbMs": 507.0,
-        "latency": 63.51,
-        "score": 47.7,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-10#normal",
-        "slot": "normal",
-        "uptime": 18.75,
-        "ttfbMs": 364.95,
-        "latency": 100.75,
-        "score": 52.45,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-11#normal",
-        "slot": "normal",
-        "uptime": 18.75,
-        "ttfbMs": 353.44,
-        "latency": 38.05,
-        "score": 54.8,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-12#normal",
-        "slot": "normal",
-        "uptime": 31.25,
-        "ttfbMs": 315.78,
-        "latency": 7.26,
-        "score": 60.95,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-13#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 510.72,
-        "latency": 10.95,
-        "score": 64.2,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-14#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 327.68,
-        "latency": 12.78,
-        "score": 64.2,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-15#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 517.87,
-        "latency": 19.5,
-        "score": 63.95,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-15#peak",
-        "slot": "peak",
-        "uptime": 37.5,
-        "ttfbMs": 2486.48,
-        "latency": 13.43,
-        "score": 64.2,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-16#normal",
-        "slot": "normal",
-        "uptime": 25.0,
-        "ttfbMs": 460.65,
-        "latency": 52.17,
-        "score": 57.1,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-17#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 1168.94,
-        "latency": 64.91,
-        "score": 62.85,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-17#peak",
-        "slot": "peak",
-        "uptime": 31.25,
-        "ttfbMs": 370.19,
-        "latency": 46.26,
-        "score": 60.25,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-18#normal",
-        "slot": "normal",
-        "uptime": 31.25,
-        "ttfbMs": 447.64,
-        "latency": 15.83,
-        "score": 60.95,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-18#peak",
-        "slot": "peak",
-        "uptime": 31.25,
-        "ttfbMs": 504.26,
-        "latency": 29.63,
-        "score": 60.7,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-19#normal",
-        "slot": "normal",
-        "uptime": 31.25,
-        "ttfbMs": 610.06,
-        "latency": 26.69,
-        "score": 60.7,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-19#peak",
-        "slot": "peak",
-        "uptime": 31.25,
-        "ttfbMs": 447.61,
-        "latency": 67.22,
-        "score": 59.6,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-20#normal",
-        "slot": "normal",
-        "uptime": 31.25,
-        "ttfbMs": 390.64,
-        "latency": 65.19,
-        "score": 59.6,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-20#peak",
-        "slot": "peak",
-        "uptime": 18.75,
-        "ttfbMs": 375.15,
-        "latency": 41.89,
-        "score": 54.8,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-21#normal",
-        "slot": "normal",
-        "uptime": 18.75,
-        "ttfbMs": 662.79,
-        "latency": 99.03,
-        "score": 52.65,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-21#peak",
-        "slot": "peak",
-        "uptime": 31.25,
-        "ttfbMs": 411.81,
-        "latency": 10.32,
-        "score": 60.95,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-22#normal",
-        "slot": "normal",
-        "uptime": 31.25,
-        "ttfbMs": 372.45,
-        "latency": 41.1,
-        "score": 60.7,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-22#peak",
-        "slot": "peak",
-        "uptime": 43.75,
-        "ttfbMs": 379.97,
-        "latency": 60.49,
-        "score": 66.7,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-23#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 438.07,
-        "latency": 27.45,
-        "score": 64.55,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-23#peak",
-        "slot": "peak",
-        "uptime": 37.5,
-        "ttfbMs": 364.17,
-        "latency": 143.5,
-        "score": 60.2,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-24#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 1338.62,
-        "latency": 175.84,
-        "score": 58.9,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-24#peak",
-        "slot": "peak",
-        "uptime": 43.75,
-        "ttfbMs": 392.97,
-        "latency": 147.79,
-        "score": 63.2,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-25#normal",
-        "slot": "normal",
-        "uptime": 43.75,
-        "ttfbMs": 381.56,
-        "latency": 176.81,
-        "score": 62.15,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-25#peak",
-        "slot": "peak",
-        "uptime": 43.75,
-        "ttfbMs": 355.5,
-        "latency": 72.83,
-        "score": 66.25,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-26#normal",
-        "slot": "normal",
-        "uptime": 43.75,
-        "ttfbMs": 484.42,
-        "latency": 31.57,
-        "score": 67.55,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-26#peak",
-        "slot": "peak",
-        "uptime": 37.5,
-        "ttfbMs": 464.82,
-        "latency": 45.75,
-        "score": 64.1,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-27#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 1703.09,
-        "latency": 464.1,
-        "score": 49.1,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-27#peak",
-        "slot": "peak",
-        "uptime": 25.0,
-        "ttfbMs": 348.81,
-        "latency": 72.96,
-        "score": 57.05,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-28#normal",
-        "slot": "normal",
-        "uptime": 37.5,
-        "ttfbMs": 356.52,
-        "latency": 81.27,
-        "score": 62.8,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-28#peak",
-        "slot": "peak",
-        "uptime": 31.25,
-        "ttfbMs": 352.58,
-        "latency": 96.13,
-        "score": 58.9,
-        "health": "down"
-      }
-    ],
-    "summary": "自动化探测连续 0 次异常（可用率 31.2%），已触发风险观察。",
-    "website": "https://github.com/mahdibland/V2RayAggregator",
-    "probeMeta": {
-      "mode": "tcp_passive",
-      "dataTier": "sub_probed",
-      "checkedAt": "2026-12-28T14:55:27.024123+00:00",
-      "slot": "peak",
-      "healthStatus": "down",
-      "httpStatus": 200,
-      "ttfbMs": 352.58,
-      "dnsOk": true,
-      "tlsOk": true,
-      "tlsDaysLeft": 89,
-      "panelType": "",
-      "consecutiveFailures": 0,
-      "externalRisk": "",
-      "probeRisk": "",
-      "protocols": [
-        "ss",
-        "trojan",
         "vmess"
       ]
-    }
-  },
-  {
-    "slug": "ap-1beab829",
-    "name": "寰宇云",
-    "formerNames": [
-      "寰宇云 (Huanyuyun)"
-    ],
-    "color": "#0d9488",
-    "status": "watch",
-    "dataTier": "web_monitored",
-    "officialUrl": "https://hyy.52kok.cn/",
-    "nodes": 0,
-    "priceMonthly": 15.0,
-    "observedDays": 36,
-    "historyPoints": 55,
-    "score": 57.25,
-    "scores": {
-      "S": 58,
-      "P": 57,
-      "N": 32,
-      "C": 88,
-      "R": 60
-    },
-    "trial": false,
-    "refund": false,
-    "founded": "",
-    "tags": [
-      "运营变更",
-      "总榜收录",
-      "短周期测试",
-      "目录收录"
-    ],
-    "regions": [
-      "香港",
-      "日本",
-      "新加坡"
-    ],
-    "routes": [
-      "BGP"
-    ],
-    "clients": [
-      "Clash Verge",
-      "v2rayN"
-    ],
-    "streaming": [],
-    "payments": [
-      "公开研究"
-    ],
-    "importMethods": [
-      "一键订阅"
-    ],
-    "plans": [],
-    "telegram": {},
-    "history": {
-      "score": [
-        74.65,
-        37.05,
-        72.0,
-        71.8,
-        69.15,
-        37.05,
-        37.05,
-        37.05,
-        71.35,
-        75.3,
-        57.25,
-        72.45,
-        72.25,
-        72.0,
-        74.0,
-        57.25,
-        68.7,
-        57.25,
-        74.65,
-        65.0,
-        62.2,
-        71.8,
-        63.6,
-        71.1,
-        73.95,
-        70.2,
-        73.05,
-        57.25,
-        73.05,
-        57.25
-      ],
-      "uptime": [
-        99.0,
-        15.0,
-        99.0,
-        99.0,
-        99.0,
-        15.0,
-        15.0,
-        15.0,
-        99.0,
-        99.0,
-        75.0,
-        99.0,
-        99.0,
-        99.0,
-        99.0,
-        75.0,
-        99.0,
-        75.0,
-        99.0,
-        99.0,
-        99.0,
-        99.0,
-        99.0,
-        99.0,
-        99.0,
-        99.0,
-        99.0,
-        75.0,
-        99.0,
-        75.0
-      ],
-      "speed": [
-        101.0,
-        23.1,
-        77.7,
-        74.5,
-        47.9,
-        23.1,
-        23.1,
-        23.1,
-        71.1,
-        107.7,
-        115.5,
-        79.4,
-        78.3,
-        77.7,
-        94.7,
-        115.5,
-        45.4,
-        115.5,
-        103.2,
-        11.9,
-        11.9,
-        73.1,
-        11.9,
-        48.9,
-        89.6,
-        51.2,
-        80.8,
-        115.5,
-        80.5,
-        115.5
-      ],
-      "latency": [
-        395.53,
-        280.0,
-        447.92,
-        455.0,
-        514.67,
-        280.0,
-        280.0,
-        280.0,
-        462.68,
-        380.44,
-        280.0,
-        443.95,
-        446.38,
-        447.91,
-        409.76,
-        280.0,
-        520.34,
-        280.0,
-        390.54,
-        646.16,
-        831.38,
-        458.03,
-        708.47,
-        512.49,
-        421.19,
-        507.21,
-        440.8,
-        280.0,
-        441.42,
-        280.0
-      ],
-      "loss": [
-        0.5,
-        35.0,
-        0.5,
-        0.5,
-        0.5,
-        35.0,
-        35.0,
-        35.0,
-        0.5,
-        0.5,
-        35.0,
-        0.5,
-        0.5,
-        0.5,
-        0.5,
-        35.0,
-        0.5,
-        35.0,
-        0.5,
-        0.5,
-        0.5,
-        0.5,
-        0.5,
-        0.5,
-        0.5,
-        0.5,
-        0.5,
-        35.0,
-        0.5,
-        35.0
-      ]
-    },
-    "slotHistory": [
-      {
-        "key": "2026-11-25#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 458.97,
-        "latency": 458.97,
-        "score": 71.8,
-        "health": "ok"
-      },
-      {
-        "key": "2026-11-26#normal",
-        "slot": "normal",
-        "uptime": 15.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 37.05,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-26#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 421.91,
-        "latency": 421.91,
-        "score": 73.35,
-        "health": "ok"
-      },
-      {
-        "key": "2026-11-27#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 405.49,
-        "latency": 405.49,
-        "score": 74.0,
-        "health": "ok"
-      },
-      {
-        "key": "2026-11-27#peak",
-        "slot": "peak",
-        "uptime": 15.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 37.05,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-28#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 442.28,
-        "latency": 442.28,
-        "score": 72.45,
-        "health": "ok"
-      },
-      {
-        "key": "2026-11-28#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 496.35,
-        "latency": 496.35,
-        "score": 69.8,
-        "health": "ok"
-      },
-      {
-        "key": "2026-11-29#normal",
-        "slot": "normal",
-        "uptime": 15.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 37.05,
-        "health": "down"
-      },
-      {
-        "key": "2026-11-29#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 408.43,
-        "latency": 408.43,
-        "score": 74.0,
-        "health": "ok"
-      },
-      {
-        "key": "2026-11-30#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 395.53,
-        "latency": 395.53,
-        "score": 74.65,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-01#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 447.92,
-        "latency": 447.92,
-        "score": 72.0,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-02#normal",
-        "slot": "normal",
-        "uptime": 15.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 37.05,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-02#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 455.0,
-        "latency": 455.0,
-        "score": 71.8,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-03#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 444.54,
-        "latency": 444.54,
-        "score": 72.45,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-03#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 514.67,
-        "latency": 514.67,
-        "score": 69.15,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-04#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 460.33,
-        "latency": 460.33,
-        "score": 71.55,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-05#normal",
-        "slot": "normal",
-        "uptime": 15.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 37.05,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-05#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 425.34,
-        "latency": 425.34,
-        "score": 73.1,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-06#normal",
-        "slot": "normal",
-        "uptime": 15.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 37.05,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-06#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 566.71,
-        "latency": 566.71,
-        "score": 67.0,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-07#normal",
-        "slot": "normal",
-        "uptime": 15.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 37.05,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-07#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 504.36,
-        "latency": 504.36,
-        "score": 69.6,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-08#normal",
-        "slot": "normal",
-        "uptime": 15.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 37.05,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-09#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 380.44,
-        "latency": 380.44,
-        "score": 75.3,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-10#normal",
-        "slot": "normal",
-        "uptime": 58.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 50.75,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-11#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 476.09,
-        "latency": 476.09,
-        "score": 70.9,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-12#normal",
-        "slot": "normal",
-        "uptime": 75.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 57.25,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-13#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 530.47,
-        "latency": 530.47,
-        "score": 68.5,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-14#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 442.81,
-        "latency": 442.81,
-        "score": 72.45,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-15#normal",
-        "slot": "normal",
-        "uptime": 75.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 57.25,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-15#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 520.34,
-        "latency": 520.34,
-        "score": 68.7,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-16#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 524.69,
-        "latency": 524.69,
-        "score": 68.7,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-17#normal",
-        "slot": "normal",
-        "uptime": 75.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 57.25,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-17#peak",
-        "slot": "peak",
-        "uptime": 58.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 50.75,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-18#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 390.54,
-        "latency": 390.54,
-        "score": 74.65,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-18#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 428.3,
-        "latency": 428.3,
-        "score": 73.1,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-19#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 646.16,
-        "latency": 646.16,
-        "score": 65.0,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-19#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 391.3,
-        "latency": 391.3,
-        "score": 74.65,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-20#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 831.38,
-        "latency": 831.38,
-        "score": 62.2,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-20#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 553.1,
-        "latency": 553.1,
-        "score": 67.4,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-21#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 458.03,
-        "latency": 458.03,
-        "score": 71.8,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-21#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 379.9,
-        "latency": 379.9,
-        "score": 75.3,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-22#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 708.47,
-        "latency": 708.47,
-        "score": 63.6,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-22#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 475.59,
-        "latency": 475.59,
-        "score": 72.85,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-23#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 512.49,
-        "latency": 512.49,
-        "score": 71.1,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-24#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 421.19,
-        "latency": 421.19,
-        "score": 73.95,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-24#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 856.47,
-        "latency": 856.47,
-        "score": 62.8,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-25#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 507.21,
-        "latency": 507.21,
-        "score": 70.2,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-25#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 427.28,
-        "latency": 427.28,
-        "score": 73.7,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-26#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 440.8,
-        "latency": 440.8,
-        "score": 73.05,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-26#peak",
-        "slot": "peak",
-        "uptime": 99.0,
-        "ttfbMs": 446.32,
-        "latency": 446.32,
-        "score": 72.85,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-27#normal",
-        "slot": "normal",
-        "uptime": 75.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 57.25,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-27#peak",
-        "slot": "peak",
-        "uptime": 58.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 50.75,
-        "health": "down"
-      },
-      {
-        "key": "2026-12-28#normal",
-        "slot": "normal",
-        "uptime": 99.0,
-        "ttfbMs": 441.42,
-        "latency": 441.42,
-        "score": 73.05,
-        "health": "ok"
-      },
-      {
-        "key": "2026-12-28#peak",
-        "slot": "peak",
-        "uptime": 75.0,
-        "ttfbMs": null,
-        "latency": 280.0,
-        "score": 57.25,
-        "health": "down"
-      }
-    ],
-    "summary": "近期连通性存在波动（探测可用率 75.0%、中位延迟 280ms），持续观测中。",
-    "website": "https://hyy.52kok.cn/",
-    "probeMeta": {
-      "mode": "web_health",
-      "dataTier": "web_monitored",
-      "checkedAt": "2026-12-28T14:55:27.024123+00:00",
-      "slot": "peak",
-      "healthStatus": "down",
-      "httpStatus": null,
-      "ttfbMs": null,
-      "dnsOk": true,
-      "tlsOk": false,
-      "tlsDaysLeft": null,
-      "panelType": "",
-      "consecutiveFailures": 1,
-      "externalRisk": "",
-      "probeRisk": "",
-      "protocols": []
-    },
-    "ratingMeta": {
-      "stars": 2.0,
-      "status": "运营待核",
-      "confidence": "中",
-      "reason": "更换运营方后旧口碑不能直接沿用"
     }
   },
   {
@@ -2696,8 +1976,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-28T14:55:27.024123+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-28T23:04:51.287703+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -2705,9 +1985,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 6,
       "externalRisk": "公开目录记录已下架/停止收录（2026-12-08）。",
-      "probeRisk": "连续 5 次探测异常",
+      "probeRisk": "连续 6 次探测异常",
       "protocols": []
     },
     "ratingMeta": {
@@ -3284,8 +2564,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-28T14:55:27.024123+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-28T23:04:51.287703+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -3293,9 +2573,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 75,
+      "consecutiveFailures": 76,
       "externalRisk": "公开目录记录已下架/停止收录（2026-11-18）。",
-      "probeRisk": "连续 75 次探测异常",
+      "probeRisk": "连续 76 次探测异常",
       "protocols": []
     }
   },
@@ -3856,8 +3136,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-28T14:55:27.024123+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-28T23:04:51.287703+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -3865,9 +3145,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 75,
+      "consecutiveFailures": 76,
       "externalRisk": "公开目录记录已下架/停止收录（2026-05-06）。",
-      "probeRisk": "连续 75 次探测异常",
+      "probeRisk": "连续 76 次探测异常",
       "protocols": []
     }
   }

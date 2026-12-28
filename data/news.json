@@ -1,5 +1,14 @@
 [
   {
+    "id": "n-8339abb677",
+    "category": "内核动态",
+    "title": "sing-box 1.14.12",
+    "summary": "📝 Release Notes Fixes and improvements",
+    "date": "2026/12/28",
+    "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.12",
+    "content": "📝 Release Notes\nFixes and improvements\n\n官方发布页：https://github.com/SagerNet/sing-box/releases/tag/v1.14.12"
+  },
+  {
     "id": "n-cd605ce9ba",
     "category": "内核动态",
     "title": "Mihomo v1.19.36",
@@ -61,15 +70,6 @@
     "date": "2026/12/12",
     "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35",
     "content": "What's Changed\n0241521\nfeat: allow disable redir-host mapping in fake-ip mode (\n#3496\n) by\n@i40e\n7221485\nfeat: allow configuring XHTTP HTTP/2 stream receive window (\n#3331\n) by @塵\nc7af25c\nfeat: add WebSocket support to GOST relay (\n#3507\n) by\n@ztywyj\nd569d9e\nfeat: support optional userkey for Snell v6 outbound (\n#3460\n) by\n@CatMsg\nBUG & Fix\n0976eb6\nfix: PROCESS-NAME/PROCESS-PATH rules miss when any process exits during the /proc search on Linux by\n@SoulOriginal\n100ff73\nfix: correct msftncsi hostname typo in default fake-ip-filter (\n#3481\n) by\n@livy\nYao\n12b81d4\nfix: use correct format verb for subscription-userinfo parse errors (\n#3455\n) by\n@AaronChen0\n184857c\nfix: ss none packet write by\n@wwqgtxx\n2be2f08\nfix: skip expired entries when picking reusable connections for xhttp (\n#3479\n) by\n@esko\nMobius\n4b229ff\nfix: converter keep IPv6 Hysteria2 links with port hopping (\n#3610\n) by\n@AresWei\n4ffa6ee\nfix: validate websocket upgrade and Hijacker before writing 101 (\n#3538\n) by\n@iaroslav\n53f61d4\nfix: avoid xhttp init panic when the system clock is wrong (\n#3521\n) by @Bukely_\n5807ee0\nfix: forget in-flight dns lookups on ResetConnection (\n#3533\n) by\n@abhijeet\nChugh\n7e73a94\nfix: ShadowTLS v2…\n\n官方发布页：https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35"
-  },
-  {
-    "id": "n-cf71d1f402",
-    "category": "内核动态",
-    "title": "sing-box 1.14.9",
-    "summary": "📝 Release Notes iOS/tvOS: Reject tun.loopback_address in App Store builds Fixes and improvements",
-    "date": "2026/12/11",
-    "url": "https://github.com/SagerNet/sing-box/releases/tag/v1.14.9",
-    "content": "📝 Release Notes\niOS/tvOS: Reject\ntun.loopback_address\nin App Store builds\nFixes and improvements\n\n官方发布页：https://github.com/SagerNet/sing-box/releases/tag/v1.14.9"
   },
   {
     "id": "n-eab5163abc",
