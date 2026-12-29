@@ -4,18 +4,18 @@
     "name": "Barry-V2ray 开源样本",
     "formerNames": [],
     "color": "#0369a1",
-    "status": "watch",
+    "status": "risk",
     "dataTier": "sub_probed",
     "officialUrl": "",
-    "nodes": 264,
+    "nodes": 263,
     "priceMonthly": 0.0,
     "observedDays": 37,
-    "historyPoints": 58,
-    "score": 70.05,
+    "historyPoints": 59,
+    "score": 64.4,
     "scores": {
-      "S": 68,
-      "P": 63,
-      "N": 49,
+      "S": 60,
+      "P": 58,
+      "N": 39,
       "C": 98,
       "R": 94
     },
@@ -89,7 +89,7 @@
         60.5,
         64.4,
         59.85,
-        70.05
+        64.4
       ],
       "uptime": [
         37.5,
@@ -121,7 +121,7 @@
         37.5,
         43.75,
         37.5,
-        56.25
+        43.75
       ],
       "speed": [
         85.2,
@@ -153,7 +153,7 @@
         86.1,
         104.5,
         81.6,
-        133.7
+        104.9
       ],
       "latency": [
         117.48,
@@ -185,7 +185,7 @@
         111.94,
         91.46,
         138.48,
-        94.19
+        89.38
       ],
       "loss": [
         62.5,
@@ -217,7 +217,7 @@
         62.5,
         56.25,
         62.5,
-        43.75
+        56.25
       ]
     },
     "slotHistory": [
@@ -742,18 +742,27 @@
         "latency": 94.19,
         "score": 70.05,
         "health": "ok"
+      },
+      {
+        "key": "2026-12-30#normal",
+        "slot": "normal",
+        "uptime": 43.75,
+        "ttfbMs": 344.48,
+        "latency": 89.38,
+        "score": 64.4,
+        "health": "down"
       }
     ],
-    "summary": "近期连通性存在波动（探测可用率 56.2%、中位延迟 94ms），持续观测中。",
+    "summary": "自动化探测连续 0 次异常（可用率 43.8%），已触发风险观察。",
     "website": "https://github.com/barry-far/V2ray-Config",
     "probeMeta": {
       "mode": "tcp_passive",
       "dataTier": "sub_probed",
-      "checkedAt": "2026-12-29T14:03:24.280424+00:00",
-      "slot": "peak",
-      "healthStatus": "ok",
+      "checkedAt": "2026-12-29T20:31:39.905746+00:00",
+      "slot": "normal",
+      "healthStatus": "down",
       "httpStatus": 200,
-      "ttfbMs": 342.96,
+      "ttfbMs": 344.48,
       "dnsOk": true,
       "tlsOk": true,
       "tlsDaysLeft": 88,
@@ -765,8 +774,7 @@
         "hysteria2",
         "ss",
         "vless",
-        "vmess",
-        "wireguard"
+        "vmess"
       ]
     }
   },
@@ -778,15 +786,15 @@
     "status": "risk",
     "dataTier": "sub_probed",
     "officialUrl": "",
-    "nodes": 3701,
+    "nodes": 3698,
     "priceMonthly": 0.0,
     "observedDays": 37,
-    "historyPoints": 58,
-    "score": 64.8,
+    "historyPoints": 59,
+    "score": 59.35,
     "scores": {
       "S": 55,
-      "P": 60,
-      "N": 46,
+      "P": 51,
+      "N": 30,
       "C": 98,
       "R": 94
     },
@@ -800,12 +808,12 @@
     ],
     "regions": [
       "美国",
-      "日本",
-      "台湾",
       "英国",
       "德国",
-      "新加坡",
+      "台湾",
+      "日本",
       "香港",
+      "新加坡",
       "韩国"
     ],
     "routes": [
@@ -867,7 +875,7 @@
         49.1,
         62.8,
         62.8,
-        64.8
+        59.35
       ],
       "uptime": [
         25.0,
@@ -931,7 +939,7 @@
         26.7,
         91.3,
         91.3,
-        97.5
+        76.6
       ],
       "latency": [
         7.74,
@@ -963,7 +971,7 @@
         464.1,
         81.27,
         81.47,
-        17.28
+        168.09
       ],
       "loss": [
         75.0,
@@ -1520,6 +1528,15 @@
         "latency": 17.28,
         "score": 64.8,
         "health": "down"
+      },
+      {
+        "key": "2026-12-30#normal",
+        "slot": "normal",
+        "uptime": 37.5,
+        "ttfbMs": 322.78,
+        "latency": 168.09,
+        "score": 59.35,
+        "health": "down"
       }
     ],
     "summary": "自动化探测连续 0 次异常（可用率 37.5%），已触发风险观察。",
@@ -1527,11 +1544,11 @@
     "probeMeta": {
       "mode": "tcp_passive",
       "dataTier": "sub_probed",
-      "checkedAt": "2026-12-29T14:03:24.280424+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-29T20:31:39.905746+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": 200,
-      "ttfbMs": 380.92,
+      "ttfbMs": 322.78,
       "dnsOk": true,
       "tlsOk": true,
       "tlsDaysLeft": 88,
@@ -1559,14 +1576,14 @@
     "nodes": 0,
     "priceMonthly": 15.0,
     "observedDays": 37,
-    "historyPoints": 57,
-    "score": 57.25,
+    "historyPoints": 58,
+    "score": 50.75,
     "scores": {
-      "S": 58,
-      "P": 57,
+      "S": 46,
+      "P": 51,
       "N": 32,
       "C": 88,
-      "R": 60
+      "R": 46
     },
     "trial": false,
     "refund": false,
@@ -1629,7 +1646,7 @@
         57.25,
         73.05,
         71.05,
-        57.25
+        50.75
       ],
       "uptime": [
         15.0,
@@ -1661,7 +1678,7 @@
         75.0,
         99.0,
         99.0,
-        75.0
+        58.0
       ],
       "speed": [
         23.1,
@@ -1693,7 +1710,7 @@
         115.5,
         80.5,
         61.7,
-        115.5
+        89.3
       ],
       "latency": [
         280.0,
@@ -2273,15 +2290,24 @@
         "latency": 280.0,
         "score": 57.25,
         "health": "down"
+      },
+      {
+        "key": "2026-12-30#normal",
+        "slot": "normal",
+        "uptime": 58.0,
+        "ttfbMs": null,
+        "latency": 280.0,
+        "score": 50.75,
+        "health": "down"
       }
     ],
-    "summary": "近期连通性存在波动（探测可用率 75.0%、中位延迟 280ms），持续观测中。",
+    "summary": "近期连通性存在波动（探测可用率 58.0%、中位延迟 280ms），持续观测中。",
     "website": "https://hyy.52kok.cn/",
     "probeMeta": {
       "mode": "web_health",
       "dataTier": "web_monitored",
-      "checkedAt": "2026-12-29T14:03:24.280424+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-29T20:31:39.905746+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -2289,9 +2315,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "externalRisk": "",
-      "probeRisk": "",
+      "probeRisk": "连续 2 次探测异常",
       "protocols": []
     },
     "ratingMeta": {
@@ -2749,8 +2775,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-29T14:03:24.280424+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-29T20:31:39.905746+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -2758,9 +2784,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 8,
       "externalRisk": "公开目录记录已下架/停止收录（2026-12-08）。",
-      "probeRisk": "连续 7 次探测异常",
+      "probeRisk": "连续 8 次探测异常",
       "protocols": []
     },
     "ratingMeta": {
@@ -3337,8 +3363,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-29T14:03:24.280424+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-29T20:31:39.905746+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -3346,9 +3372,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 77,
+      "consecutiveFailures": 78,
       "externalRisk": "公开目录记录已下架/停止收录（2026-11-18）。",
-      "probeRisk": "连续 77 次探测异常",
+      "probeRisk": "连续 78 次探测异常",
       "protocols": []
     }
   },
@@ -3909,8 +3935,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-29T14:03:24.280424+00:00",
-      "slot": "peak",
+      "checkedAt": "2026-12-29T20:31:39.905746+00:00",
+      "slot": "normal",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -3918,9 +3944,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 77,
+      "consecutiveFailures": 78,
       "externalRisk": "公开目录记录已下架/停止收录（2026-05-06）。",
-      "probeRisk": "连续 77 次探测异常",
+      "probeRisk": "连续 78 次探测异常",
       "protocols": []
     }
   }
