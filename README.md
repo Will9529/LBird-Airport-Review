@@ -21,29 +21,30 @@
 ## 实时自动化探测看板 (Live Snapshot)
 
 <!-- AUTO_DASHBOARD_START -->
-> 最近一次自动探测时间：`2026-12-29 07:04 UTC+8`（共收录 `85` 个观测目标：🟢 正常 `80` · 🟡 观察 `0` · 🔴 风险 `5`；纯技术学习用途，不构成任何建议）
+> 最近一次自动探测时间：`2026-12-29 22:03 UTC+8`（共收录 `85` 个观测目标：🟢 正常 `79` · 🟡 观察 `2` · 🔴 风险 `4`；纯技术学习用途，不构成任何建议）
 
 ### 观测榜单节选（Top 30，完整全量见 [`data/airports.json`](./data/airports.json)）
 
 | 目标 | 状态 | 综合分 | 节点数 | 延迟 (ms) | 可用率 | 采集模式 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| [Happy Vless](https://www.cheerw.com/) | 🟢 normal | **90.60** | 0 | 85.89 | 99.0% | `web_health` |
-| [智连](https://www.zhilianzl.cc/) | 🟢 normal | **89.55** | 0 | 99.02 | 99.0% | `web_health` |
-| [拼好连](https://runwayhz.com/) | 🟢 normal | **88.90** | 0 | 113.97 | 99.0% | `web_health` |
-| [YToo](https://y-too.net/) | 🟢 normal | **88.60** | 0 | 63.2 | 96.0% | `web_health` |
-| [顺畅网络](https://scwljsq.scl168.club/) | 🟢 normal | **88.40** | 0 | 117.32 | 99.0% | `web_health` |
-| [瞬云](http://ddd.jichang.best/) | 🟢 normal | **87.85** | 0 | 112.55 | 99.0% | `web_health` |
-| [BoostNet](https://999.boostnet1.com/) | 🟢 normal | **87.25** | 0 | 123.67 | 99.0% | `web_health` |
-| [Pawdroid 开源样本](https://github.com/Pawdroid/Free-servers) | 🟢 normal | **86.80** | 9 | 172.32 | 100.0% | `tcp_passive` |
-| [NoMoreWalls 开源样本](https://github.com/peasoft/NoMoreWalls) | 🟢 normal | **86.35** | 181 | 152.76 | 93.75% | `tcp_passive` |
-| [Au1rxx 开源聚合样本](https://github.com/Au1rxx/free-vpn-subscriptions) | 🟢 normal | **86.05** | 1042 | 64.8 | 87.5% | `tcp_passive` |
-| [Kuromis](https://www.kuromis.com/) | 🟢 normal | **85.90** | 0 | 29.64 | 96.0% | `web_health` |
-| [神行加速](https://everett01.shenxingaff.com/) | 🟢 normal | **85.25** | 0 | 147.78 | 99.0% | `web_health` |
-| [FlowerCloud](https://api-flowercloud.com/) | 🟢 normal | **84.90** | 0 | 34.37 | 96.0% | `web_health` |
-| [Forest](https://cdn2.forest-gw.com/) | 🟢 normal | **84.45** | 0 | 142.79 | 99.0% | `web_health` |
-| [Nexitally](https://nxonearth.com/) | 🟢 normal | **82.45** | 0 | 24.75 | 96.0% | `web_health` |
+| [BoostNet](https://999.boostnet1.com/) | 🟢 normal | **91.25** | 0 | 30.52 | 99.0% | `web_health` |
+| [Pawdroid 开源样本](https://github.com/Pawdroid/Free-servers) | 🟢 normal | **89.65** | 4 | 108.28 | 100.0% | `tcp_passive` |
+| [智连](https://www.zhilianzl.cc/) | 🟢 normal | **89.35** | 0 | 102.05 | 99.0% | `web_health` |
+| [YToo](https://y-too.net/) | 🟢 normal | **87.95** | 0 | 82.4 | 96.0% | `web_health` |
+| [AmyTelecom](https://www.amytele.co/) | 🟢 normal | **87.45** | 0 | 42.09 | 96.0% | `web_health` |
+| [NoMoreWalls 开源样本](https://github.com/peasoft/NoMoreWalls) | 🟢 normal | **86.75** | 188 | 145.56 | 93.75% | `tcp_passive` |
+| [Kuromis](https://www.kuromis.com/) | 🟢 normal | **86.15** | 0 | 17.57 | 96.0% | `web_health` |
+| [瞬云](http://ddd.jichang.best/) | 🟢 normal | **85.90** | 0 | 157.05 | 99.0% | `web_health` |
+| [拼好连](https://runwayhz.com/) | 🟢 normal | **85.60** | 0 | 187.33 | 99.0% | `web_health` |
+| [神行加速](https://everett01.shenxingaff.com/) | 🟢 normal | **83.50** | 0 | 184.03 | 99.0% | `web_health` |
+| [顺畅网络](https://scwljsq.scl168.club/) | 🟢 normal | **83.35** | 0 | 228.99 | 99.0% | `web_health` |
+| [FlowerCloud](https://api-flowercloud.com/) | 🟢 normal | **83.35** | 0 | 75.52 | 96.0% | `web_health` |
+| [Bitz Net](https://bas.webitz.net/) | 🟢 normal | **83.10** | 0 | 84.3 | 99.0% | `web_health` |
+| [Happy Vless](https://www.cheerw.com/) | 🟢 normal | **82.70** | 0 | 265.0 | 99.0% | `web_health` |
 | 动力港 | 🟢 normal | **81.80** | 70 | — | — | `directory_index` |
-| [Bitz Net](https://bas.webitz.net/) | 🟢 normal | **78.05** | 0 | 193.24 | 99.0% | `web_health` |
+| [Forest](https://cdn2.forest-gw.com/) | 🟢 normal | **81.15** | 0 | 214.34 | 99.0% | `web_health` |
+| [Nexitally](https://nxonearth.com/) | 🟢 normal | **80.45** | 0 | 80.73 | 96.0% | `web_health` |
+| [Au1rxx 开源聚合样本](https://github.com/Au1rxx/free-vpn-subscriptions) | 🟢 normal | **77.95** | 1042 | 249.52 | 87.5% | `tcp_passive` |
 | 闪电鼠 | 🟢 normal | **77.55** | 0 | — | — | `directory_index` |
 | 财路云 | 🟢 normal | **77.10** | 0 | — | — | `directory_index` |
 | 宝云 | 🟢 normal | **77.10** | 0 | — | — | `directory_index` |
@@ -56,14 +57,12 @@
 | 卷王机场 | 🟢 normal | **77.10** | 0 | — | — | `directory_index` |
 | 良心云 | 🟢 normal | **77.10** | 0 | 13.95 | 99.0% | `directory_index` |
 | 新华云 | 🟢 normal | **77.10** | 0 | — | — | `directory_index` |
-| 一分机场 | 🟢 normal | **77.10** | 0 | 39.37 | 96.0% | `directory_index` |
 
-### 风险与跑路预警节选（共 `5` 条，完整见 [`data/risk.json`](./data/risk.json)）
+### 风险与跑路预警节选（共 `4` 条，完整见 [`data/risk.json`](./data/risk.json)）
 
 | 目标 | 状态 | 综合分 | 说明 |
 | :--- | :---: | :---: | :--- |
-| V2RayAggregator 开源样本 | 🔴 risk | **62.80** | 自动化探测连续 0 次异常（可用率 37.5%），已触发风险观察。 |
-| Barry-V2ray 开源样本 | 🔴 risk | **59.85** | 自动化探测连续 0 次异常（可用率 37.5%），已触发风险观察。 |
+| V2RayAggregator 开源样本 | 🔴 risk | **64.80** | 自动化探测连续 0 次异常（可用率 37.5%），已触发风险观察。 |
 | Sogo云 | 🔴 risk | **30.80** | 公开目录与实测数据汇总：参考月付 ¥25.0。 |
 | SKYLUMO | 🔴 risk | **30.80** | 公开目录记录已下架/停止收录（2026-11-18），仅供参考避坑。 |
 | OneStep | 🔴 risk | **30.80** | 公开目录记录已下架/停止收录（2026-05-06），仅供参考避坑。 |
