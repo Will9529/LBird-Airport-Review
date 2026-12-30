@@ -2,19 +2,12 @@
   "targets": {
     "au1rxx-free-vpn": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 1248,
+      "total_probes": 1264,
       "last_name": "Au1rxx 开源聚合样本",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 65.6,
-          "uptime": 81.25,
-          "speed": 63.4,
-          "latency": 448.88,
-          "loss": 18.75
-        },
         "2026-12-01": {
           "score": 77.4,
           "uptime": 81.25,
@@ -216,6 +209,13 @@
           "uptime": 87.5,
           "speed": 214.0,
           "latency": 78.71,
+          "loss": 12.5
+        },
+        "2026-12-30": {
+          "score": 79.9,
+          "uptime": 87.5,
+          "speed": 163.3,
+          "latency": 207.61,
           "loss": 12.5
         }
       },
@@ -750,24 +750,26 @@
           "latency": 78.71,
           "score": 85.6,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 87.5,
+          "ttfbMs": 369.78,
+          "latency": 207.61,
+          "score": 79.9,
+          "health": "ok"
         }
       }
     },
     "nomorewalls-oss": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 1248,
+      "total_probes": 1264,
       "last_name": "NoMoreWalls 开源样本",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 80.95,
-          "uptime": 87.5,
-          "speed": 169.3,
-          "latency": 192.16,
-          "loss": 12.5
-        },
         "2026-12-01": {
           "score": 82.95,
           "uptime": 87.5,
@@ -970,6 +972,13 @@
           "speed": 173.2,
           "latency": 182.31,
           "loss": 12.5
+        },
+        "2026-12-30": {
+          "score": 87.45,
+          "uptime": 93.75,
+          "speed": 207.1,
+          "latency": 131.24,
+          "loss": 6.25
         }
       },
       "slots": {
@@ -1503,24 +1512,26 @@
           "latency": 182.31,
           "score": 82.0,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 93.75,
+          "ttfbMs": 370.11,
+          "latency": 131.24,
+          "score": 87.45,
+          "health": "ok"
         }
       }
     },
     "v2ray-aggregator-oss": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 1248,
+      "total_probes": 1264,
       "last_name": "V2RayAggregator 开源样本",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 58.25,
-          "uptime": 25.0,
-          "speed": 65.0,
-          "latency": 7.74,
-          "loss": 75.0
-        },
         "2026-12-01": {
           "score": 60.9,
           "uptime": 37.5,
@@ -1722,6 +1733,13 @@
           "uptime": 37.5,
           "speed": 76.6,
           "latency": 168.09,
+          "loss": 62.5
+        },
+        "2026-12-30": {
+          "score": 64.55,
+          "uptime": 37.5,
+          "speed": 97.5,
+          "latency": 30.7,
           "loss": 62.5
         }
       },
@@ -2256,24 +2274,26 @@
           "latency": 168.09,
           "score": 59.35,
           "health": "down"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 37.5,
+          "ttfbMs": 446.6,
+          "latency": 30.7,
+          "score": 64.55,
+          "health": "down"
         }
       }
     },
     "barry-v2ray-oss": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 1248,
+      "total_probes": 1264,
       "last_name": "Barry-V2ray 开源样本",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 60.3,
-          "uptime": 37.5,
-          "speed": 85.2,
-          "latency": 117.48,
-          "loss": 62.5
-        },
         "2026-12-01": {
           "score": 64.4,
           "uptime": 43.75,
@@ -2476,6 +2496,13 @@
           "speed": 104.9,
           "latency": 89.38,
           "loss": 56.25
+        },
+        "2026-12-30": {
+          "score": 66.25,
+          "uptime": 50.0,
+          "speed": 113.2,
+          "latency": 119.29,
+          "loss": 50.0
         }
       },
       "slots": {
@@ -3009,24 +3036,26 @@
           "latency": 89.38,
           "score": 64.4,
           "health": "down"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 50.0,
+          "ttfbMs": 362.85,
+          "latency": 119.29,
+          "score": 66.25,
+          "health": "ok"
         }
       }
     },
     "pawdroid-free-oss": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 754,
+      "total_probes": 760,
       "last_name": "Pawdroid 开源样本",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 88.15,
-          "uptime": 100.0,
-          "speed": 218.4,
-          "latency": 136.98,
-          "loss": 0.0
-        },
         "2026-12-01": {
           "score": 89.7,
           "uptime": 100.0,
@@ -3228,6 +3257,13 @@
           "uptime": 100.0,
           "speed": 228.0,
           "latency": 115.51,
+          "loss": 0.0
+        },
+        "2026-12-30": {
+          "score": 87.9,
+          "uptime": 100.0,
+          "speed": 213.5,
+          "latency": 147.69,
           "loss": 0.0
         }
       },
@@ -3762,24 +3798,26 @@
           "latency": 115.51,
           "score": 89.2,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 100.0,
+          "ttfbMs": 349.77,
+          "latency": 147.69,
+          "score": 87.9,
+          "health": "ok"
         }
       }
     },
     "amytelecom": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "AmyTelecom",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 86.65,
-          "uptime": 96.0,
-          "speed": 249.3,
-          "latency": 45.22,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 83.55,
           "uptime": 96.0,
@@ -3981,6 +4019,13 @@
           "uptime": 96.0,
           "speed": 235.1,
           "latency": 78.11,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 86.8,
+          "uptime": 96.0,
+          "speed": 245.2,
+          "latency": 54.6,
           "loss": 0.5
         }
       },
@@ -4515,24 +4560,26 @@
           "latency": 78.11,
           "score": 85.7,
           "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 54.6,
+          "latency": 54.6,
+          "score": 86.8,
+          "health": "waf_protected"
         }
       }
     },
     "kuromis": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "Kuromis",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 60.4,
-          "uptime": 70.0,
-          "speed": 182.0,
-          "latency": 33.03,
-          "loss": 35.0
-        },
         "2026-12-01": {
           "score": 60.9,
           "uptime": 70.0,
@@ -4734,6 +4781,13 @@
           "uptime": 96.0,
           "speed": 249.6,
           "latency": 19.39,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 85.9,
+          "uptime": 96.0,
+          "speed": 249.6,
+          "latency": 29.49,
           "loss": 0.5
         }
       },
@@ -5268,14 +5322,23 @@
           "latency": 19.39,
           "score": 86.15,
           "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 29.49,
+          "latency": 29.49,
+          "score": 85.9,
+          "health": "waf_protected"
         }
       }
     },
     "wgetcloud": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "WgetCloud",
       "former_names": [
         "一枝红杏",
@@ -5283,13 +5346,6 @@
         "云小狐"
       ],
       "daily": {
-        "2026-11-30": {
-          "score": 72.8,
-          "uptime": 96.0,
-          "speed": 169.3,
-          "latency": 230.22,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 72.15,
           "uptime": 96.0,
@@ -5491,6 +5547,13 @@
           "uptime": 96.0,
           "speed": 169.5,
           "latency": 229.8,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 74.5,
+          "uptime": 96.0,
+          "speed": 177.1,
+          "latency": 212.17,
           "loss": 0.5
         }
       },
@@ -6025,24 +6088,26 @@
           "latency": 229.8,
           "score": 73.4,
           "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 212.17,
+          "latency": 212.17,
+          "score": 74.5,
+          "health": "waf_protected"
         }
       }
     },
     "forest": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "Forest",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 75.9,
-          "uptime": 99.0,
-          "speed": 136.3,
-          "latency": 316.17,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 74.15,
           "uptime": 99.0,
@@ -6244,6 +6309,13 @@
           "uptime": 99.0,
           "speed": 176.9,
           "latency": 225.15,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 82.25,
+          "uptime": 99.0,
+          "speed": 192.9,
+          "latency": 189.25,
           "loss": 0.5
         }
       },
@@ -6778,24 +6850,26 @@
           "latency": 225.15,
           "score": 80.7,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 189.25,
+          "latency": 189.25,
+          "score": 82.25,
+          "health": "ok"
         }
       }
     },
     "bitz-net": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "Bitz Net",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 81.4,
-          "uptime": 99.0,
-          "speed": 230.4,
-          "latency": 105.07,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 82.05,
           "uptime": 99.0,
@@ -6997,6 +7071,13 @@
           "uptime": 99.0,
           "speed": 231.5,
           "latency": 102.66,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 80.25,
+          "uptime": 99.0,
+          "speed": 214.4,
+          "latency": 141.07,
           "loss": 0.5
         }
       },
@@ -7531,13 +7612,22 @@
           "latency": 102.66,
           "score": 82.0,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 141.07,
+          "latency": 141.07,
+          "score": 80.25,
+          "health": "ok"
         }
       }
     },
     "ap-36a9d023": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
-      "consecutive_failures": 8,
+      "observed_days": 38,
+      "consecutive_failures": 9,
       "total_probes": 60,
       "last_name": "Sogo云",
       "former_names": [
@@ -11425,19 +11515,12 @@
     },
     "ap-75c3e19a": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "瞬云",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 82.55,
-          "uptime": 99.0,
-          "speed": 183.1,
-          "latency": 211.16,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 82.55,
           "uptime": 99.0,
@@ -11639,6 +11722,13 @@
           "uptime": 99.0,
           "speed": 193.4,
           "latency": 188.18,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 86.45,
+          "uptime": 99.0,
+          "speed": 217.4,
+          "latency": 134.14,
           "loss": 0.5
         }
       },
@@ -12172,6 +12262,15 @@
           "ttfbMs": 188.18,
           "latency": 188.18,
           "score": 84.55,
+          "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 134.14,
+          "latency": 134.14,
+          "score": 86.45,
           "health": "ok"
         }
       }
@@ -14134,19 +14233,12 @@
     },
     "happy-vless": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "Happy Vless",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 68.9,
-          "uptime": 99.0,
-          "speed": 30.2,
-          "latency": 554.41,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 79.65,
           "uptime": 99.0,
@@ -14348,6 +14440,13 @@
           "uptime": 99.0,
           "speed": 165.8,
           "latency": 250.14,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 89.5,
+          "uptime": 99.0,
+          "speed": 228.5,
+          "latency": 109.42,
           "loss": 0.5
         }
       },
@@ -14882,24 +14981,26 @@
           "latency": 250.14,
           "score": 83.35,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 109.42,
+          "latency": 109.42,
+          "score": 89.5,
+          "health": "ok"
         }
       }
     },
     "ap-2628ff0d": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "顺畅网络",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 85.15,
-          "uptime": 99.0,
-          "speed": 198.1,
-          "latency": 177.5,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 82.95,
           "uptime": 99.0,
@@ -15101,6 +15202,13 @@
           "uptime": 99.0,
           "speed": 179.3,
           "latency": 219.83,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 89.05,
+          "uptime": 99.0,
+          "speed": 229.5,
+          "latency": 106.96,
           "loss": 0.5
         }
       },
@@ -15635,27 +15743,29 @@
           "latency": 219.83,
           "score": 83.75,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 106.96,
+          "latency": 106.96,
+          "score": 89.05,
+          "health": "ok"
         }
       }
     },
     "nexitally": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "Nexitally",
       "former_names": [
         "一枝红杏",
         "云小狐"
       ],
       "daily": {
-        "2026-11-30": {
-          "score": 81.85,
-          "uptime": 96.0,
-          "speed": 249.6,
-          "latency": 30.86,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 81.85,
           "uptime": 96.0,
@@ -15857,6 +15967,13 @@
           "uptime": 96.0,
           "speed": 214.0,
           "latency": 126.8,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 77.35,
+          "uptime": 96.0,
+          "speed": 204.8,
+          "latency": 148.1,
           "loss": 0.5
         }
       },
@@ -16391,26 +16508,28 @@
           "latency": 126.8,
           "score": 78.25,
           "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 148.1,
+          "latency": 148.1,
+          "score": 77.35,
+          "health": "waf_protected"
         }
       }
     },
     "ap-1beab829": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
-      "consecutive_failures": 2,
-      "total_probes": 75,
+      "observed_days": 38,
+      "consecutive_failures": 0,
+      "total_probes": 76,
       "last_name": "寰宇云",
       "former_names": [
         "寰宇云 (Huanyuyun)"
       ],
       "daily": {
-        "2026-11-30": {
-          "score": 37.05,
-          "uptime": 15.0,
-          "speed": 23.1,
-          "latency": 280.0,
-          "loss": 35.0
-        },
         "2026-12-01": {
           "score": 72.0,
           "uptime": 99.0,
@@ -16613,6 +16732,13 @@
           "speed": 89.3,
           "latency": 280.0,
           "loss": 35.0
+        },
+        "2026-12-30": {
+          "score": 62.8,
+          "uptime": 99.0,
+          "speed": 11.9,
+          "latency": 771.63,
+          "loss": 0.5
         }
       },
       "slots": {
@@ -17137,24 +17263,26 @@
           "latency": 280.0,
           "score": 50.75,
           "health": "down"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 771.63,
+          "latency": 771.63,
+          "score": 62.8,
+          "health": "ok"
         }
       }
     },
     "ytoo": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "YToo",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 87.35,
-          "uptime": 96.0,
-          "speed": 234.6,
-          "latency": 79.18,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 89.1,
           "uptime": 96.0,
@@ -17356,6 +17484,13 @@
           "uptime": 96.0,
           "speed": 189.9,
           "latency": 182.54,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 83.55,
+          "uptime": 96.0,
+          "speed": 191.0,
+          "latency": 180.12,
           "loss": 0.5
         }
       },
@@ -17889,6 +18024,15 @@
           "ttfbMs": 182.54,
           "latency": 182.54,
           "score": 83.1,
+          "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 180.12,
+          "latency": 180.12,
+          "score": 83.55,
           "health": "waf_protected"
         }
       }
@@ -20052,19 +20196,12 @@
     },
     "ap-75f277cd": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "九云",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 82.4,
-          "uptime": 99.0,
-          "speed": 172.2,
-          "latency": 235.63,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 81.95,
           "uptime": 99.0,
@@ -20266,6 +20403,13 @@
           "uptime": 99.0,
           "speed": 171.7,
           "latency": 236.92,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 63.3,
+          "uptime": 99.0,
+          "speed": 11.9,
+          "latency": 2043.97,
           "loss": 0.5
         }
       },
@@ -20800,12 +20944,21 @@
           "latency": 236.92,
           "score": 82.8,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 2043.97,
+          "latency": 2043.97,
+          "score": 63.3,
+          "health": "ok"
         }
       }
     },
     "ap-7b83c7d1": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
       "total_probes": 57,
       "last_name": "闪电鼠",
@@ -20815,19 +20968,12 @@
     },
     "ap-e2842569": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "神行加速",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 83.35,
-          "uptime": 99.0,
-          "speed": 198.7,
-          "latency": 176.22,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 82.9,
           "uptime": 99.0,
@@ -21029,6 +21175,13 @@
           "uptime": 99.0,
           "speed": 198.2,
           "latency": 177.29,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 84.6,
+          "uptime": 99.0,
+          "speed": 206.8,
+          "latency": 158.1,
           "loss": 0.5
         }
       },
@@ -21563,24 +21716,26 @@
           "latency": 177.29,
           "score": 83.95,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 158.1,
+          "latency": 158.1,
+          "score": 84.6,
+          "health": "ok"
         }
       }
     },
     "andy-cloud": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "AndyCloud",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 67.3,
-          "uptime": 99.0,
-          "speed": 18.8,
-          "latency": 579.92,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 67.5,
           "uptime": 99.0,
@@ -21782,6 +21937,13 @@
           "uptime": 99.0,
           "speed": 11.9,
           "latency": 730.02,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 70.9,
+          "uptime": 99.0,
+          "speed": 55.0,
+          "latency": 498.81,
           "loss": 0.5
         }
       },
@@ -22315,6 +22477,15 @@
           "ttfbMs": 730.02,
           "latency": 730.02,
           "score": 64.1,
+          "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 498.81,
+          "latency": 498.81,
+          "score": 70.9,
           "health": "ok"
         }
       }
@@ -23719,19 +23890,12 @@
     },
     "flowercloud": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "FlowerCloud",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 83.0,
-          "uptime": 96.0,
-          "speed": 238.9,
-          "latency": 69.13,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 84.55,
           "uptime": 96.0,
@@ -23933,6 +24097,13 @@
           "uptime": 96.0,
           "speed": 237.8,
           "latency": 71.79,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 83.8,
+          "uptime": 96.0,
+          "speed": 242.2,
+          "latency": 61.54,
           "loss": 0.5
         }
       },
@@ -24467,24 +24638,26 @@
           "latency": 71.79,
           "score": 83.35,
           "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 61.54,
+          "latency": 61.54,
+          "score": 83.8,
+          "health": "waf_protected"
         }
       }
     },
     "ap-d530f097": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "影子",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 72.5,
-          "uptime": 99.0,
-          "speed": 88.1,
-          "latency": 424.54,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 71.85,
           "uptime": 99.0,
@@ -24686,6 +24859,13 @@
           "uptime": 99.0,
           "speed": 11.9,
           "latency": 662.68,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 65.0,
+          "uptime": 99.0,
+          "speed": 11.9,
+          "latency": 650.52,
           "loss": 0.5
         }
       },
@@ -25219,6 +25399,15 @@
           "ttfbMs": 662.68,
           "latency": 662.68,
           "score": 64.6,
+          "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 650.52,
+          "latency": 650.52,
+          "score": 65.0,
           "health": "ok"
         }
       }
@@ -26207,19 +26396,12 @@
     },
     "ssrdog": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "SsrDog",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 64.3,
-          "uptime": 99.0,
-          "speed": 46.2,
-          "latency": 518.61,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 64.95,
           "uptime": 99.0,
@@ -26421,6 +26603,13 @@
           "uptime": 99.0,
           "speed": 34.4,
           "latency": 545.01,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 68.85,
+          "uptime": 99.0,
+          "speed": 84.4,
+          "latency": 432.74,
           "loss": 0.5
         }
       },
@@ -26955,24 +27144,26 @@
           "latency": 545.01,
           "score": 63.55,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 432.74,
+          "latency": 432.74,
+          "score": 68.85,
+          "health": "ok"
         }
       }
     },
     "bywave": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "Bywave",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 79.05,
-          "uptime": 99.0,
-          "speed": 168.5,
-          "latency": 244.09,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 79.3,
           "uptime": 99.0,
@@ -27174,6 +27365,13 @@
           "uptime": 99.0,
           "speed": 73.6,
           "latency": 456.91,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 68.65,
+          "uptime": 99.0,
+          "speed": 61.6,
+          "latency": 484.04,
           "loss": 0.5
         }
       },
@@ -27708,24 +27906,26 @@
           "latency": 456.91,
           "score": 70.0,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 484.04,
+          "latency": 484.04,
+          "score": 68.65,
+          "health": "ok"
         }
       }
     },
     "tntcloud": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "TNTCloud",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 77.0,
-          "uptime": 99.0,
-          "speed": 132.3,
-          "latency": 325.17,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 77.65,
           "uptime": 99.0,
@@ -27927,6 +28127,13 @@
           "uptime": 99.0,
           "speed": 157.8,
           "latency": 268.04,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 79.1,
+          "uptime": 99.0,
+          "speed": 147.9,
+          "latency": 290.2,
           "loss": 0.5
         }
       },
@@ -28460,6 +28667,15 @@
           "ttfbMs": 268.04,
           "latency": 268.04,
           "score": 80.2,
+          "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 290.2,
+          "latency": 290.2,
+          "score": 79.1,
           "health": "ok"
         }
       }
@@ -29079,19 +29295,12 @@
     },
     "ap-83fff70f": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
-      "total_probes": 76,
+      "total_probes": 77,
       "last_name": "拼好连",
       "former_names": [],
       "daily": {
-        "2026-11-30": {
-          "score": 75.45,
-          "uptime": 99.0,
-          "speed": 116.4,
-          "latency": 360.97,
-          "loss": 0.5
-        },
         "2026-12-01": {
           "score": 66.65,
           "uptime": 99.0,
@@ -29293,6 +29502,13 @@
           "uptime": 99.0,
           "speed": 228.9,
           "latency": 108.36,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 89.0,
+          "uptime": 99.0,
+          "speed": 244.0,
+          "latency": 74.52,
           "loss": 0.5
         }
       },
@@ -29827,13 +30043,22 @@
           "latency": 108.36,
           "score": 89.35,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 74.52,
+          "latency": 74.52,
+          "score": 89.0,
+          "health": "ok"
         }
       }
     },
     "skylumo": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
-      "consecutive_failures": 78,
+      "observed_days": 38,
+      "consecutive_failures": 79,
       "total_probes": 57,
       "last_name": "SKYLUMO",
       "former_names": [],
@@ -30940,8 +31165,8 @@
     },
     "onestep": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
-      "consecutive_failures": 78,
+      "observed_days": 38,
+      "consecutive_failures": 79,
       "total_probes": 57,
       "last_name": "OneStep",
       "former_names": [],
@@ -31494,7 +31719,7 @@
     },
     "ap-a17eb5e1": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
       "total_probes": 57,
       "last_name": "动力港",
@@ -35241,7 +35466,7 @@
     },
     "ap-d6cfa44a": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
       "total_probes": 57,
       "last_name": "财路云",
@@ -35608,7 +35833,7 @@
     },
     "ap-124f5b3b": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
       "total_probes": 57,
       "last_name": "宝云",
@@ -35618,7 +35843,7 @@
     },
     "ap-45f649e3": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
       "total_probes": 57,
       "last_name": "锦云",
@@ -35628,7 +35853,7 @@
     },
     "ap-75eb0e5c": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
       "total_probes": 57,
       "last_name": "鲤云",
@@ -35638,7 +35863,7 @@
     },
     "ap-1ba2bc30": {
       "first_seen": "2026-11-23",
-      "observed_days": 37,
+      "observed_days": 38,
       "consecutive_failures": 0,
       "total_probes": 57,
       "last_name": "杏花云",
@@ -46876,9 +47101,9 @@
     },
     "ap-a754f187": {
       "first_seen": "2026-11-24",
-      "observed_days": 31,
+      "observed_days": 37,
       "consecutive_failures": 0,
-      "total_probes": 16,
+      "total_probes": 17,
       "last_name": "赔钱机场",
       "former_names": [],
       "daily": {
@@ -46894,6 +47119,13 @@
           "uptime": 99.0,
           "speed": 230.5,
           "latency": 104.82,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 82.9,
+          "uptime": 99.0,
+          "speed": 162.6,
+          "latency": 257.18,
           "loss": 0.5
         }
       },
@@ -46933,14 +47165,23 @@
           "latency": 104.82,
           "score": 89.95,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 257.18,
+          "latency": 257.18,
+          "score": 82.9,
+          "health": "ok"
         }
       }
     },
     "ap-b8698a45": {
       "first_seen": "2026-11-24",
-      "observed_days": 36,
+      "observed_days": 37,
       "consecutive_failures": 0,
-      "total_probes": 44,
+      "total_probes": 45,
       "last_name": "一分机场",
       "former_names": [],
       "daily": {
@@ -46956,6 +47197,13 @@
           "uptime": 96.0,
           "speed": 249.6,
           "latency": 39.37,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 89.25,
+          "uptime": 96.0,
+          "speed": 243.3,
+          "latency": 58.99,
           "loss": 0.5
         }
       },
@@ -46994,6 +47242,15 @@
           "ttfbMs": 39.37,
           "latency": 39.37,
           "score": 90.15,
+          "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 58.99,
+          "latency": 58.99,
+          "score": 89.25,
           "health": "waf_protected"
         }
       }
@@ -48354,12 +48611,12 @@
     },
     "tag": {
       "first_seen": "2026-11-24",
-      "observed_days": 32,
+      "observed_days": 37,
       "consecutive_failures": 0,
-      "total_probes": 12,
-      "last_name": "TAG 机场",
+      "total_probes": 13,
+      "last_name": "TAG",
       "former_names": [
-        "TAG"
+        "TAG 机场"
       ],
       "daily": {
         "2026-11-25": {
@@ -48416,6 +48673,13 @@
           "uptime": 96.0,
           "speed": 249.6,
           "latency": 44.17,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 82.2,
+          "uptime": 96.0,
+          "speed": 249.6,
+          "latency": 42.8,
           "loss": 0.5
         }
       },
@@ -48507,6 +48771,15 @@
           "uptime": 96.0,
           "ttfbMs": 44.17,
           "latency": 44.17,
+          "score": 82.2,
+          "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 42.8,
+          "latency": 42.8,
           "score": 82.2,
           "health": "waf_protected"
         }
@@ -51045,9 +51318,9 @@
     },
     "ap-7092ca6f": {
       "first_seen": "2026-11-25",
-      "observed_days": 35,
+      "observed_days": 36,
       "consecutive_failures": 0,
-      "total_probes": 39,
+      "total_probes": 40,
       "last_name": "百变小樱",
       "former_names": [
         "红杏云",
@@ -51202,6 +51475,13 @@
           "uptime": 99.0,
           "speed": 124.3,
           "latency": 343.16,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 74.85,
+          "uptime": 99.0,
+          "speed": 112.0,
+          "latency": 370.72,
           "loss": 0.5
         }
       },
@@ -51537,6 +51817,15 @@
           "ttfbMs": 343.16,
           "latency": 343.16,
           "score": 75.95,
+          "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 370.72,
+          "latency": 370.72,
+          "score": 74.85,
           "health": "ok"
         }
       }
@@ -52021,9 +52310,9 @@
     },
     "boostnet": {
       "first_seen": "2026-11-25",
-      "observed_days": 35,
+      "observed_days": 36,
       "consecutive_failures": 0,
-      "total_probes": 57,
+      "total_probes": 58,
       "last_name": "BoostNet",
       "former_names": [
         "云小狐",
@@ -52231,6 +52520,13 @@
           "uptime": 99.0,
           "speed": 251.0,
           "latency": 58.82,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 91.25,
+          "uptime": 99.0,
+          "speed": 257.4,
+          "latency": 27.24,
           "loss": 0.5
         }
       },
@@ -52656,6 +52952,15 @@
           "ttfbMs": 58.82,
           "latency": 58.82,
           "score": 90.35,
+          "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 27.24,
+          "latency": 27.24,
+          "score": 91.25,
           "health": "ok"
         }
       }
@@ -53980,8 +54285,8 @@
     },
     "ap-3b529579": {
       "first_seen": "2026-11-30",
-      "observed_days": 30,
-      "consecutive_failures": 0,
+      "observed_days": 31,
+      "consecutive_failures": 3,
       "total_probes": 40,
       "last_name": "新华云",
       "former_names": [],
@@ -53990,9 +54295,9 @@
     },
     "ap-bf67ca7c": {
       "first_seen": "2026-11-30",
-      "observed_days": 30,
+      "observed_days": 31,
       "consecutive_failures": 0,
-      "total_probes": 41,
+      "total_probes": 42,
       "last_name": "雪山机场",
       "former_names": [],
       "daily": {
@@ -54001,6 +54306,13 @@
           "uptime": 96.0,
           "speed": 249.6,
           "latency": 35.94,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 89.1,
+          "uptime": 96.0,
+          "speed": 248.9,
+          "latency": 46.04,
           "loss": 0.5
         }
       },
@@ -54012,6 +54324,15 @@
           "ttfbMs": 35.94,
           "latency": 35.94,
           "score": 88.95,
+          "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 46.04,
+          "latency": 46.04,
+          "score": 89.1,
           "health": "waf_protected"
         }
       }
@@ -54298,9 +54619,9 @@
     },
     "ap-edfa193a": {
       "first_seen": "2026-11-30",
-      "observed_days": 25,
+      "observed_days": 31,
       "consecutive_failures": 0,
-      "total_probes": 13,
+      "total_probes": 14,
       "last_name": "飞鸟云",
       "former_names": [],
       "daily": {
@@ -54316,6 +54637,13 @@
           "uptime": 99.0,
           "speed": 156.4,
           "latency": 271.12,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 84.3,
+          "uptime": 99.0,
+          "speed": 181.6,
+          "latency": 214.67,
           "loss": 0.5
         }
       },
@@ -54336,6 +54664,15 @@
           "ttfbMs": 271.12,
           "latency": 271.12,
           "score": 81.05,
+          "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 214.67,
+          "latency": 214.67,
+          "score": 84.3,
           "health": "ok"
         }
       }
@@ -55178,9 +55515,9 @@
     },
     "ap-a015533f": {
       "first_seen": "2026-12-05",
-      "observed_days": 25,
+      "observed_days": 26,
       "consecutive_failures": 0,
-      "total_probes": 51,
+      "total_probes": 52,
       "last_name": "智连",
       "former_names": [],
       "daily": {
@@ -55357,6 +55694,13 @@
           "uptime": 99.0,
           "speed": 237.8,
           "latency": 88.41,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 90.65,
+          "uptime": 99.0,
+          "speed": 243.1,
+          "latency": 76.5,
           "loss": 0.5
         }
       },
@@ -55738,6 +56082,15 @@
           "latency": 88.41,
           "score": 90.0,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 76.5,
+          "latency": 76.5,
+          "score": 90.65,
+          "health": "ok"
         }
       }
     },
@@ -55761,9 +56114,9 @@
     },
     "ap-67f0e990": {
       "first_seen": "2026-12-07",
-      "observed_days": 23,
+      "observed_days": 24,
       "consecutive_failures": 0,
-      "total_probes": 47,
+      "total_probes": 48,
       "last_name": "69云",
       "former_names": [],
       "daily": {
@@ -55926,6 +56279,13 @@
           "uptime": 99.0,
           "speed": 11.9,
           "latency": 650.52,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 63.7,
+          "uptime": 99.0,
+          "speed": 11.9,
+          "latency": 715.56,
           "loss": 0.5
         }
       },
@@ -56271,12 +56631,21 @@
           "latency": 650.52,
           "score": 65.3,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 715.56,
+          "latency": 715.56,
+          "score": 63.7,
+          "health": "ok"
         }
       }
     },
     "ap-69024150": {
       "first_seen": "2026-12-07",
-      "observed_days": 23,
+      "observed_days": 24,
       "consecutive_failures": 0,
       "total_probes": 47,
       "last_name": "极速Cloud",
@@ -57192,15 +57561,22 @@
     },
     "ap-35c98b6f": {
       "first_seen": "2026-12-24",
-      "observed_days": 1,
+      "observed_days": 7,
       "consecutive_failures": 0,
-      "total_probes": 1,
-      "last_name": "边界云加速器",
+      "total_probes": 2,
+      "last_name": "边界云",
       "former_names": [
-        "边界云"
+        "边界云加速器"
       ],
       "daily": {
         "2026-12-24": {
+          "score": 76.9,
+          "uptime": 96.0,
+          "speed": 147.8,
+          "latency": 280.0,
+          "loss": 0.5
+        },
+        "2026-12-30": {
           "score": 76.9,
           "uptime": 96.0,
           "speed": 147.8,
@@ -57217,14 +57593,23 @@
           "latency": 280.0,
           "score": 76.9,
           "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": null,
+          "latency": 280.0,
+          "score": 76.9,
+          "health": "waf_protected"
         }
       }
     },
     "ap-787c2674": {
       "first_seen": "2026-12-24",
-      "observed_days": 1,
+      "observed_days": 7,
       "consecutive_failures": 0,
-      "total_probes": 1,
+      "total_probes": 2,
       "last_name": "白月光",
       "former_names": [],
       "daily": {
@@ -57233,6 +57618,13 @@
           "uptime": 99.0,
           "speed": 103.8,
           "latency": 389.18,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 68.0,
+          "uptime": 99.0,
+          "speed": 99.9,
+          "latency": 398.01,
           "loss": 0.5
         }
       },
@@ -57245,14 +57637,23 @@
           "latency": 389.18,
           "score": 68.2,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 398.01,
+          "latency": 398.01,
+          "score": 68.0,
+          "health": "ok"
         }
       }
     },
     "ap-0b9c56f5": {
       "first_seen": "2026-12-24",
-      "observed_days": 1,
+      "observed_days": 7,
       "consecutive_failures": 0,
-      "total_probes": 1,
+      "total_probes": 2,
       "last_name": "苏菲家宽",
       "former_names": [],
       "daily": {
@@ -57261,6 +57662,13 @@
           "uptime": 99.0,
           "speed": 11.9,
           "latency": 611.33,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 56.8,
+          "uptime": 99.0,
+          "speed": 11.9,
+          "latency": 927.92,
           "loss": 0.5
         }
       },
@@ -57273,14 +57681,23 @@
           "latency": 611.33,
           "score": 60.6,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 927.92,
+          "latency": 927.92,
+          "score": 56.8,
+          "health": "ok"
         }
       }
     },
     "ap-d926ea4c": {
       "first_seen": "2026-12-24",
-      "observed_days": 1,
+      "observed_days": 7,
       "consecutive_failures": 0,
-      "total_probes": 1,
+      "total_probes": 2,
       "last_name": "鲨鱼云",
       "former_names": [],
       "daily": {
@@ -57289,6 +57706,13 @@
           "uptime": 99.0,
           "speed": 39.5,
           "latency": 533.61,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 67.95,
+          "uptime": 99.0,
+          "speed": 43.8,
+          "latency": 524.01,
           "loss": 0.5
         }
       },
@@ -57301,14 +57725,23 @@
           "latency": 533.61,
           "score": 67.3,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 524.01,
+          "latency": 524.01,
+          "score": 67.95,
+          "health": "ok"
         }
       }
     },
     "ap-30486d16": {
       "first_seen": "2026-12-24",
-      "observed_days": 1,
+      "observed_days": 7,
       "consecutive_failures": 0,
-      "total_probes": 1,
+      "total_probes": 2,
       "last_name": "落云",
       "former_names": [],
       "daily": {
@@ -57317,6 +57750,13 @@
           "uptime": 99.0,
           "speed": 195.5,
           "latency": 183.33,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 89.0,
+          "uptime": 99.0,
+          "speed": 244.6,
+          "latency": 73.28,
           "loss": 0.5
         }
       },
@@ -57329,14 +57769,23 @@
           "latency": 183.33,
           "score": 83.95,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 73.28,
+          "latency": 73.28,
+          "score": 89.0,
+          "health": "ok"
         }
       }
     },
     "ap-a5333b2b": {
       "first_seen": "2026-12-24",
-      "observed_days": 1,
+      "observed_days": 7,
       "consecutive_failures": 0,
-      "total_probes": 1,
+      "total_probes": 2,
       "last_name": "星链机场",
       "former_names": [],
       "daily": {
@@ -57345,6 +57794,13 @@
           "uptime": 99.0,
           "speed": 15.3,
           "latency": 587.77,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 68.05,
+          "uptime": 99.0,
+          "speed": 23.4,
+          "latency": 569.7,
           "loss": 0.5
         }
       },
@@ -57357,14 +57813,23 @@
           "latency": 587.77,
           "score": 67.65,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 569.7,
+          "latency": 569.7,
+          "score": 68.05,
+          "health": "ok"
         }
       }
     },
     "ap-cc1e07fe": {
       "first_seen": "2026-12-24",
-      "observed_days": 1,
+      "observed_days": 7,
       "consecutive_failures": 0,
-      "total_probes": 1,
+      "total_probes": 2,
       "last_name": "茶艺云",
       "former_names": [],
       "daily": {
@@ -57373,6 +57838,13 @@
           "uptime": 99.0,
           "speed": 39.3,
           "latency": 534.05,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 62.75,
+          "uptime": 99.0,
+          "speed": 11.9,
+          "latency": 721.64,
           "loss": 0.5
         }
       },
@@ -57385,14 +57857,23 @@
           "latency": 534.05,
           "score": 67.6,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 721.64,
+          "latency": 721.64,
+          "score": 62.75,
+          "health": "ok"
         }
       }
     },
     "ap-c327c647": {
       "first_seen": "2026-12-24",
-      "observed_days": 1,
+      "observed_days": 7,
       "consecutive_failures": 0,
-      "total_probes": 1,
+      "total_probes": 2,
       "last_name": "果冻加速",
       "former_names": [],
       "daily": {
@@ -57401,6 +57882,13 @@
           "uptime": 99.0,
           "speed": 11.9,
           "latency": 665.09,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 63.1,
+          "uptime": 99.0,
+          "speed": 11.9,
+          "latency": 930.49,
           "loss": 0.5
         }
       },
@@ -57413,14 +57901,23 @@
           "latency": 665.09,
           "score": 65.5,
           "health": "ok"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 99.0,
+          "ttfbMs": 930.49,
+          "latency": 930.49,
+          "score": 63.1,
+          "health": "ok"
         }
       }
     },
     "ap-a368db17": {
       "first_seen": "2026-12-24",
-      "observed_days": 1,
+      "observed_days": 7,
       "consecutive_failures": 0,
-      "total_probes": 1,
+      "total_probes": 2,
       "last_name": "吹雪云",
       "former_names": [],
       "daily": {
@@ -57429,6 +57926,13 @@
           "uptime": 96.0,
           "speed": 249.6,
           "latency": 35.78,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 89.35,
+          "uptime": 96.0,
+          "speed": 249.1,
+          "latency": 45.55,
           "loss": 0.5
         }
       },
@@ -57441,14 +57945,23 @@
           "latency": 35.78,
           "score": 89.55,
           "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 45.55,
+          "latency": 45.55,
+          "score": 89.35,
+          "health": "waf_protected"
         }
       }
     },
     "ap-b46a034e": {
       "first_seen": "2026-12-24",
-      "observed_days": 1,
+      "observed_days": 7,
       "consecutive_failures": 0,
-      "total_probes": 1,
+      "total_probes": 2,
       "last_name": "狗子云",
       "former_names": [],
       "daily": {
@@ -57457,6 +57970,13 @@
           "uptime": 96.0,
           "speed": 242.6,
           "latency": 60.75,
+          "loss": 0.5
+        },
+        "2026-12-30": {
+          "score": 85.6,
+          "uptime": 96.0,
+          "speed": 214.0,
+          "latency": 126.88,
           "loss": 0.5
         }
       },
@@ -57468,6 +57988,15 @@
           "ttfbMs": 60.75,
           "latency": 60.75,
           "score": 88.65,
+          "health": "waf_protected"
+        },
+        "2026-12-30#peak": {
+          "key": "2026-12-30#peak",
+          "slot": "peak",
+          "uptime": 96.0,
+          "ttfbMs": 126.88,
+          "latency": 126.88,
+          "score": 85.6,
           "health": "waf_protected"
         }
       }
