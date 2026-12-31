@@ -11,11 +11,11 @@
     "priceMonthly": 0.0,
     "observedDays": 39,
     "historyPoints": 60,
-    "score": 58.55,
+    "score": 59.0,
     "scores": {
       "S": 55,
-      "P": 51,
-      "N": 26,
+      "P": 52,
+      "N": 27,
       "C": 98,
       "R": 94
     },
@@ -89,7 +89,7 @@
         59.85,
         64.4,
         55.55,
-        58.55
+        59.0
       ],
       "uptime": [
         31.25,
@@ -153,7 +153,7 @@
         81.6,
         104.9,
         66.1,
-        78.2
+        80.6
       ],
       "latency": [
         145.75,
@@ -185,7 +185,7 @@
         138.48,
         89.38,
         152.39,
-        159.0
+        144.83
       ],
       "loss": [
         68.75,
@@ -756,9 +756,9 @@
         "key": "2026-12-31#peak",
         "slot": "peak",
         "uptime": 37.5,
-        "ttfbMs": 483.64,
-        "latency": 159.0,
-        "score": 58.55,
+        "ttfbMs": 370.24,
+        "latency": 144.83,
+        "score": 59.0,
         "health": "down"
       }
     ],
@@ -767,11 +767,11 @@
     "probeMeta": {
       "mode": "tcp_passive",
       "dataTier": "sub_probed",
-      "checkedAt": "2026-12-31T13:33:23.490715+00:00",
+      "checkedAt": "2026-12-31T15:01:38.820840+00:00",
       "slot": "peak",
       "healthStatus": "down",
       "httpStatus": 200,
-      "ttfbMs": 483.64,
+      "ttfbMs": 370.24,
       "dnsOk": true,
       "tlsOk": true,
       "tlsDaysLeft": 86,
@@ -948,7 +948,7 @@
         91.3,
         76.6,
         48.4,
-        39.5
+        39.9
       ],
       "latency": [
         46.42,
@@ -980,7 +980,7 @@
         81.47,
         168.09,
         48.12,
-        154.4
+        149.79
       ],
       "loss": [
         62.5,
@@ -1551,8 +1551,8 @@
         "key": "2026-12-31#peak",
         "slot": "peak",
         "uptime": 18.75,
-        "ttfbMs": 378.51,
-        "latency": 154.4,
+        "ttfbMs": 603.63,
+        "latency": 149.79,
         "score": 51.35,
         "health": "down"
       }
@@ -1562,11 +1562,11 @@
     "probeMeta": {
       "mode": "tcp_passive",
       "dataTier": "sub_probed",
-      "checkedAt": "2026-12-31T13:33:23.490715+00:00",
+      "checkedAt": "2026-12-31T15:01:38.820840+00:00",
       "slot": "peak",
       "healthStatus": "down",
       "httpStatus": 200,
-      "ttfbMs": 378.51,
+      "ttfbMs": 603.63,
       "dnsOk": true,
       "tlsOk": true,
       "tlsDaysLeft": 86,
@@ -1603,7 +1603,7 @@
     "dataTier": "risk_listed",
     "officialUrl": "https://clashhubs.co/reviews/shanshuiyun/",
     "nodes": 88,
-    "priceMonthly": 20.0,
+    "priceMonthly": 12.0,
     "observedDays": 39,
     "historyPoints": 12,
     "score": 30.8,
@@ -1844,7 +1844,7 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-31T13:33:23.490715+00:00",
+      "checkedAt": "2026-12-31T15:01:38.820840+00:00",
       "slot": "peak",
       "healthStatus": "down",
       "httpStatus": null,
@@ -1853,9 +1853,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "externalRisk": "公开目录记录已下架/停止收录（2026-12-08）。",
-      "probeRisk": "连续 3 次探测异常",
+      "probeRisk": "连续 4 次探测异常",
       "protocols": []
     },
     "ratingMeta": {
@@ -1936,7 +1936,7 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-31T13:33:23.490715+00:00",
+      "checkedAt": "2026-12-31T15:01:38.820840+00:00",
       "slot": "peak",
       "healthStatus": "down",
       "httpStatus": null,
@@ -1945,9 +1945,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 5,
+      "consecutiveFailures": 6,
       "externalRisk": "公开目录记录已下架/停止收录（2026-12-30）。",
-      "probeRisk": "连续 5 次探测异常",
+      "probeRisk": "连续 6 次探测异常",
       "protocols": []
     }
   },
@@ -2508,7 +2508,7 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-31T13:33:23.490715+00:00",
+      "checkedAt": "2026-12-31T15:01:38.820840+00:00",
       "slot": "peak",
       "healthStatus": "down",
       "httpStatus": null,
@@ -2517,9 +2517,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 81,
+      "consecutiveFailures": 82,
       "externalRisk": "公开目录记录已下架/停止收录（2026-11-18）。",
-      "probeRisk": "连续 81 次探测异常",
+      "probeRisk": "连续 82 次探测异常",
       "protocols": []
     }
   },
@@ -3080,7 +3080,7 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2026-12-31T13:33:23.490715+00:00",
+      "checkedAt": "2026-12-31T15:01:38.820840+00:00",
       "slot": "peak",
       "healthStatus": "down",
       "httpStatus": null,
@@ -3089,9 +3089,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 81,
+      "consecutiveFailures": 82,
       "externalRisk": "公开目录记录已下架/停止收录（2026-05-06）。",
-      "probeRisk": "连续 81 次探测异常",
+      "probeRisk": "连续 82 次探测异常",
       "protocols": []
     }
   }
