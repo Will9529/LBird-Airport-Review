@@ -119,8 +119,9 @@ def render_dashboard_markdown(airports: list[dict[str, Any]], updated_at: str) -
         lat = lat_series[-1] if lat_series else "—"
         up = f"{up_series[-1]}%" if up_series else "—"
         mode = (a.get("probeMeta") or {}).get("mode", "web_health")
-        site = a.get("website", "#")
-        title_col = f"[{a['name']}]({site})" if site != "#" else a["name"]
+        slug = str(a.get("slug") or "").strip()
+        detail_url = f"https://lbrid.win/airport/{slug}" if slug else a.get("website", "#")
+        title_col = f"[{a['name']}]({detail_url})" if detail_url != "#" else a["name"]
         lines.append(
             f"| {title_col} | {badge} | **{a['score']:.2f}** | {a.get('nodes', 0)} | {lat} | {up} | `{mode}` |"
         )
@@ -135,7 +136,9 @@ def render_dashboard_markdown(airports: list[dict[str, Any]], updated_at: str) -
             "| :--- | :---: | :---: | :--- |",
         ])
         for a in risk_list[:15]:
-            lines.append(f"| {a['name']} | 🔴 risk | **{a['score']:.2f}** | {a.get('summary', '')} |")
+            r_slug = str(a.get("slug") or "").strip()
+            r_name = f"[{a['name']}](https://lbrid.win/airport/{r_slug})" if r_slug else a["name"]
+            lines.append(f"| {r_name} | 🔴 risk | **{a['score']:.2f}** | {a.get('summary', '')} |")
     return "\n".join(lines)
 
 
