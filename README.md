@@ -21,49 +21,48 @@
 ## 实时自动化探测看板 (Live Snapshot)
 
 <!-- AUTO_DASHBOARD_START -->
-> 最近一次自动探测时间：`2027-01-01 22:00 UTC+8`（共收录 `73` 个观测目标：🟢 正常 `64` · 🟡 观察 `3` · 🔴 风险 `6`；纯技术学习用途，不构成任何建议）
+> 最近一次自动探测时间：`2027-01-02 04:36 UTC+8`（共收录 `53` 个观测目标：🟢 正常 `47` · 🟡 观察 `1` · 🔴 风险 `5`；纯技术学习用途，不构成任何建议）
 
 ### 观测榜单节选（Top 30，完整全量见 [`data/airports.json`](./data/airports.json)）
 
 | 目标 | 状态 | 综合分 | 节点数 | 延迟 (ms) | 可用率 | 采集模式 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| [良心云](https://lbrid.win/airport/ap-e198f011) | 🟢 normal | **91.55** | 0 | 35.39 | 99.0% | `web_health` |
-| [智连](https://lbrid.win/airport/ap-a015533f) | 🟢 normal | **90.65** | 0 | 74.13 | 99.0% | `web_health` |
-| [拼好连](https://lbrid.win/airport/ap-83fff70f) | 🟢 normal | **89.25** | 0 | 69.15 | 99.0% | `web_health` |
-| [COCODUCK VPN](https://lbrid.win/airport/cocoduck-vpn) | 🟢 normal | **89.25** | 0 | 78.35 | 99.0% | `web_health` |
-| [狗狗加速](https://lbrid.win/airport/ap-4c6d7129) | 🟢 normal | **89.10** | 0 | 92.74 | 99.0% | `web_health` |
-| [Pawdroid 开源样本](https://lbrid.win/airport/pawdroid-free-oss) | 🟢 normal | **89.00** | 5 | 121.98 | 100.0% | `tcp_passive` |
-| [Nice加速专线机场](https://lbrid.win/airport/nice) | 🟢 normal | **88.65** | 0 | 100.39 | 99.0% | `web_health` |
-| [熊云机场](https://lbrid.win/airport/ap-979b7149) | 🟢 normal | **88.15** | 0 | 74.83 | 99.0% | `web_health` |
-| [STC-SERVER](https://lbrid.win/airport/stc-server) | 🟢 normal | **88.05** | 0 | 36.02 | 96.0% | `web_health` |
-| [Happy Vless](https://lbrid.win/airport/happy-vless) | 🟢 normal | **87.95** | 0 | 148.51 | 99.0% | `web_health` |
-| [飞鸟云](https://lbrid.win/airport/ap-edfa193a) | 🟢 normal | **87.55** | 0 | 68.6 | 96.0% | `web_health` |
-| [Au1rxx 开源聚合样本](https://lbrid.win/airport/au1rxx-free-vpn) | 🟢 normal | **86.95** | 1042 | 48.61 | 87.5% | `tcp_passive` |
-| [一分机场](https://lbrid.win/airport/ap-b8698a45) | 🟢 normal | **86.90** | 0 | 79.91 | 96.0% | `web_health` |
-| [inets](https://lbrid.win/airport/inets) | 🟢 normal | **86.90** | 0 | 78.09 | 96.0% | `web_health` |
-| [顺畅网络](https://lbrid.win/airport/ap-2628ff0d) | 🟢 normal | **86.40** | 0 | 163.57 | 99.0% | `web_health` |
-| [吹雪云](https://lbrid.win/airport/ap-a368db17) | 🟢 normal | **86.30** | 0 | 79.24 | 96.0% | `web_health` |
-| [轻语机场](https://lbrid.win/airport/ap-7881214a) | 🟢 normal | **86.25** | 0 | 170.05 | 99.0% | `web_health` |
-| [BoostNet](https://lbrid.win/airport/boostnet) | 🟢 normal | **85.95** | 0 | 153.96 | 99.0% | `web_health` |
-| [喵喵网络](https://lbrid.win/airport/ap-d1631667) | 🟢 normal | **85.75** | 0 | 74.91 | 96.0% | `web_health` |
-| [Kuromis](https://lbrid.win/airport/kuromis) | 🟢 normal | **85.65** | 0 | 33.85 | 96.0% | `web_health` |
-| [杏花云](https://lbrid.win/airport/ap-1ba2bc30) | 🟢 normal | **85.65** | 0 | 175.06 | 99.0% | `web_health` |
-| [神行加速](https://lbrid.win/airport/ap-e2842569) | 🟢 normal | **85.50** | 0 | 145.1 | 99.0% | `web_health` |
-| [瞬云](https://lbrid.win/airport/ap-75c3e19a) | 🟢 normal | **85.35** | 0 | 164.38 | 99.0% | `web_health` |
-| [NoMoreWalls 开源样本](https://lbrid.win/airport/nomorewalls-oss) | 🟢 normal | **85.25** | 166 | 173.64 | 93.75% | `tcp_passive` |
-| [NanoCloud](https://lbrid.win/airport/nanocloud) | 🟢 normal | **85.20** | 0 | 162.11 | 99.0% | `web_health` |
-| [九云.com](https://lbrid.win/airport/ap-75f277cd) | 🟢 normal | **84.55** | 0 | 203.87 | 99.0% | `web_health` |
-| [YToo](https://lbrid.win/airport/ytoo) | 🟢 normal | **84.20** | 0 | 160.88 | 96.0% | `web_health` |
-| [熊猫cloud](https://lbrid.win/airport/ap-6cceb5d1) | 🟢 normal | **83.80** | 0 | 201.94 | 99.0% | `web_health` |
-| [Forest](https://lbrid.win/airport/forest) | 🟢 normal | **83.55** | 0 | 158.32 | 99.0% | `web_health` |
-| [小明Cloud](https://lbrid.win/airport/ap-3344345a) | 🟢 normal | **82.90** | 0 | 190.99 | 99.0% | `web_health` |
+| [Nice加速专线机场](https://lbrid.win/airport/nice) | 🟢 normal | **91.55** | 0 | 30.62 | 99.0% | `web_health` |
+| [BoostNet](https://lbrid.win/airport/boostnet) | 🟢 normal | **91.25** | 0 | 29.28 | 99.0% | `web_health` |
+| [COCODUCK VPN](https://lbrid.win/airport/cocoduck-vpn) | 🟢 normal | **90.80** | 0 | 48.11 | 99.0% | `web_health` |
+| [星辰VPN](https://lbrid.win/airport/ap-21e205b0) | 🟢 normal | **90.45** | 0 | 80.01 | 99.0% | `web_health` |
+| [智连](https://lbrid.win/airport/ap-a015533f) | 🟢 normal | **90.00** | 0 | 88.91 | 99.0% | `web_health` |
+| [Pawdroid 开源样本](https://lbrid.win/airport/pawdroid-free-oss) | 🟢 normal | **89.45** | 7 | 112.12 | 100.0% | `tcp_passive` |
+| [拼好连](https://lbrid.win/airport/ap-83fff70f) | 🟢 normal | **88.35** | 0 | 86.5 | 99.0% | `web_health` |
+| [YToo](https://lbrid.win/airport/ytoo) | 🟢 normal | **87.05** | 0 | 99.75 | 96.0% | `web_health` |
+| [喵喵网络](https://lbrid.win/airport/ap-d1631667) | 🟢 normal | **86.85** | 0 | 47.52 | 96.0% | `web_health` |
+| [AmyTelecom](https://lbrid.win/airport/amytelecom) | 🟢 normal | **86.80** | 0 | 56.56 | 96.0% | `web_health` |
+| [Kuromis](https://lbrid.win/airport/kuromis) | 🟢 normal | **85.90** | 0 | 25.72 | 96.0% | `web_health` |
+| [瞬云](https://lbrid.win/airport/ap-75c3e19a) | 🟢 normal | **85.15** | 0 | 164.89 | 99.0% | `web_health` |
+| [FlowerCloud](https://lbrid.win/airport/flowercloud) | 🟢 normal | **84.00** | 0 | 60.6 | 96.0% | `web_health` |
+| [神行加速](https://lbrid.win/airport/ap-e2842569) | 🟢 normal | **83.95** | 0 | 174.79 | 99.0% | `web_health` |
+| [Happy Vless](https://lbrid.win/airport/happy-vless) | 🟢 normal | **83.55** | 0 | 242.28 | 99.0% | `web_health` |
+| [NoMoreWalls 开源样本](https://lbrid.win/airport/nomorewalls-oss) | 🟢 normal | **83.35** | 161 | 149.5 | 87.5% | `tcp_passive` |
+| [鲤云](https://lbrid.win/airport/ap-75eb0e5c) | 🟢 normal | **83.30** | 23 | 227.55 | 99.0% | `web_health` |
+| [顺畅网络](https://lbrid.win/airport/ap-2628ff0d) | 🟢 normal | **83.10** | 0 | 234.07 | 99.0% | `web_health` |
+| [Bitz Net](https://lbrid.win/airport/bitz-net) | 🟢 normal | **82.65** | 0 | 85.4 | 99.0% | `web_health` |
+| [ImmTelecom](https://lbrid.win/airport/immtelecom) | 🟢 normal | **82.45** | 0 | 24.25 | 96.0% | `web_health` |
+| [熊猫cloud](https://lbrid.win/airport/ap-6cceb5d1) | 🟢 normal | **82.25** | 0 | 232.46 | 99.0% | `web_health` |
+| [Forest](https://lbrid.win/airport/forest) | 🟢 normal | **81.80** | 0 | 200.45 | 99.0% | `web_health` |
+| [动力港](https://lbrid.win/airport/ap-a17eb5e1) | 🟢 normal | **81.80** | 70 | — | — | `directory_index` |
+| [TAG](https://lbrid.win/airport/tag) | 🟢 normal | **81.30** | 0 | 60.13 | 96.0% | `web_health` |
+| [轻语机场](https://lbrid.win/airport/ap-7881214a) | 🟢 normal | **80.75** | 0 | 290.74 | 99.0% | `web_health` |
+| [TNTCloud](https://lbrid.win/airport/tntcloud) | 🟢 normal | **80.65** | 0 | 257.92 | 99.0% | `web_health` |
+| [Nexitally](https://lbrid.win/airport/nexitally) | 🟢 normal | **79.55** | 0 | 95.01 | 96.0% | `web_health` |
+| [Fastlink](https://lbrid.win/airport/fastlink) | 🟢 normal | **79.55** | 0 | 278.15 | 99.0% | `web_health` |
+| [Au1rxx 开源聚合样本](https://lbrid.win/airport/au1rxx-free-vpn) | 🟢 normal | **78.60** | 1042 | 232.79 | 87.5% | `tcp_passive` |
+| [百变小樱](https://lbrid.win/airport/ap-7092ca6f) | 🟢 normal | **77.95** | 54 | 301.99 | 99.0% | `web_health` |
 
-### 风险与跑路预警节选（共 `6` 条，完整见 [`data/risk.json`](./data/risk.json)）
+### 风险与跑路预警节选（共 `5` 条，完整见 [`data/risk.json`](./data/risk.json)）
 
 | 目标 | 状态 | 综合分 | 说明 |
 | :--- | :---: | :---: | :--- |
-| [Barry-V2ray 开源样本](https://lbrid.win/airport/barry-v2ray-oss) | 🔴 risk | **59.85** | 自动化探测连续 0 次异常（可用率 37.5%），已触发风险观察。 |
-| [V2RayAggregator 开源样本](https://lbrid.win/airport/v2ray-aggregator-oss) | 🔴 risk | **58.25** | 自动化探测连续 0 次异常（可用率 31.2%），已触发风险观察。 |
+| [V2RayAggregator 开源样本](https://lbrid.win/airport/v2ray-aggregator-oss) | 🔴 risk | **56.85** | 自动化探测连续 0 次异常（可用率 25.0%），已触发风险观察。 |
 | [Sogo云](https://lbrid.win/airport/ap-9eb71d00) | 🔴 risk | **30.80** | 公开目录与实测数据汇总：参考月付 ¥12.0。 |
 | [新华云](https://lbrid.win/airport/ap-3b529579) | 🔴 risk | **30.80** | 公开目录记录已下架/停止收录（2026-12-30），仅供参考避坑。 |
 | [SKYLUMO](https://lbrid.win/airport/skylumo) | 🔴 risk | **30.80** | 公开目录记录已下架/停止收录（2026-11-18），仅供参考避坑。 |
