@@ -4,18 +4,18 @@
     "name": "Barry-V2ray 开源样本",
     "formerNames": [],
     "color": "#0369a1",
-    "status": "watch",
+    "status": "risk",
     "dataTier": "sub_probed",
     "officialUrl": "",
-    "nodes": 288,
+    "nodes": 281,
     "priceMonthly": 0.0,
-    "observedDays": 40,
+    "observedDays": 41,
     "historyPoints": 60,
-    "score": 66.85,
+    "score": 64.35,
     "scores": {
-      "S": 64,
+      "S": 55,
       "P": 59,
-      "N": 44,
+      "N": 45,
       "C": 98,
       "R": 94
     },
@@ -29,6 +29,7 @@
     ],
     "regions": [
       "美国",
+      "新加坡",
       "德国",
       "香港",
       "台湾",
@@ -62,7 +63,6 @@
     "telegram": {},
     "history": {
       "score": [
-        62.2,
         73.5,
         67.45,
         70.9,
@@ -91,10 +91,10 @@
         64.4,
         55.55,
         60.2,
-        66.85
+        66.85,
+        64.35
       ],
       "uptime": [
-        43.75,
         68.75,
         56.25,
         62.5,
@@ -123,10 +123,10 @@
         43.75,
         31.25,
         31.25,
-        50.0
+        50.0,
+        37.5
       ],
       "speed": [
-        93.4,
         146.1,
         120.7,
         136.0,
@@ -155,10 +155,10 @@
         104.9,
         66.1,
         79.1,
-        114.0
+        114.0,
+        97.5
       ],
       "latency": [
-        148.04,
         149.91,
         145.36,
         138.5,
@@ -187,10 +187,10 @@
         89.38,
         152.39,
         59.79,
-        115.55
+        115.55,
+        28.11
       ],
       "loss": [
-        56.25,
         31.25,
         43.75,
         37.5,
@@ -219,19 +219,11 @@
         56.25,
         68.75,
         68.75,
-        50.0
+        50.0,
+        62.5
       ]
     },
     "slotHistory": [
-      {
-        "key": "2026-11-28#normal",
-        "slot": "normal",
-        "uptime": 50.0,
-        "ttfbMs": 305.82,
-        "latency": 95.93,
-        "score": 67.1,
-        "health": "ok"
-      },
       {
         "key": "2026-11-28#peak",
         "slot": "peak",
@@ -762,21 +754,30 @@
         "latency": 115.55,
         "score": 66.85,
         "health": "ok"
+      },
+      {
+        "key": "2027-01-02#peak",
+        "slot": "peak",
+        "uptime": 37.5,
+        "ttfbMs": 337.78,
+        "latency": 28.11,
+        "score": 64.35,
+        "health": "down"
       }
     ],
-    "summary": "近期连通性存在波动（探测可用率 50.0%、中位延迟 116ms），持续观测中。",
+    "summary": "自动化探测连续 0 次异常（可用率 37.5%），已触发风险观察。",
     "website": "https://github.com/barry-far/V2ray-Config",
     "probeMeta": {
       "mode": "tcp_passive",
       "dataTier": "sub_probed",
-      "checkedAt": "2027-01-01T20:36:12.842808+00:00",
-      "slot": "normal",
-      "healthStatus": "ok",
+      "checkedAt": "2027-01-02T12:42:39.536234+00:00",
+      "slot": "peak",
+      "healthStatus": "down",
       "httpStatus": 200,
-      "ttfbMs": 306.1,
+      "ttfbMs": 337.78,
       "dnsOk": true,
       "tlsOk": true,
-      "tlsDaysLeft": 85,
+      "tlsDaysLeft": 84,
       "panelType": "",
       "consecutiveFailures": 0,
       "externalRisk": "",
@@ -784,7 +785,6 @@
       "protocols": [
         "hysteria2",
         "ss",
-        "vless",
         "vmess"
       ]
     }
@@ -797,15 +797,15 @@
     "status": "risk",
     "dataTier": "sub_probed",
     "officialUrl": "",
-    "nodes": 3874,
+    "nodes": 3882,
     "priceMonthly": 0.0,
-    "observedDays": 40,
+    "observedDays": 41,
     "historyPoints": 60,
-    "score": 56.85,
+    "score": 60.65,
     "scores": {
-      "S": 46,
-      "P": 51,
-      "N": 31,
+      "S": 50,
+      "P": 55,
+      "N": 39,
       "C": 98,
       "R": 94
     },
@@ -821,8 +821,8 @@
       "美国",
       "英国",
       "德国",
-      "日本",
       "台湾",
+      "日本",
       "香港",
       "新加坡",
       "韩国"
@@ -857,7 +857,6 @@
     "telegram": {},
     "history": {
       "score": [
-        60.7,
         63.95,
         63.95,
         54.8,
@@ -886,10 +885,10 @@
         59.35,
         55.2,
         64.1,
-        56.85
+        56.85,
+        60.65
       ],
       "uptime": [
-        31.25,
         37.5,
         37.5,
         18.75,
@@ -918,10 +917,10 @@
         37.5,
         18.75,
         37.5,
-        25.0
+        25.0,
+        31.25
       ],
       "speed": [
-        81.2,
         97.5,
         97.5,
         48.8,
@@ -950,10 +949,10 @@
         76.6,
         48.4,
         97.3,
-        61.2
+        61.2,
+        80.2
       ],
       "latency": [
-        40.21,
         33.33,
         25.46,
         39.94,
@@ -982,10 +981,10 @@
         168.09,
         48.12,
         45.76,
-        78.21
+        78.21,
+        52.14
       ],
       "loss": [
-        68.75,
         62.5,
         62.5,
         81.25,
@@ -1014,19 +1013,11 @@
         62.5,
         81.25,
         62.5,
-        75.0
+        75.0,
+        68.75
       ]
     },
     "slotHistory": [
-      {
-        "key": "2026-11-28#normal",
-        "slot": "normal",
-        "uptime": 31.25,
-        "ttfbMs": 451.81,
-        "latency": 86.58,
-        "score": 58.75,
-        "health": "down"
-      },
       {
         "key": "2026-11-28#peak",
         "slot": "peak",
@@ -1557,21 +1548,30 @@
         "latency": 78.21,
         "score": 56.85,
         "health": "down"
+      },
+      {
+        "key": "2027-01-02#peak",
+        "slot": "peak",
+        "uptime": 31.25,
+        "ttfbMs": 314.88,
+        "latency": 52.14,
+        "score": 60.65,
+        "health": "down"
       }
     ],
-    "summary": "自动化探测连续 0 次异常（可用率 25.0%），已触发风险观察。",
+    "summary": "自动化探测连续 0 次异常（可用率 31.2%），已触发风险观察。",
     "website": "https://github.com/mahdibland/V2RayAggregator",
     "probeMeta": {
       "mode": "tcp_passive",
       "dataTier": "sub_probed",
-      "checkedAt": "2027-01-01T20:36:12.842808+00:00",
-      "slot": "normal",
+      "checkedAt": "2027-01-02T12:42:39.536234+00:00",
+      "slot": "peak",
       "healthStatus": "down",
       "httpStatus": 200,
-      "ttfbMs": 361.35,
+      "ttfbMs": 314.88,
       "dnsOk": true,
       "tlsOk": true,
-      "tlsDaysLeft": 85,
+      "tlsDaysLeft": 84,
       "panelType": "",
       "consecutiveFailures": 0,
       "externalRisk": "",
@@ -1581,6 +1581,108 @@
         "trojan",
         "vmess"
       ]
+    }
+  },
+  {
+    "slug": "0-01",
+    "name": "肯の机 有0.01倍普通直连",
+    "formerNames": [],
+    "color": "#0d9488",
+    "status": "watch",
+    "dataTier": "web_monitored",
+    "officialUrl": "https://cdn.kendeji.io/#/auth?invite=uuBbsrcg",
+    "nodes": 0,
+    "priceMonthly": 15.0,
+    "observedDays": 1,
+    "historyPoints": 1,
+    "score": 57.25,
+    "scores": {
+      "S": 58,
+      "P": 57,
+      "N": 32,
+      "C": 88,
+      "R": 60
+    },
+    "trial": false,
+    "refund": false,
+    "founded": "",
+    "tags": [
+      "自动发现",
+      "公开索引",
+      "目录收录"
+    ],
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡"
+    ],
+    "routes": [
+      "BGP"
+    ],
+    "clients": [
+      "Clash Verge",
+      "v2rayN"
+    ],
+    "streaming": [],
+    "payments": [
+      "公开研究"
+    ],
+    "importMethods": [
+      "一键订阅"
+    ],
+    "plans": [],
+    "telegram": {},
+    "history": {
+      "score": [
+        57.25,
+        57.25
+      ],
+      "uptime": [
+        75.0,
+        75.0
+      ],
+      "speed": [
+        115.5,
+        115.5
+      ],
+      "latency": [
+        280.0,
+        280.0
+      ],
+      "loss": [
+        35.0,
+        35.0
+      ]
+    },
+    "slotHistory": [
+      {
+        "key": "2027-01-02#peak",
+        "slot": "peak",
+        "uptime": 75.0,
+        "ttfbMs": null,
+        "latency": 280.0,
+        "score": 57.25,
+        "health": "down"
+      }
+    ],
+    "summary": "近期连通性存在波动（探测可用率 75.0%、中位延迟 280ms），持续观测中。",
+    "website": "https://cdn.kendeji.io/#/auth?invite=uuBbsrcg",
+    "probeMeta": {
+      "mode": "web_health",
+      "dataTier": "web_monitored",
+      "checkedAt": "2027-01-02T12:42:39.536234+00:00",
+      "slot": "peak",
+      "healthStatus": "down",
+      "httpStatus": null,
+      "ttfbMs": null,
+      "dnsOk": false,
+      "tlsOk": false,
+      "tlsDaysLeft": null,
+      "panelType": "",
+      "consecutiveFailures": 1,
+      "externalRisk": "",
+      "probeRisk": "",
+      "protocols": []
     }
   },
   {
@@ -1605,8 +1707,8 @@
     "dataTier": "risk_listed",
     "officialUrl": "https://clashhubs.co/reviews/shanshuiyun/",
     "nodes": 88,
-    "priceMonthly": 39.9,
-    "observedDays": 40,
+    "priceMonthly": 12.0,
+    "observedDays": 41,
     "historyPoints": 12,
     "score": 30.8,
     "scores": {
@@ -1846,8 +1948,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2027-01-01T20:36:12.842808+00:00",
-      "slot": "normal",
+      "checkedAt": "2027-01-02T12:42:39.536234+00:00",
+      "slot": "peak",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -1855,9 +1957,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 8,
       "externalRisk": "公开目录记录已下架/停止收录（2026-12-08）。",
-      "probeRisk": "连续 7 次探测异常",
+      "probeRisk": "连续 8 次探测异常",
       "protocols": []
     },
     "ratingMeta": {
@@ -1887,7 +1989,7 @@
     "officialUrl": "",
     "nodes": 8,
     "priceMonthly": 3.99,
-    "observedDays": 33,
+    "observedDays": 34,
     "historyPoints": 0,
     "score": 30.8,
     "scores": {
@@ -1938,8 +2040,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2027-01-01T20:36:12.842808+00:00",
-      "slot": "normal",
+      "checkedAt": "2027-01-02T12:42:39.536234+00:00",
+      "slot": "peak",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -1947,9 +2049,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 9,
+      "consecutiveFailures": 10,
       "externalRisk": "公开目录记录已下架/停止收录（2026-12-30）。",
-      "probeRisk": "连续 9 次探测异常",
+      "probeRisk": "连续 10 次探测异常",
       "protocols": []
     }
   },
@@ -1963,7 +2065,7 @@
     "officialUrl": "",
     "nodes": 8,
     "priceMonthly": 9.9,
-    "observedDays": 40,
+    "observedDays": 41,
     "historyPoints": 40,
     "score": 30.8,
     "scores": {
@@ -2510,8 +2612,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2027-01-01T20:36:12.842808+00:00",
-      "slot": "normal",
+      "checkedAt": "2027-01-02T12:42:39.536234+00:00",
+      "slot": "peak",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -2519,9 +2621,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 85,
+      "consecutiveFailures": 86,
       "externalRisk": "公开目录记录已下架/停止收录（2026-11-18）。",
-      "probeRisk": "连续 85 次探测异常",
+      "probeRisk": "连续 86 次探测异常",
       "protocols": []
     }
   },
@@ -2535,7 +2637,7 @@
     "officialUrl": "",
     "nodes": 8,
     "priceMonthly": 5.0,
-    "observedDays": 40,
+    "observedDays": 41,
     "historyPoints": 40,
     "score": 30.8,
     "scores": {
@@ -3082,8 +3184,8 @@
     "probeMeta": {
       "mode": "risk_feed",
       "dataTier": "risk_listed",
-      "checkedAt": "2027-01-01T20:36:12.842808+00:00",
-      "slot": "normal",
+      "checkedAt": "2027-01-02T12:42:39.536234+00:00",
+      "slot": "peak",
       "healthStatus": "down",
       "httpStatus": null,
       "ttfbMs": null,
@@ -3091,9 +3193,9 @@
       "tlsOk": false,
       "tlsDaysLeft": null,
       "panelType": "",
-      "consecutiveFailures": 85,
+      "consecutiveFailures": 86,
       "externalRisk": "公开目录记录已下架/停止收录（2026-05-06）。",
-      "probeRisk": "连续 85 次探测异常",
+      "probeRisk": "连续 86 次探测异常",
       "protocols": []
     }
   }
